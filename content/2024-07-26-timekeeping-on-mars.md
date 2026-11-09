@@ -52,8 +52,8 @@ Mars has a different length of days:
 * [**Mars solar day**](https://en.wikipedia.org/wiki/Solar_time): We could also define a day as the time it takes until the sun is at the same position in the sky of Mars as observed from Mars. That would be 24 hours, 39 minutes and 35 seconds. The difference happens because Mars also circles around the sun while it is spinning around itself.
 
 <figure>
-    <a href="../images/2024/07/timekeeping-on-mars-4.png"><img src="../images/2024/07/timekeeping-on-mars-4.png" alt="1 → 2 is a sidereal day, 1→3 is a solar day. Image Source: Wikimedia Commons" width="800" height="598" loading="lazy"></a>
-    <figcaption>1 → 2 is a sidereal day, 1→3 is a solar day. Image Source: <a href="https://en.wikipedia.org/wiki/File:Sidereal_day_%28prograde%29.svg">Wikimedia Commons</a></figcaption>
+    <a href="../images/2024/07/timekeeping-on-mars-4.svg"><img src="../images/2024/07/timekeeping-on-mars-4.svg" alt="A planet at three positions on its orbit around the Sun: from 1 to 2 it rotates once relative to the stars, from 1 to 3 until the Sun is in the same direction again" width="640" height="520" loading="lazy"></a>
+    <figcaption>1 → 2 is a sidereal day, 1→3 is a solar day. Based on a diagram from <a href="https://en.wikipedia.org/wiki/File:Sidereal_day_%28prograde%29.svg">Wikimedia Commons</a></figcaption>
 </figure>
 
 As we care about what happens on Mars, we would need to accept times such as 24:32:59.

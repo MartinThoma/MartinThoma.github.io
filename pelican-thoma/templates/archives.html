@@ -20,22 +20,30 @@ Full archives of {{ SITENAME|striptags|e }} blog.
 {% if FEATURED_IMAGE %}
 <meta property="og:image" content="{{FEATURED_IMAGE}}" />
 {% endif %}
+{# The archive used to be one page with a section per year: keep /archives/#2015 working #}
+<script>
+    if (/^#\d{4}$/.test(location.hash)) { location.replace(location.hash.slice(1) + '/'); }
+</script>
 {% endblock meta_tags_in_head %}
 
+{# One row per year (period_archives.html renders the years), with a bar for the number of posts. #}
 {% block content %}
-<header class="page-head"><h1><a href="{{ SITEURL }}/archives/">All posts</a></h1></header>
-<div class="blog-archives">
-    {% set ns = namespace(last_year=0) %}
-    {% for article in dates %}
-        {% set year = article.date.strftime('%Y') %}
-        {% if ns.last_year != year %}
-            {% if not loop.first %}</ul>{% endif %}
-            <h2 id="{{ year }}"><a href="#{{ year }}">{{ year }}</a></h2>
-            <ul class="archive-list">
-            {% set ns.last_year = year %}
-        {% endif %}
-        <li><time datetime="{{ article.date.isoformat() }}">{{ article.date.strftime('%b %d') }}</time><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}{% if article.subtitle %} <small>{{ article.subtitle }}</small>{% endif %}</a></li>
-        {% if loop.last %}</ul>{% endif %}
+{% set years = period_archives['year'] %}
+{% set ns = namespace(max=1) %}
+{% for year in years %}{% if year.dates|length > ns.max %}{% set ns.max = year.dates|length %}{% endif %}{% endfor %}
+<header class="page-head">
+    <h1>All posts</h1>
+    <p class="lead">{{ dates|length }} posts from {{ years|length }} years.</p>
+</header>
+<ol class="year-overview">
+    {% for year in years %}
+    <li>
+        <a href="{{ SITEURL }}/{{ year.url }}">
+            <span class="year">{{ year.period[0] }}</span>
+            <span class="year-bar" style="--share: {{ '%.3f'|format(year.dates|length / ns.max) }}" aria-hidden="true"></span>
+            <span class="year-count">{{ year.dates|length }} {{ 'post' if year.dates|length == 1 else 'posts' }}</span>
+        </a>
+    </li>
     {% endfor %}
-</div>
+</ol>
 {% endblock content %}

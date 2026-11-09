@@ -84,7 +84,8 @@ document.addEventListener("DOMContentLoaded", function () {
                     {% if SITESUBTITLE %}<span class="brand-tagline">{{ SITESUBTITLE }}</span>{% endif %}
                 </a>
                 {# page_name is the save path without extension: "index", "tags/index", "tag/python/index" #}
-                {% set nav_section = (page_name or '').split('/')[0] %}
+                {# year archives (period_archives.html) get no page_name, but a period #}
+                {% set nav_section = 'archives' if period is defined else (page_name or '').split('/')[0] %}
                 <nav class="nav" aria-label="Main">
                     <a href="{{ SITEURL }}/"{% if nav_section == 'index' %} aria-current="page"{% endif %}>Home</a>
                     {% if DISPLAY_PAGES_ON_MENU %}
@@ -95,7 +96,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     <a href="{{ SITEURL }}/tags/"{% if nav_section in ('tags', 'tag') %} aria-current="page"{% endif %}>Tags</a>
                     <a href="{{ SITEURL }}/archives/"{% if nav_section == 'archives' %} aria-current="page"{% endif %}>Archives</a>
                     <a href="{{ SITEURL }}/support-me/"{% if article and article.slug == 'support-me' %} aria-current="page"{% endif %}>Support me</a>
-                    <form class="search" role="search" action="{{ SITEURL }}/search/" onsubmit="return validateForm(this.elements['q'].value);">
+                    <form class="search" role="search" action="{{ SITEURL }}/search/" data-suggest="{{ SITEURL }}/search-titles.json" data-siteurl="{{ SITEURL }}" data-images="{{ SITEURL }}/images/" onsubmit="return validateForm(this.elements['q'].value);">
                         <input type="search" placeholder="Search" aria-label="Search" name="q" id="site-search">
                     </form>
                 </nav>
@@ -106,6 +107,8 @@ document.addEventListener("DOMContentLoaded", function () {
             {% endblock content %}
         </main>
         {% include '_includes/footer.html' %}
+        {# outside the script block: some templates replace it without super() #}
+        <script src="{{ SITEURL }}/theme/js/search-suggest.js" defer></script>
         {% block script %}
         <script src="{{ SITEURL }}/theme/js/lightbox.js" defer></script>
         <script>

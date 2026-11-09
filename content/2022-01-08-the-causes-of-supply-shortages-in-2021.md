@@ -70,6 +70,11 @@ Let’s say car manufacturers came to the conclusion that they need to increase 
 
 Think of this as traffic congestion.
 
+<figure class="ai-generated">
+    <a href="../images/2022/01/traffic-congestion-ai.jpg"><img src="../images/2022/01/traffic-congestion-ai.jpg" alt="Traffic congestion with cars stuck on a road" width="800" height="800" loading="lazy"></a>
+    <figcaption>Traffic congestion illustrating the concept of supply bottlenecks. Image by Martin Thoma.</figcaption>
+</figure>
+
 Imagine such a traffic congestion. Maybe there was an accident. Cars had to wait for two hours because the road was completely blocked. It might be several hours after the last car in the congestion can move after the first one moved. This is because there is a tiny delay between being able to move and actually stepping on the gas.
 
 There is the same issue with supply and demand. Smart factory owners might see that the demand will go up again, but they need supplies. Those supplies need to get produced and shipped. And there we get to the next issue.

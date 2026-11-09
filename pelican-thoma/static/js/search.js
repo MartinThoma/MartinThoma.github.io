@@ -10,17 +10,12 @@
     'use strict';
 
     var root = document.getElementById('search');
-    if (!root) { return; }
+    if (!root || !window.ThomaSearch) { return; }
 
     var PER_PAGE = 20;
     var EXCERPT_LENGTH = 240;
-    var STOP_WORDS = new Set([
-        'a', 'an', 'and', 'are', 'as', 'at', 'be', 'by', 'do', 'for', 'from', 'how', 'i', 'if',
-        'in', 'is', 'it', 'my', 'not', 'of', 'on', 'or', 'the', 'to', 'up', 'what', 'when',
-        'where', 'which', 'who', 'why', 'with', 'you',
-        'auf', 'aus', 'bei', 'das', 'dem', 'den', 'der', 'des', 'die', 'ein', 'eine', 'für',
-        'im', 'ist', 'mit', 'nicht', 'oder', 'sind', 'und', 'von', 'was', 'wie', 'zu', 'zum', 'zur'
-    ]);
+    var parse = window.ThomaSearch.parse;     // search-suggest.js
+    var pattern = window.ThomaSearch.pattern;
 
     var params = new URLSearchParams(location.search);
     var query = (params.get('q') || '').trim();
@@ -48,25 +43,6 @@
         .finally(function () { output.removeAttribute('aria-busy'); });
 
     /* ---------- query ---------- */
-
-    function parse(text) {
-        var found = [];
-        var token = /"([^"]+)"|(\S+)/g;
-        var match;
-        while ((match = token.exec(text))) {
-            var term = (match[1] || match[2]).toLowerCase()
-                .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}+#]+$/gu, '');
-            if (term && found.indexOf(term) < 0) { found.push(term); }
-        }
-        var meaningful = found.filter(function (term) { return !STOP_WORDS.has(term); });
-        return meaningful.length ? meaningful : found;
-    }
-
-    function pattern(term) {
-        var source = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
-        var end = term.length <= 2 ? '(?![\\p{L}\\p{N}])' : '';
-        return '(?<![\\p{L}\\p{N}])' + source + end;
-    }
 
     function count(text, regex) {
         var hits = text.match(regex);

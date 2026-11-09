@@ -51,7 +51,7 @@ help:
 	@echo '   make clean                          remove the generated files         '
 	@echo '   make regenerate                     regenerate files upon modification '
 	@echo '   make publish                        generate using production settings '
-	@echo '   make serve [PORT=8000]              serve site at http://localhost:8000'
+	@echo '   make serve [PORT=8000]              serve site at http://localhost:8000 and in the LAN'
 	@echo '   make serve-global [SERVER=0.0.0.0]  serve (as root) to $(SERVER):80    '
 	@echo '   make devserver [PORT=8000]          start/restart develop_server.sh    '
 	@echo '   make stopserver                     stop local server                  '
@@ -89,12 +89,12 @@ clean:
 regenerate:
 	$(PELICAN) -r $(INPUTDIR) -o $(OUTPUTDIR) -s $(CONFFILE) $(PELICANOPTS)
 
+# Serves output/ to the whole local network (BIND=127.0.0.1 keeps it on this machine)
+PORT?=8000
+BIND?=0.0.0.0
 serve:
-ifdef PORT
-	$(PELICAN) --listen --port $(PORT) $(INPUTDIR) -o $(OUTPUTDIR) -s $(CONFFILE_LOCAL) $(PELICANOPTS)
-else
-	$(PELICAN) --listen $(INPUTDIR) -o $(OUTPUTDIR) -s $(CONFFILE_LOCAL) $(PELICANOPTS)
-endif
+	@$(PY) scripts/serve_urls.py $(PORT)
+	$(PELICAN) --listen --port $(PORT) --bind $(BIND) $(INPUTDIR) -o $(OUTPUTDIR) -s $(CONFFILE_LOCAL) $(PELICANOPTS)
 
 serve-global:
 ifdef SERVER

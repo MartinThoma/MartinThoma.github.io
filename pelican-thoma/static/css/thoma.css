@@ -143,23 +143,23 @@ a.deepLink, .header-link { opacity: 0; text-decoration: none; color: var(--ink-m
 .brand-name { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.022em; line-height: 1.2; }
 .brand-tagline { font-size: 0.8rem; font-weight: 400; line-height: 1.25; color: var(--ink-muted); }
 .nav { display: flex; flex-wrap: wrap; gap: 0.15rem; margin-left: auto; }
-.nav a {
+.nav > a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0.4rem 0.85rem;
   border-radius: var(--pill); font-size: 0.95rem; font-weight: 500; color: var(--ink-muted); text-decoration: none;
 }
 .nav .search { margin-left: 0.85rem; }
-.nav a:hover { background: var(--surface-sunk); color: var(--ink); }
-.nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-strong); }
+.nav > a:hover { background: var(--surface-sunk); color: var(--ink); }
+.nav > a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-strong); }
 
 /* Gliding pill: one ::before anchored to the current link (or the hovered/focused
    one). Changing the anchor transitions its insets. Without anchor positioning
    the per-link backgrounds above stay in effect. */
 @supports (anchor-name: --a) {
   .nav { position: relative; isolation: isolate; }
-  .nav a:is(:hover, [aria-current="page"]) { background: none; }
-  .nav a[aria-current="page"],
-  .nav a:is(:hover, :focus-visible) { anchor-name: --nav-pill; }
-  .nav:has(a:is(:hover, :focus-visible)) a:not(:hover, :focus-visible) { anchor-name: none; }
+  .nav > a:is(:hover, [aria-current="page"]) { background: none; }
+  .nav > a[aria-current="page"],
+  .nav > a:is(:hover, :focus-visible) { anchor-name: --nav-pill; }
+  .nav:has(> a:is(:hover, :focus-visible)) a:not(:hover, :focus-visible) { anchor-name: none; }
 
   .nav::before {
     content: ""; position: absolute; z-index: -1; pointer-events: none;
@@ -170,12 +170,12 @@ a.deepLink, .header-link { opacity: 0; text-decoration: none; color: var(--ink-m
     opacity: 0;
     transition: opacity 0.2s, inset 0s 0.2s allow-discrete;
   }
-  .nav:has(a:is([aria-current="page"], :hover, :focus-visible))::before {
+  .nav:has(> a:is([aria-current="page"], :hover, :focus-visible))::before {
     opacity: 1;
     transition: inset 0.35s cubic-bezier(0.3, 0.7, 0.2, 1), background-color 0.35s, opacity 0.2s;
   }
   /* green while it sits on the current page, grey while it visits another link */
-  .nav:has(a[aria-current="page"]):not(:has(a:not([aria-current="page"]):is(:hover, :focus-visible)))::before {
+  .nav:has(> a[aria-current="page"]):not(:has(> a:not([aria-current="page"]):is(:hover, :focus-visible)))::before {
     background: var(--accent-soft);
   }
 }
@@ -188,6 +188,54 @@ a.deepLink, .header-link { opacity: 0; text-decoration: none; color: var(--ink-m
 .search input:focus-visible, input:focus-visible { outline-offset: 2px; }
 .search.big { display: flex; gap: 0.5rem; margin-top: 1.5rem; }
 .search.big input { flex: 1; width: auto; }
+
+/* Suggestions while typing (js/search-suggest.js): a panel below the field with the top
+   three title matches, a hint line and "All results for …". */
+.search { position: relative; }
+.suggest {
+  position: absolute; z-index: 60; top: calc(100% + 0.4rem); right: 0;
+  width: min(26rem, calc(100vw - 2rem)); padding: 0.35rem;
+  background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-md);
+  box-shadow: var(--shadow-lift); text-align: left;
+}
+.suggest[hidden] { display: none; }
+.search.big .suggest { left: 0; right: auto; width: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .suggest:not([hidden]) { animation: suggest-in 0.14s ease-out; }
+}
+@keyframes suggest-in { from { opacity: 0; transform: translateY(-4px); } }
+.search .suggest a {
+  display: flex; align-items: center; gap: 0.75rem; min-height: 44px; padding: 0.45rem 0.6rem;
+  border-radius: var(--r-sm); color: var(--ink); text-decoration: none;
+}
+.search .suggest a[aria-selected="true"] { background: var(--surface-sunk); }
+.suggest-thumb {
+  flex: none; display: block; width: 2.5rem; height: 2.5rem; object-fit: cover;
+  border: 1px solid var(--hairline); border-radius: var(--r-xs); background: var(--thumb-well);
+}
+.suggest-thumb.is-empty {
+  background: var(--surface-sunk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2388888f' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 3v5h5M9 13h6M9 17h4'/%3E%3C/svg%3E") center / 1.25rem no-repeat;
+}
+.suggest-text { display: flex; flex-direction: column; min-width: 0; }
+.suggest-title {
+  font-size: 0.95rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.suggest a[aria-selected="true"] .suggest-title { color: var(--accent-strong); }
+.suggest-title mark { background: color-mix(in srgb, var(--accent) 22%, transparent); color: inherit; border-radius: 3px; padding: 0 0.05em; }
+.suggest-meta { font-size: 0.8rem; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.suggest-message { margin: 0; padding: 0.5rem 0.6rem; font-size: 0.85rem; color: var(--ink-muted); }
+@media (prefers-reduced-motion: no-preference) {
+  .suggest-message.is-loading { animation: search-pulse 1.4s ease-in-out infinite; }
+}
+.suggest-all { margin-top: 0.2rem; border-top: 1px solid var(--hairline); border-radius: 0 0 var(--r-sm) var(--r-sm); font-size: 0.9rem; }
+.suggest-all strong { font-weight: 600; overflow-wrap: anywhere; }
+.suggest-icon {
+  flex: none; width: 2.5rem; height: 1.1rem;
+  background: var(--ink-muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 
 .btn {
   font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer; min-height: 44px;
@@ -237,6 +285,40 @@ a.deepLink, .header-link { opacity: 0; text-decoration: none; color: var(--ink-m
 .archive-list a small { display: block; color: var(--ink-muted); font-size: 0.85em; font-weight: 400; }
 .archive-list a:hover { text-decoration: underline; }
 @media (max-width: 40rem) { .archive-list li { flex-direction: column; gap: 0; } }
+
+/* Archive: archives/ lists the years (templates/archives.html), one page per year
+   (templates/period_archives.html). */
+.kicker { margin: 0 0 0.35rem; font-size: 0.9rem; font-weight: 600; }
+.kicker a { text-decoration: none; }
+.kicker a::before { content: "← "; }
+.year-overview { list-style: none; margin: 0; padding: 0; max-width: 44rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-md); box-shadow: var(--shadow); overflow: hidden; }
+.year-overview li + li { border-top: 1px solid var(--hairline); }
+.year-overview a {
+  display: grid; grid-template-columns: 4rem minmax(0, 1fr) 6.5rem; gap: 1rem; align-items: center;
+  min-height: 48px; padding: 0.55rem 1.2rem; color: var(--ink); text-decoration: none; transition: background-color 0.15s;
+}
+.year-overview a:hover { background: color-mix(in srgb, var(--surface-sunk) 50%, var(--surface)); }
+.year-overview a:hover .year { color: var(--accent-strong); text-decoration: underline; }
+.year-overview a:focus-visible { outline-offset: -3px; }
+.year { font-weight: 700; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.year-bar { height: 0.5rem; border-radius: var(--pill); background: var(--surface-sunk); position: relative; overflow: hidden; }
+.year-bar::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--share) * 100%); border-radius: inherit; background: color-mix(in srgb, var(--accent) 55%, var(--surface)); }
+.year-overview a:hover .year-bar::before { background: var(--accent); }
+.year-count { color: var(--ink-muted); font-size: 0.9rem; text-align: right; font-variant-numeric: tabular-nums; }
+
+.year-nav { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: -0.5rem 0 1.5rem; }
+.year-nav a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 0.75rem;
+  border-radius: var(--pill); font-size: 0.9rem; font-weight: 500; font-variant-numeric: tabular-nums;
+  color: var(--ink-muted); text-decoration: none;
+}
+.year-nav a:hover { background: var(--surface-sunk); color: var(--ink); }
+.year-nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-strong); }
+.blog-archives h2 { scroll-margin-top: 5rem; }
+.year-steps { justify-content: space-between; max-width: 44rem; }
+@media (max-width: 40rem) {
+  .year-overview a { grid-template-columns: 3.25rem minmax(0, 1fr) 5.25rem; gap: 0.75rem; padding-inline: 1rem; }
+}
 
 .category { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-md); margin-bottom: 0.75rem; box-shadow: var(--shadow); }
 .category summary { cursor: pointer; padding: 0.75rem 1.2rem; font-weight: 600; min-height: 44px; display: flex; align-items: center; justify-content: space-between; }
@@ -805,6 +887,10 @@ h2 + .footnote > hr { display: none; }  /* directly under "## Einzelnachweise" *
   .site-header { position: static; }
   .nav { margin-left: 0; width: 100%; }
   .nav .search { flex: 1 1 9rem; min-width: 0; margin-left: 0.35rem; }
+  /* the field can be narrow: the suggestions span the whole navigation row */
+  .nav { position: relative; }
+  .nav .search { position: static; }
+  .nav .suggest { left: 0; right: 0; width: auto; }
   .nav .search input { width: 100%; }
   .search.big { width: 100%; }
 }

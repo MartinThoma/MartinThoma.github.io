@@ -4,6 +4,9 @@ One entry per published article (translations included) with what a result row
 shows: title, URL, date, category, tags, featured image and the plain text. Figures,
 styles and scripts are removed from the text, so excerpts do not start with image
 credits or CSS. ``pelican-thoma/static/js/search.js`` reads the file.
+
+``search-titles.json`` is the same without the text. It is small enough to load on any
+page: ``search-suggest.js`` uses it for the suggestions while typing.
 """
 
 import html
@@ -56,6 +59,10 @@ def write_index(generators):
         os.makedirs(generator.output_path, exist_ok=True)
         with open(path, "w", encoding="utf-8") as fd:
             json.dump({"pages": pages}, fd, ensure_ascii=False, separators=(",", ":"))
+        titles = [{k: v for k, v in page.items() if k != "text"} for page in pages]
+        path = os.path.join(generator.output_path, "search-titles.json")
+        with open(path, "w", encoding="utf-8") as fd:
+            json.dump({"pages": titles}, fd, ensure_ascii=False, separators=(",", ":"))
 
 
 def register():

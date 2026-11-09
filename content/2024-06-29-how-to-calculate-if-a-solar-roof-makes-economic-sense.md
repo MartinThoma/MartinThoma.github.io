@@ -60,7 +60,7 @@ Assuming **5,500 € for a 9.8 kWh battery**, the prices range from 1000 €/kWp
 ## Calculating the roof size for solar panels
 
 <figure>
-    <a href="../images/2024/06/how-to-calculate-if-a-solar-roof-makes-economic-sense-3.png"><img src="../images/2024/06/how-to-calculate-if-a-solar-roof-makes-economic-sense-3.png" alt="Sketch of a house front with a gable roof: the roof slope x (red) with pitch α, the overhang a (purple) and half the house width b (green)" width="800" height="756" loading="lazy"></a>
+    <a href="../images/2024/06/how-to-calculate-if-a-solar-roof-makes-economic-sense-3.svg"><img src="../images/2024/06/how-to-calculate-if-a-solar-roof-makes-economic-sense-3.svg" alt="Sketch of a house front with a gable roof: the roof slope x (red) with pitch α, the overhang a (purple) and half the house width b (green)" width="470" height="452" loading="lazy"></a>
 </figure>
 
 * My roof has a pitch of 𝛼 = 30°.

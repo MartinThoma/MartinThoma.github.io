@@ -40,7 +40,9 @@ pyenv shim that points to a different Python, call the real binary instead, e.g.
 1. Create `content/YYYY-MM-DD-slug.md` (the Sublime snippet `---` inserts the front matter)
    and follow the rules in [`AGENTS.md`](AGENTS.md).
 2. `make html-local` builds the site into `output/` with local URLs;
-   `make serve` then serves `output/` at <http://127.0.0.1:8000/>.
+   `make serve` then serves `output/` at <http://127.0.0.1:8000/> and prints the address
+   for other devices in the local network (e.g. a phone). `make serve BIND=127.0.0.1`
+   keeps it on this machine.
 3. Check the article before committing:
 
    ```bash

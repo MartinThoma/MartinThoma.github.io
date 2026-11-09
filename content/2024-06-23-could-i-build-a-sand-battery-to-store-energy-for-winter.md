@@ -35,13 +35,13 @@ That is gigantic.
 Obviously, it does not work in my case of an old house with a comparatively small garden. But maybe it’s interesting for new homes? I wonder if the foundation of the house could rest on such a sand heat storage. I wonder if that would make the house more stable. What effects would it have if the bottom of the cellar was (very) warm? Probably the foundation would need to be insulated against the sand heat storage, but still the ground floor would likely be warm.
 
 <figure>
-    <a href="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-2.png"><img src="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-2.png" alt="Sketch of a house whose foundation rests on an insulated block of sand used as heat storage" width="800" height="372"></a>
+    <a href="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-2.svg"><img src="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-2.svg" alt="Sketch of a house whose foundation rests on an insulated block of sand used as heat storage" width="560" height="336"></a>
 </figure>
 
 If the house has a cellar, the sand heat storage could surround it:
 
 <figure>
-    <a href="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-3.png"><img src="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-3.png" alt="Sketch of a house whose cellar is surrounded by insulated sand walls used as heat storage, on top of the foundation" width="800" height="345" loading="lazy"></a>
+    <a href="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-3.svg"><img src="../images/2024/06/could-i-build-a-sand-battery-to-store-energy-for-winter-3.svg" alt="Sketch of a house whose cellar is surrounded by insulated sand walls used as heat storage, on top of the foundation" width="640" height="276" loading="lazy"></a>
 </figure>
 
 This way the whole cellar, excluding the foundation, would have warm walls. Again, likely it would make sense to have insulation between the heat storage and house. But mold in the cellar would have no chance 😄 Also, water getting into the building would have a much harder time.

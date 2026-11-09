@@ -6,9 +6,12 @@ AUTHOR = "Martin Thoma"
 SITENAME = "Martin Thoma"
 SITESUBTITLE = "A blog about Code, Politics, and my life"
 SITE_DESCRIPTION = "Martin Thoma's blog about code, machine learning, the web, cyberculture and German politics."
-SITEURL = "http://127.0.0.1:8000"
-# canonical, og:url and og:image must be absolute, even with RELATIVE_URLS
-SITEURL_ABSOLUTE = SITEURL
+# Root-relative links ("/theme/css/…"), so the local build also works when it is opened
+# from another device in the network (make serve prints the address).
+SITEURL = ""
+# canonical, og:url, og:image and the feeds must be absolute
+SITEURL_ABSOLUTE = "http://127.0.0.1:8000"
+FEED_DOMAIN = SITEURL_ABSOLUTE
 
 PATH = "content"
 
@@ -75,6 +78,9 @@ CATEGORIES_URL = "categories/"
 CATEGORIES_SAVE_AS = "categories/index.html"
 ARCHIVES_URL = "archives/"
 ARCHIVES_SAVE_AS = "archives/index.html"
+# one page per year; archives/ is the overview of the years
+YEAR_ARCHIVE_URL = "archives/{date:%Y}/"
+YEAR_ARCHIVE_SAVE_AS = "archives/{date:%Y}/index.html"
 SEARCH_URL = "search/"
 SEARCH_SAVE_AS = "search/index.html"
 

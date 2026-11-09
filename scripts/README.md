@@ -17,6 +17,7 @@ articles.
 | `link_bare_urls.py` | Turns bare URLs in the text into links (`[example.com](https://www.example.com/)`). |
 | `auto_fix_blog.py` | Pre-commit hook: number formatting, missing `lang` and `slug`, trailing whitespace. Processes staged files; `--all` for all articles. |
 | `analyze_tags.py` | Tag statistics (writes `tag_analysis_report.txt`). |
+| `serve_urls.py` | Prints the local and the network address; `make serve` calls it. |
 | `temperatur_cost_heating.py` | Heating load and annual heating cost calculation (German). |
 
 ## check_articles.py

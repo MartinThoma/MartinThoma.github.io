@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{# One year of the archive (YEAR_ARCHIVE_SAVE_AS); archives.html is the overview of the years. #}
+{% set this_year = period[0] %}
+
+{% block title %}
+Posts from {{ this_year }} · {{ super() }}
+{% endblock title %}
+
+{% block head_description %}
+All posts of {{ SITENAME|striptags|e }} blog from {{ this_year }}.
+{% endblock head_description %}
+
+{% block meta_tags_in_head %}
+{{ super() }}
+<meta property="og:title" content="Posts from {{ this_year }} · {{ SITENAME|striptags|e }}"/>
+{% from '_includes/_defaults.html' import SITEURL_ABSOLUTE with context %}
+<meta property="og:url" content="{{ SITEURL_ABSOLUTE }}/{{ url }}" />
+<meta property="og:description" content="All posts of {{ SITENAME|striptags|e }} blog from {{ this_year }}" />
+<meta property="og:site_name" content="{{ SITENAME|striptags|e }}" />
+<meta property="og:article:author" content="{{ AUTHOR }}" />
+{% from '_includes/_defaults.html' import FEATURED_IMAGE with context %}
+{% if FEATURED_IMAGE %}
+<meta property="og:image" content="{{FEATURED_IMAGE}}" />
+{% endif %}
+{% endblock meta_tags_in_head %}
+
+{% block content %}
+{% set years = period_archives['year'] %}
+{% set ns = namespace(newer=None, older=None, found=False, month=None) %}
+{% for year in years %}
+    {% if year.period[0] == this_year %}{% set ns.found = True %}
+    {% elif not ns.found %}{% set ns.newer = year %}
+    {% elif ns.older is none %}{% set ns.older = year %}
+    {% endif %}
+{% endfor %}
+<header class="page-head">
+    <p class="kicker"><a href="{{ SITEURL }}/archives/">All posts</a></p>
+    <h1>Posts from {{ this_year }}</h1>
+    <p class="lead">{{ dates|length }} {{ 'post' if dates|length == 1 else 'posts' }}</p>
+</header>
+<nav class="year-nav" aria-label="Years">
+    {% for year in years %}
+    <a href="{{ SITEURL }}/{{ year.url }}"{% if year.period[0] == this_year %} aria-current="page"{% endif %}>{{ year.period[0] }}</a>
+    {% endfor %}
+</nav>
+<div class="blog-archives">
+    {% for article in dates %}
+        {% set month = article.date.strftime('%m') %}
+        {% if ns.month != month %}
+            {% if not loop.first %}</ul>{% endif %}
+            <h2 id="{{ this_year }}-{{ month }}">{{ article.date.strftime('%B') }}</h2>
+            <ul class="archive-list">
+            {% set ns.month = month %}
+        {% endif %}
+        <li><time datetime="{{ article.date.isoformat() }}">{{ article.date.strftime('%b %d') }}</time><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}{% if article.subtitle %} <small>{{ article.subtitle }}</small>{% endif %}</a></li>
+        {% if loop.last %}</ul>{% endif %}
+    {% endfor %}
+</div>
+<nav class="pagination year-steps" aria-label="Neighbouring years">
+    {% if ns.newer %}<a class="step" rel="prev" href="{{ SITEURL }}/{{ ns.newer.url }}">← {{ ns.newer.period[0] }}</a>{% endif %}
+    <a href="{{ SITEURL }}/archives/">All years</a>
+    {% if ns.older %}<a class="step" rel="next" href="{{ SITEURL }}/{{ ns.older.url }}">{{ ns.older.period[0] }} →</a>{% endif %}
+</nav>
+{% endblock content %}
