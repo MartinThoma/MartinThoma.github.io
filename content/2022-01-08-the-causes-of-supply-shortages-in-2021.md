@@ -71,7 +71,7 @@ Let’s say car manufacturers came to the conclusion that they need to increase 
 Think of this as traffic congestion.
 
 <figure class="ai-generated">
-    <a href="../images/2022/01/traffic-congestion-ai.jpg"><img src="../images/2022/01/traffic-congestion-ai.jpg" alt="Traffic congestion with cars stuck on a road" width="800" height="800" loading="lazy"></a>
+    <a href="../images/2022/01/traffic-congestion-ai.jpg"><img src="../images/2022/01/traffic-congestion-ai.jpg" alt="Traffic congestion with cars stuck on a road" width="800" height="436" loading="lazy"></a>
     <figcaption>Traffic congestion illustrating the concept of supply bottlenecks. Image by Martin Thoma.</figcaption>
 </figure>
 
