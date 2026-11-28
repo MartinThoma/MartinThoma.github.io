@@ -841,7 +841,7 @@ Belief.
   <a href="https://www.fzi.de/wir-ueber-uns/organisation/mitarbeiter/address/kuhnt/">Florian Kuhnt</a>
   um Zugang dazu fragen.
 * [<a href="#ref-die00-anchor" name="ref-die00">Die00</a>] T. Dietterich.
-  <a href="https://www.jair.org/media/639/live-639-1834-jair.pdf">Hierarchical
+  <a href="https://doi.org/10.1613/jair.639">Hierarchical
   Reinforcement Learning with the MAXQ Value Function Decomposition</a>.
   Journal of Artificial Intelligence Research, 2000.
 

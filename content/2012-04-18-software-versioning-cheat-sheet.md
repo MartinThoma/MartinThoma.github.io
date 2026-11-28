@@ -284,5 +284,5 @@ git diff HEAD @{1}
 <ul>
   <li><a href="http://svnbook.red-bean.com/en/1.6/">Version Control with Subversion</a>: a great explanation how to use subversion, e.g. <a href="http://svnbook.red-bean.com/en/1.6/svn.ref.svn.c.export.html">svn export</a></li>
   <li>StackOverflow: <a href="http://stackoverflow.com/questions/3233059/basic-subversion-question">Which files should be put under version control?</a></li>
-  <li>GitHub:  <a href="http://help.github.com/remotes/">Remotes</a></li>
+  <li>GitHub:  <a href="https://docs.github.com/en/get-started/git-basics/about-remote-repositories">Remotes</a></li>
 </ul>

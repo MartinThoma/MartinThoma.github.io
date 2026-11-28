@@ -106,7 +106,7 @@ You can view <a href="http://cloud.github.com/downloads/MartinThoma/free-books/0
 </figure>
 
 <h3>HTML5 input elements - partly</h3>
-Chrome 25 does still not support the <a href="http://www.w3schools.com/html5/html5_form_input_types.asp">datetime input element</a>, tel input element, .
+Chrome 25 does still not support the <a href="https://www.w3schools.com/html/html_form_input_types.asp">datetime input element</a>, tel input element, .
 They have added a very nice color input element:
 <input type="color" />
 Some Screenshots for non-Chrome users:

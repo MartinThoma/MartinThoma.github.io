@@ -1963,7 +1963,7 @@ $$
             <li>- Höherer Rechenaufwand und höherer Speicheraufwand im Vergleich zu Ein-Schritt-TD</li>
         </ul>
 
-       See also: <a href="https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node72.html">Reinforcement Learning: An Introduction</a> by Sutton.
+       See also: <a href="http://incompleteideas.net/book/ebook/node72.html">Reinforcement Learning: An Introduction</a> by Sutton.
     </dd>
     <dt><dfn id="sarsa-lambda">SARSA($\lambda$)</dfn></dt>
     <dd>
@@ -2128,7 +2128,7 @@ $$
             <li>- Annahme eines deterministischen Modells</li>
         </ul>
 
-        See also: <a href="https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node96.html">Integrating Planning, Acting, and Learning</a> by Sutton.
+        See also: <a href="http://incompleteideas.net/book/ebook/node96.html">Integrating Planning, Acting, and Learning</a> by Sutton.
 
     </dd>
     <dt><dfn id="adaptive-dp">Adaptive DP</dfn></dt>

@@ -117,5 +117,5 @@ To make numpydoc render well, you need the [numpydoc sphinx extension](https://p
 
 ## See also
 
-* [A Guide to NumPy/SciPy Documentation](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)
+* [A Guide to NumPy/SciPy Documentation](https://numpydoc.readthedocs.io/en/latest/format.html)
 * [sphinxcontrib-napoleon.readthedocs.org](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_numpy.html): A longer numpydoc example

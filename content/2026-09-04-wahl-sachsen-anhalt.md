@@ -133,7 +133,7 @@ gibt es zwei Modelle:
    akzeptabel ist. Man sucht also zusammen nach einer Mehrheit - für jede
    einzelne Gesetzesvorlage.
    * Das [Kabinett Kretschmer III](https://de.wikipedia.org/wiki/Kabinett_Kretschmer_III) (CDU und SPD) in Sachsen hat im [Sächsischen Landtag](https://de.wikipedia.org/wiki/Landtagswahl_in_Sachsen_2024) nur 51 von 120 Sitzen. Die fehlenden 10 Stimmen können sie von BSW (15), Grüne (7), Linke (6) oder FW (1) erhalten. Dafür wurde eine [Konsultations- und Informationsvereinbarung](https://www.revosax.sachsen.de/vorschrift/21181-Saechsische-Konsultations-und-Informationsvereinbarung#romI) eingeführt.
-   * Das [Kabinett Voigt](https://de.wikipedia.org/wiki/Kabinett_Voigt_(Th%C3%BCringen)) (CDU, SPD, BSW) in Thüringen hat im [Thüringer Landtag](https://de.wikipedia.org/wiki/Landtagswahl_in_Th%C3%BCringen_2024) 44 von 88 Sitzen ([Brombeerkoalition](https://de.wikipedia.org/wiki/Brombeerkoalition)). Wegen [BSW-Austritten](https://www.tagesschau.de/inland/thueringen-wie-geht-es-weiter-100.html) haben sie selbst diese 50% nicht mehr.
+   * Das [Kabinett Voigt](https://de.wikipedia.org/wiki/Kabinett_Voigt) (CDU, SPD, BSW) in Thüringen hat im [Thüringer Landtag](https://de.wikipedia.org/wiki/Landtagswahl_in_Th%C3%BCringen_2024) 44 von 88 Sitzen ([Brombeerkoalition](https://de.wikipedia.org/wiki/Brombeerkoalition)). Wegen [BSW-Austritten](https://www.tagesschau.de/inland/thueringen-wie-geht-es-weiter-100.html) haben sie selbst diese 50% nicht mehr.
 
 
 Das heißt, es wird voraussichtlich 2-3 Wahlgänge für den Ministerpräsidenten geben:

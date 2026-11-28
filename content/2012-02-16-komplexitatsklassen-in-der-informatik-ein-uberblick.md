@@ -85,6 +85,6 @@ $N-TAPE(s(n)) := \{L | \text{Es existiert eine nicht-determinitistische TM, die 
 
 <h2>Quellen und Material</h2>
 <ul>
-  <li><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/tgi_skript_ws11.pdf">Theoretische Grundlagen der Informatik</a>: Skript von Prof. Dr. Dorothea Wagner</li>
+  <li><a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/tgi_skript_ws11.pdf">Theoretische Grundlagen der Informatik</a>: Skript von Prof. Dr. Dorothea Wagner</li>
   <li>Die Bilder stehen hier zur Verfügung: <a href='../images/2012/02/komplexitaetsklassen-material.zip'>Material zu den Komplexitätsklassen</a></li>
 </ul>

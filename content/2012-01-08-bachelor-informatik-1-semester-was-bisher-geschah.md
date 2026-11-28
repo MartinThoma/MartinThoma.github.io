@@ -24,7 +24,7 @@ Einiges hätte ich bei vielen Modulen schreiben können, z.B. der Beweis durch I
 <h4>Fachbegriffe</h4>
 <ul>
   <li><strong>Verknüpfungseigenschaften</strong>: <a href="http://de.wikipedia.org/wiki/Kommutativgesetz">Kommutativgesetz</a>, <a href="http://de.wikipedia.org/wiki/Assoziativgesetz">Assoziativgesetz</a>, <a href="http://de.wikipedia.org/wiki/Distributivgesetz">Distributivgesetz</a></li>
-  <li><strong>Relationen</strong>: <a href="http://de.wikipedia.org/wiki/Injektivit%C3%A4t">Injektivität</a>, <a href="http://de.wikipedia.org/wiki/Surjektivit%C3%A4t">Surjektivität</a>, <a href="http://de.wikipedia.org/wiki/Bijektive_Funktion">Bijektivität</a>, Linkstotalität, Rechtseindeutigkeit, <a href="http://de.wikipedia.org/wiki/Reflexive_Relation">Reflexivität</a>, <a href="http://de.wikipedia.org/wiki/Antisymmetrie">Antisymmetrie</a>, <a href="http://de.wikipedia.org/wiki/Symmetrische_Relation">Symmetrie</a>, <a href="http://de.wikipedia.org/wiki/Transitivit%C3%A4t_(Mathematik)">Transitivität</a>, <a href="http://de.wikipedia.org/wiki/Ordnungsrelation">Ordnungsrelation</a>, <a href="http://de.wikipedia.org/wiki/%C3%84quivalenzrelation">Äquivalenzrelation</a></li>
+  <li><strong>Relationen</strong>: <a href="http://de.wikipedia.org/wiki/Injektivit%C3%A4t">Injektivität</a>, <a href="http://de.wikipedia.org/wiki/Surjektivit%C3%A4t">Surjektivität</a>, <a href="http://de.wikipedia.org/wiki/Bijektive_Funktion">Bijektivität</a>, Linkstotalität, Rechtseindeutigkeit, <a href="http://de.wikipedia.org/wiki/Reflexive_Relation">Reflexivität</a>, <a href="http://de.wikipedia.org/wiki/Antisymmetrie">Antisymmetrie</a>, <a href="http://de.wikipedia.org/wiki/Symmetrische_Relation">Symmetrie</a>, <a href="https://de.wikipedia.org/wiki/Transitive_Relation">Transitivität</a>, <a href="http://de.wikipedia.org/wiki/Ordnungsrelation">Ordnungsrelation</a>, <a href="http://de.wikipedia.org/wiki/%C3%84quivalenzrelation">Äquivalenzrelation</a></li>
   <li><strong>Mengeneigenschaften</strong>: <a href="http://de.wikipedia.org/wiki/Abz%C3%A4hlbarkeit">Abzählbarkeit</a>, <a href="http://de.wikipedia.org/wiki/%C3%9Cberabz%C3%A4hlbarkeit">Überabzählbarkeit</a>, endlich, unendlich, <a href="http://de.wikipedia.org/wiki/Beschr%C3%A4nktheit">Beschränktheit</a></li>
   <li><strong>Folgeneigenschaften</strong>: <a href="http://de.wikipedia.org/wiki/Supremum">Supremum</a>, Infimum, Minimum, Maximum, <a href="../konvergenz-von-folgen/">Konvergenz</a>, Divergenz, <a href="http://de.wikipedia.org/wiki/Grenzwert_(Folge)">Grenzwert</a>, Limes superior, Limes inferior, <a href="http://de.wikipedia.org/wiki/Monotonie_(Mathematik)">Monotonie</a></li>
   <li><a href="../wie-fuhre-ich-einen-induktionsbeweis/" title="Wie führe ich einen Induktionsbeweis?">Beweis durch vollständige Induktion</a></li>
@@ -129,12 +129,12 @@ Einiges hätte ich bei vielen Modulen schreiben können, z.B. der Beweis durch I
   <li>Was bedeuten die folgenden Symbole: $\subseteq, \subset, \subsetneq, \cup, \setminus, \cap, \emptyset$</li>
   <li><a href="http://de.wikipedia.org/wiki/De_Morgan%E2%80%99sche_Gesetze">Regeln von de Morgan</a>: $(A \cup B)^C = A^C \cap B^C$ und $(A \cap B)^C = A^C \cup B^C$</li>
   <li><a href="http://de.wikipedia.org/wiki/Homomorphismus">Homomorphismen</a>, <a href="http://de.wikipedia.org/wiki/Isomorphismus">Isomorphismen</a> (<a href="http://de.wikipedia.org/wiki/Automorphismus">Automorphismus</a>)</li>
-  <li><a href="http://de.wikipedia.org/wiki/Charakteristik_(Mathematik)">Charakteristik</a>, <a href="http://de.wikipedia.org/wiki/Lineare_H%C3%BClle">Lineare Hülle</a>, <a href="http://de.wikipedia.org/wiki/Erzeugendensystem">Erzeugendensystem</a>, <a href="http://de.wikipedia.org/wiki/Basis_(Vektorraum)">Basis</a>, <a href="http://de.wikipedia.org/wiki/Standardbasis">Standardbasis</a>, <a href="http://de.wikipedia.org/wiki/Basiswechsel_(Vektorraum)">Basiswechsel</a></li>
+  <li><a href="https://de.wikipedia.org/wiki/Charakteristik_(Algebra)">Charakteristik</a>, <a href="http://de.wikipedia.org/wiki/Lineare_H%C3%BClle">Lineare Hülle</a>, <a href="http://de.wikipedia.org/wiki/Erzeugendensystem">Erzeugendensystem</a>, <a href="http://de.wikipedia.org/wiki/Basis_(Vektorraum)">Basis</a>, <a href="http://de.wikipedia.org/wiki/Standardbasis">Standardbasis</a>, <a href="http://de.wikipedia.org/wiki/Basiswechsel_(Vektorraum)">Basiswechsel</a></li>
 </ul>
 
 <h4>Links und Materialien</h4>
 <ul>
-    <li><a href="http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/">MIT OpenCourseWare</a> (<a href="http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/">Video Lectures</a>)</li>
+    <li><a href="http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/">MIT OpenCourseWare</a> (<a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/">Video Lectures</a>)</li>
 </ul>
 
 <h3>Programmieren</h3>
@@ -168,7 +168,7 @@ Nur Grundlagen in Java:
 <ul>
   <li><a href="http://de.wikipedia.org/wiki/Gerichteter_Graph#Gerich">gerichtete</a>, ungerichtete und <a href="http://de.wikipedia.org/wiki/Graph_(Graphentheorie)#Gewichteter_Graph">gewichtete</a> <a href="http://de.wikipedia.org/wiki/Graph_(Graphentheorie)">Graphen</a></li>
   <li><a href="http://de.wikipedia.org/wiki/Baum_(Graphentheorie)">Baum</a>, <a href="http://de.wikipedia.org/wiki/Wurzel_(Graphentheorie)">Wurzel</a>, <a href="http://de.wikipedia.org/wiki/Bin%C3%A4rbaum">Binärbaum</a></li>
-  <li><a href="http://de.wikipedia.org/wiki/Glossar_Graphentheorie#Schleife">Schleife</a>, Schlinge, <a href="http://de.wikipedia.org/wiki/Glossar_Graphentheorie#Kreis">Kreis</a></li>
+  <li><a href="https://de.wikipedia.org/wiki/Schleife_(Graphentheorie)">Schleife</a>, Schlinge, <a href="https://de.wikipedia.org/wiki/Zyklus_(Graphentheorie)">Kreis</a></li>
 </ul>
 
 <h4>Dies und das</h4>
@@ -258,7 +258,7 @@ Nur Grundlagen in Java:
   <li><a href="http://de.wikipedia.org/wiki/Entscheidbarkeit">Entscheidbarkeit</a>, <a href="http://de.wikipedia.org/wiki/Berechenbarkeit">Berechenbarkeit</a></li>
   <li><a href="http://de.wikipedia.org/wiki/Diagonalsprache">Diagonalsprache</a>, <a href="http://de.wikipedia.org/wiki/Halteproblem">Halteproblem</a>, Universelle Sprache, <a href="http://de.wikipedia.org/wiki/Post%27sches_Korrespondenzproblem">Postsches Korrespondenzproblem</a></li>
   <li>Entscheidungsprobleme, <a href="http://de.wikipedia.org/wiki/Optimierungsproblem">Optimalwertprobleme</a>, Optimierungsprobleme, Suchprobleme</li>
-  <li><a href="http://de.wikipedia.org/wiki/Erf%C3%BCllbarkeitsproblem_der_Aussagenlogik">SAT</a>, <a href="http://de.wikipedia.org/wiki/Problem_des_Handlungsreisenden">TSP</a>, <a href="http://de.wikipedia.org/wiki/3-SAT">3-SAT</a>, <a href="http://de.wikipedia.org/wiki/Knoten%C3%BCberdeckungen,_Cliquen_und_stabile_Mengen">CLIQUE</a>, <a href="http://de.wikipedia.org/wiki/3COLOR">3COLOR</a>, <a href="http://de.wikipedia.org/wiki/Exact_Cover">EXACT COVER</a>, <a href="http://de.wikipedia.org/wiki/Subset_Sum">SUBSET SUM</a>, <a href="http://de.wikipedia.org/wiki/Partitionierungsproblem">PARTITION</a></li>
+  <li><a href="http://de.wikipedia.org/wiki/Erf%C3%BCllbarkeitsproblem_der_Aussagenlogik">SAT</a>, <a href="http://de.wikipedia.org/wiki/Problem_des_Handlungsreisenden">TSP</a>, <a href="http://de.wikipedia.org/wiki/3-SAT">3-SAT</a>, <a href="https://de.wikipedia.org/wiki/Cliquenproblem">CLIQUE</a>, <a href="https://de.wikipedia.org/wiki/Dreifarbenproblem">3COLOR</a>, <a href="http://de.wikipedia.org/wiki/Exact_Cover">EXACT COVER</a>, <a href="http://de.wikipedia.org/wiki/Subset_Sum">SUBSET SUM</a>, <a href="http://de.wikipedia.org/wiki/Partitionierungsproblem">PARTITION</a></li>
   <li>Approximationen, Approximationsgüte</li>
 </ul>
 

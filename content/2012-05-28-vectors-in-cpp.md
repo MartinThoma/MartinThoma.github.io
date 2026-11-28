@@ -169,6 +169,6 @@ int main () {
 
 <h2>See also</h2>
 <ul>
-  <li>C++ Reference: <a href="http://www.cplusplus.com/reference/stl/vector/">General information</a> and <a href="http://www.cplusplus.com/reference/stl/vector/vector/">example</a></li>
+  <li>C++ Reference: <a href="https://cplusplus.com/reference/vector/vector/">General information</a> and <a href="https://cplusplus.com/reference/vector/vector/vector/">example</a></li>
   <li><a href="http://stackoverflow.com/questions/3131991/iterating-over-2-dimensional-stl-vector-c">Iterating over 2-dimensional STL vector C++</a></li>
 </ul>

@@ -79,6 +79,6 @@ The most interesting part might be the [interactive preprocessing experiments](h
 
 ## See also
 
-* [EteRNA](http://eternagame.org/web/)
-* Galaxy Zoo: [How to take part](http://www.galaxyzoo.org/how_to_take_part)
+* [EteRNA](https://eternagame.org/)
+* Galaxy Zoo: [How to take part](https://www.zooniverse.org/projects/zookeeper/galaxy-zoo)
 * Moon Zoo: [How to take part](http://www.moonzoo.org/how_to_take_part)

@@ -79,4 +79,4 @@ Other resources you might want to have a look at:
 * [Guest Post (Part I): Demystifying Deep Reinforcement Learning](https://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
 * [Human-level control through deep reinforcement learning](http://www.nature.com/nature/journal/v518/n7540/pdf/nature14236.pdf) by V. Mnih et al.
     * [Playing Atari with Deep Reinforcement Learning](http://arxiv.org/abs/1312.5602) on arXiv
-* [Deterministic Policy Gradient Algorithms](http://jmlr.org/proceedings/papers/v32/silver14.pdf)
+* [Deterministic Policy Gradient Algorithms](https://proceedings.mlr.press/v32/silver14.pdf)

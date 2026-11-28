@@ -52,9 +52,9 @@ $ pip install scikit-learn
 This should work without problems.
 
 Each classifier has a `fit` method and a `predict` method. See
-[iris example](http://scikit-learn.org/stable/auto_examples/svm/plot_iris.html)
+[iris example](https://scikit-learn.org/stable/auto_examples/svm/plot_iris_svc.html)
 to get a feeling for how to use it. It provides a lot of useful functions like
-[`train_test_split`](http://scikit-learn.org/stable/modules/generated/sklearn.cross_validation.train_test_split.html)
+[`train_test_split`](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
 and has awesome documentation.
 
 You don't need this for Lasagne, but it might be good to use sklearn and

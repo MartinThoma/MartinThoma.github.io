@@ -22,7 +22,7 @@ important so that people behave well.
 * German Sources
     * [Robert Koch Institut](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/nCoV.html)
     * Bundesregierung
-        * [Informationen zum neuartigen Coronavirus / Covid-19](https://www.infektionsschutz.de/coronavirus/)
+        * [Informationen zum neuartigen Coronavirus / Covid-19](https://www.infektionsschutz.de/themen/coronavirus/)
         * [Leitlinien gegen Ausbreitung des Coronavirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/leitlinien-bund-laender-1731000)
 
 ## What can we do...

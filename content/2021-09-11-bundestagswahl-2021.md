@@ -19,7 +19,7 @@ dazu.
 Seit März 2020 dominiert die [COVID-19-Pandemie](https://de.wikipedia.org/wiki/COVID-19-Pandemie) das Weltgeschehen. Spätestens seit 2005 mit dem [Kyoto-Protokoll](https://de.wikipedia.org/wiki/Kyoto-Protokoll) muss auch jedem Politiker klar sein, dass die [globale Erwärmung](https://de.wikipedia.org/wiki/Globale_Erw%C3%A4rmung) ein riesiges Problem ist:
 
 * 216 Millionen Klima-Flüchtlinge bis 2050[^1]. Das sind 216 Millionen Menschen, die aktuell in Regionen leben, die durch den Klimawandel unbewohnbar werden. Bei der [Flüchtlingskrise 2015](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Fl%C3%BCchtlingskrise) waren es gerade mal 627.000 Flüchtlinge. Wir reden also von 344x dieser Flüchtlingskrise!
-* Mehr Naturkatastrophen: [Hochwasser](https://de.wikipedia.org/wiki/Hochwasser_in_West-_und_Mitteleuropa_2021#Deutschland), [Dürren](https://de.wikipedia.org/wiki/D%C3%BCrre_in_Nordamerika_2020/21), [Hitzewellen](https://de.wikipedia.org/wiki/Hitzewelle_und_Waldbr%C3%A4nde_in_S%C3%BCdeuropa_und_der_T%C3%BCrkei_2021).
+* Mehr Naturkatastrophen: [Hochwasser](https://de.wikipedia.org/wiki/Hochwasser_in_West-_und_Mitteleuropa_2021#Deutschland), [Dürren](https://de.wikipedia.org/wiki/D%C3%BCrre_in_Nordamerika_2020%E2%80%932023), [Hitzewellen](https://de.wikipedia.org/wiki/Hitzewelle_und_Waldbr%C3%A4nde_in_S%C3%BCdeuropa_und_der_T%C3%BCrkei_2021).
 * Ernteausfälle: Die Naturkatastrophen wirken sich natürlich auch auf die Nahrungsmittelversorgung aus.
 
 Allerdings gibt es neben der COVID-19-Pandemie und der Klimakrise auch ein paar

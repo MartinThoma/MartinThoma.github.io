@@ -195,4 +195,4 @@ function [succ, pred] = succ_and_pred(n)
 
 * [GNU Octave](https://en.wikipedia.org/wiki/GNU_Octave)
 * [stackoverflow.com](http://stackoverflow.com/questions/tagged/octave?sort=votes)
-* [Documentation](https://www.gnu.org/software/octave/doc/interpreter/)
+* [Documentation](https://docs.octave.org/latest/)

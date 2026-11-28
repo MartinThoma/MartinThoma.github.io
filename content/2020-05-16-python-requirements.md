@@ -439,5 +439,5 @@ The following is mostly taken from Wikipedia and <a href="https://docs.python.or
 * [Why to keep requirements.txt + pip-compile and not go to pipenv + Pipfile](https://github.com/jazzband/pip-tools/issues/679#issuecomment-418251444)
 * [Managing Application Dependencies](https://packaging.python.org/tutorials/managing-dependencies/#managing-dependencies): poetry, hatch, pip-tools
 * [A Practical Guide to Using Setup.py](https://blog.godatadriven.com/setup-py)
-* [Wheel vs Egg](https://packaging.python.org/discussions/wheel-vs-egg/)
+* [Wheel vs Egg](https://packaging.python.org/en/latest/discussions/package-formats/)
 * [The Many Layers of Packaging](http://sedimental.org/the_packaging_gradient.html)

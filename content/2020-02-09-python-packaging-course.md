@@ -339,7 +339,7 @@ There are 3 common formats:
 * Egg
 * Wheel
 
-Egg is outdated and can be replaced by either source distributions or wheel ([source](https://packaging.python.org/discussions/wheel-vs-egg/)).
+Egg is outdated and can be replaced by either source distributions or wheel ([source](https://packaging.python.org/en/latest/discussions/package-formats/)).
 
 ## Package manager
 

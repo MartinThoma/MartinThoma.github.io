@@ -12,7 +12,7 @@ medium_url: https://medium.com/plain-and-simple/localization-vs-internationaliza
 ---
 Internationalization is the process of making your software easy to adapt to different languages or regions.
 
-Internationalization is often abbreviated as i18n. In a website, i18n can mean using Babel projects (e.g. [flask-babel](https://pypi.org/project/Flask-Babel/) in Python, [gettext](https://www.php.net/manual/en/intro.gettext.php) in PHP, [FormatJS](https://formatjs.io/) in JavaScript, …).
+Internationalization is often abbreviated as i18n. In a website, i18n can mean using Babel projects (e.g. [flask-babel](https://pypi.org/project/Flask-Babel/) in Python, [gettext](https://www.php.net/manual/en/book.gettext.php) in PHP, [FormatJS](https://formatjs.io/) in JavaScript, …).
 
 Localization is the process of adapting your software to a different language or region.
 

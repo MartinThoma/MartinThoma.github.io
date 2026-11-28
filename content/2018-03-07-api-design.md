@@ -424,4 +424,4 @@ send very expensive queries, so you need limits for query depth and complexity.
 * My article about [REST](../rest/)
 * [RESTful API Design. Best Practices in a Nutshell.](https://phauer.com/2015/restful-api-design-best-practices/)
 * [jsonapi.org](https://jsonapi.org/format/#status)
-* [OWASP API Security Top 10](https://owasp.org/API-Security/)
+* [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)

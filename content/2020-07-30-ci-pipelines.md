@@ -133,7 +133,7 @@ I’ve added a CircleCI check to mpu and, of course, the badge should not be mis
 
 ## GitLab CI
 
-[GitLab CI](https://docs.gitlab.com/ee/ci/yaml/README.html) is similar to GitHub Actions in the sense that it is also integrated into the platform. You use a `.gitlab-ci.yml` file to configure it. However, I like GitLab CI way more as it just seems so much cleaner.
+[GitLab CI](https://docs.gitlab.com/ci/yaml/) is similar to GitHub Actions in the sense that it is also integrated into the platform. You use a `.gitlab-ci.yml` file to configure it. However, I like GitLab CI way more as it just seems so much cleaner.
 
 Let’s take the linter [Flake8](https://gitlab.com/pycqa/flake8) as an example. Their [.gitlab-ci.yml](https://gitlab.com/pycqa/flake8/-/blob/master/.gitlab-ci.yml) is a bit lengthy, so I’ve shortened it to only the test stage. They have a build and a release stage as well:
 

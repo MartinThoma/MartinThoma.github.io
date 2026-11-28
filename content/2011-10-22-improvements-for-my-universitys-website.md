@@ -114,7 +114,7 @@ The start page should have an auto-detectable RSS-Feed. It can be added with the
 ```
 
 <h2>Use HTML5 input tags</h2>
-HTML5 input tags can much more than the old ones. You can define <a href="http://www.w3schools.com/html5/att_input_autofocus.asp">autofocus</a> for the first element, <a href="http://www.w3schools.com/html5/att_input_placeholder.asp">placeholders</a>, <a href="http://www.w3schools.com/html5/att_input_autocomplete.asp">autocomplete</a>=off for password fields at the registration, <a href="http://www.w3schools.com/html5/att_input_pattern.asp">patterns</a> for clients side validation and <a href="http://www.w3schools.com/html5/att_input_type.asp">much more types</a> than text and password. Old browsers automatically fall back into a simple text input field.
+HTML5 input tags can much more than the old ones. You can define <a href="https://www.w3schools.com/tags/att_input_autofocus.asp">autofocus</a> for the first element, <a href="https://www.w3schools.com/tags/att_input_placeholder.asp">placeholders</a>, <a href="https://www.w3schools.com/tags/att_input_autocomplete.asp">autocomplete</a>=off for password fields at the registration, <a href="https://www.w3schools.com/tags/att_input_pattern.asp">patterns</a> for clients side validation and <a href="https://www.w3schools.com/tags/att_input_type.asp">much more types</a> than text and password. Old browsers automatically fall back into a simple text input field.
 
 Examples for pages that could be improved:
 <ul>

@@ -192,4 +192,4 @@ if __name__ == "__main__":
 * [www.gaussianprocess.org](http://www.gaussianprocess.org/): The definitive book about gaussian processes. It's freely available online!
 * [Wikipedia](https://en.wikipedia.org/wiki/Kriging)
 * sklearn: [Gaussian Processes](http://scikit-learn.org/stable/modules/gaussian_process.html)
-* sklearn: [Gaussian Processes regression: basic introductory example](http://scikit-learn.org/stable/auto_examples/gaussian_process/plot_gp_regression.html)
+* sklearn: [Gaussian Processes regression: basic introductory example](https://scikit-learn.org/stable/auto_examples/gaussian_process/plot_gpr_noisy_targets.html)

@@ -738,7 +738,7 @@ Slide name: `V13_2015-06-09_NNlearning-tricks.pdf`
 
         Besser: Entferne Verbindungen, die geringen Einfluss auf die
         Fehlerfunktion haben.</dd>
-    <dt><dfn>Cascade Correlation</dfn> (siehe Fahlman und Lebiere: <a href="http://papers.nips.cc/paper/207-the-cascade-correlation-learning-architecture.pdf">The Cascade-Correlation Learning Architecture</a>)</dt>
+    <dt><dfn>Cascade Correlation</dfn> (siehe Fahlman und Lebiere: <a href="https://proceedings.neurips.cc/paper_files/paper/1989/hash/69adc1e107f7f7d035d7baf04342e1ca-Abstract.html">The Cascade-Correlation Learning Architecture</a>)</dt>
     <dd>Cascade Correlation ist ein konstruktiver Algorithmus zum Erzeugen
         von Feed-Forward Neuronalen Netzen. Diese haben eine andere Architektur
         als typische multilayer Perceptrons. Bei Netzen, welche durch
@@ -749,7 +749,7 @@ Slide name: `V13_2015-06-09_NNlearning-tricks.pdf`
         <iframe width="512" height="288" src="https://www.youtube-nocookie.com/embed/1E3XZr-bzZ4" frameborder="0" allowfullscreen></iframe>
         <br/>
         Siehe <a href="http://datascience.stackexchange.com/q/9672/8820">How exactly does adding a new unit work in Cascade Correlation?</a></dd>
-    <dt><dfn>Meiosis Netzwerke</dfn> (siehe Stephen Jose Hanson: <a href="http://papers.nips.cc/paper/227-meiosis-networks.pdf">Meiosis Networks</a>)</dt>
+    <dt><dfn>Meiosis Netzwerke</dfn> (siehe Stephen Jose Hanson: <a href="https://proceedings.neurips.cc/paper_files/paper/1989/hash/705f2172834666788607efbfca35afb3-Abstract.html">Meiosis Networks</a>)</dt>
     <dd>Meiosis Netzwerke bauen ein neuronales Netz auf. Sie beginnen mit einer
         einzelnen hidden Unit. Diese hidden Unit wird aufgespalten, wenn die
         "Unsicherheit" zu groß ist (vgl. Paper für Kriterium; vgl. <a href="http://www.shortscience.org/paper?bibtexKey=conf/nips/Hanson89#martinthoma">summary</a>).<br/>
@@ -986,8 +986,8 @@ See also:
 
 **Growing approaches**
 
-* Fahlman, Lebiere: [The Cascade-Correlation Learning Architecture](http://papers.nips.cc/paper/207-the-cascade-correlation-learning-architecture.pdf). 1989.
-* Hanson: [Meiosis Networks](http://papers.nips.cc/paper/227-meiosis-networks.pdf). 1990.
+* Fahlman, Lebiere: [The Cascade-Correlation Learning Architecture](https://proceedings.neurips.cc/paper_files/paper/1989/hash/69adc1e107f7f7d035d7baf04342e1ca-Abstract.html). 1989.
+* Hanson: [Meiosis Networks](https://proceedings.neurips.cc/paper_files/paper/1989/hash/705f2172834666788607efbfca35afb3-Abstract.html). 1990.
 * Côté, Larochelle: [An Infinite Restricted Boltzmann Machine](http://arxiv.org/abs/1502.02476). 2015
 
 **Pruning approaches**
@@ -1123,7 +1123,7 @@ Neuronale Netze kann man durch folgende Kriterien miteinander vergleichen:
 
 There are a couple of publications which deal with LR scheduling:
 
-* [Note on Learning Rate Schedules for Stochastic Optimization ](http://papers.nips.cc/paper/400-note-on-learning-rate-schedules-for-stochastic-optimization.pdf)
+* [Note on Learning Rate Schedules for Stochastic Optimization ](https://proceedings.neurips.cc/paper_files/paper/1990/hash/18d8042386b79e2c279fd162df0205c8-Abstract.html)
 * [No More Pesky Learning Rates](https://arxiv.org/pdf/1206.1106.pdf)
 * [Optimizing Gradient Descent](http://sebastianruder.com/optimizing-gradient-descent/)
 

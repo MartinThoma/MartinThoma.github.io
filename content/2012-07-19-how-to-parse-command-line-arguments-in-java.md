@@ -144,7 +144,7 @@ Note: <a href="http://stackoverflow.com/q/7834111/562769">How can I prevent Ecli
 
 <h2>Commons CLI</h2>
 <h3>Installation</h3>
-As for args4j, they offer a jar file which is in <a href="http://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.apache.org/dist//commons/cli/binaries/commons-cli-1.2-bin.tar.gz">commons-cli-1.2-bin.tar.gz</a> on the <a href="http://commons.apache.org/cli/download_cli.cgi">download-page</a>.
+As for args4j, they offer a jar file which is in <a href="https://archive.apache.org/dist/commons/cli/binaries/commons-cli-1.2-bin.tar.gz">commons-cli-1.2-bin.tar.gz</a> on the <a href="http://commons.apache.org/cli/download_cli.cgi">download-page</a>.
 
 If you just want to test if you have the required packages, copy this piece of code to Eclipse:
 ```java
@@ -166,6 +166,6 @@ I have not found a single, complete and working usage example.
 <ul>
   <li><a href="http://stackoverflow.com/q/367706/562769">Is there a good command line argument parser for Java?</a> - A lot of other command line parsers are mentioned for Java.</li>
   <li><a href="http://args4j.kohsuke.org/args4j/apidocs/">args4j JavaDoc</a></li>
-  <li><a href="http://commons.apache.org/cli/api-release/index.html">Apache CLI JavaDoc</a></li>
+  <li><a href="https://commons.apache.org/proper/commons-cli/apidocs/index.html">Apache CLI JavaDoc</a></li>
   <li><a href="../how-to-parse-command-line-arguments-in-python/">How to parse command line arguments in Python</a></li>
 </ul>

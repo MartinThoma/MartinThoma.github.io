@@ -160,9 +160,9 @@ JavaScript and hence have all the advantages of JavaScript:
   old and stable.
     * A lot of developers know at least a little bit of JavaScript.
     * The ecosystem is mature.
-        * [npm](http://en.wikipedia.org/wiki/Npm_(software)) and [bower](http://en.wikipedia.org/wiki/Bower_(software)) for package management
+        * [npm](http://en.wikipedia.org/wiki/Npm_(software)) and [bower](https://bower.io/) for package management
         * [Backbone.js](http://en.wikipedia.org/wiki/Backbone.js) / [AngularJS](http://en.wikipedia.org/wiki/AngularJS) for MVP / MVC.
-        * [Unit.js](http://en.wikipedia.org/wiki/Unit.js) for unit testing.
+        * [Unit.js](https://unitjs.com/) for unit testing.
         * [Grunt](http://gruntjs.com/) as a task runner.
         * [Sequelize](http://docs.sequelizejs.com/en/latest/) as an ORM.
         * [Karma](http://karma-runner.github.io/0.12/index.html): Test runner
@@ -192,7 +192,7 @@ statically-typed, compiled language developed by Google. It first appeared in
 
 * Go offers the basic tools you need for web development:
     * [martini](http://martini.codegangsta.io/)/
-      [Gin Gonic](https://gin-gonic.github.io/gin/): A web development framework
+      [Gin Gonic](https://gin-gonic.com/): A web development framework
     * [mustache](https://github.com/hoisie/mustache) for templates
     * [gorm](https://github.com/jinzhu/gorm): ORM
 * [Good tutorial](https://tour.golang.org/) and also some [material for web development](https://golang.org/doc/articles/wiki/)

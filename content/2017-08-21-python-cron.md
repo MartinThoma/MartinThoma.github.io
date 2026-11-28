@@ -235,6 +235,6 @@ if __name__ == "__main__":
 ## See also
 
 * [`schedule`](https://docs.python.org/2/library/sched.html#sched.scheduler): defines a class which implements a general purpose event scheduler
-* [Pyro4](https://pythonhosted.org/Pyro4/index.html): build applications in which objects can talk to each other over the network
+* [Pyro4](https://pyro4.readthedocs.io/en/stable/index.html): build applications in which objects can talk to each other over the network
 * [`subprocess` vs `multiprocessing`](https://stackoverflow.com/a/13607111/562769)
 * [PEP 3143](https://www.python.org/dev/peps/pep-3143/)

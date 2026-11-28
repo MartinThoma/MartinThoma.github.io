@@ -58,7 +58,7 @@ them. Not when they were published.
 ### Weight Initialization
 
 <ol>
-    <li>X. Glorot and Y. Bengio, “<a href="http://www.jmlr.org/proceedings/papers/v9/glorot10a/glorot10a.pdf?hc_location=ufi">Understanding the difficulty of training deep feedforward neural networks</a>.” in Aistats, vol. 9, 2010, pp. 249–256. (<a href="https://www.shortscience.org/paper?bibtexKey=journals/jmlr/GlorotB10">summary</a>)</li>
+    <li>X. Glorot and Y. Bengio, “<a href="https://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf">Understanding the difficulty of training deep feedforward neural networks</a>.” in Aistats, vol. 9, 2010, pp. 249–256. (<a href="https://www.shortscience.org/paper?bibtexKey=journals/jmlr/GlorotB10">summary</a>)</li>
     <li>A. M. Saxe, J. L. McClelland, and S. Ganguli, “<a href="https://arxiv.org/abs/1312.6120">Exact solutions to
 the nonlinear dynamics of learning in deep linear neural networks</a>,”
 arXiv preprint arXiv:1312.6120, Dec. 2013. (<a href="https://www.shortscience.org/paper?bibtexKey=journals/corr/1312.6120">summary</a>)</li>

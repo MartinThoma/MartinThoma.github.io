@@ -175,7 +175,7 @@ print(
 While looking at the MNIST example, I made a couple of observations. Let's
 begin with the nice parts:
 
-* Tensor Flow has usable documentation (e.g. [The neural network part](http://tensorflow.org/api_docs/python/nn.md)). Not as great as Lasagne, where you have lots of details (e.g. [activation functions](http://lasagne.readthedocs.org/en/latest/modules/nonlinearities.html#lasagne.nonlinearities.sigmoid))
+* Tensor Flow has usable documentation (e.g. [The neural network part](https://www.tensorflow.org/api_docs/python/tf/nn)). Not as great as Lasagne, where you have lots of details (e.g. [activation functions](http://lasagne.readthedocs.org/en/latest/modules/nonlinearities.html#lasagne.nonlinearities.sigmoid))
 * Seems to be quite easy to use.
 * Seems to be well-tested by simply being used in many different projects by
   Google.

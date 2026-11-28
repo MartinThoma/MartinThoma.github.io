@@ -146,7 +146,7 @@ $\Phi_2 \circ \Phi_1 : V \rightarrow X, x \mapsto \Phi_2 \circ \Phi_1(x) := \Phi
 Der Rang der Abbildungsmatrix entspricht der Dimension des Bildes der Abbildung.
 <h2>Siehe auch</h2>
 <ul>
-	<li>Wikipedia: <a href="http://de.wikipedia.org/wiki/Vektorraum">Vektorraum</a>, <a href="http://de.wikipedia.org/wiki/Abbildungsmatrix">Abbildungsmatrix</a>, <a href="http://de.wikipedia.org/wiki/Rang_(Mathematik)">Rang</a></li>
+	<li>Wikipedia: <a href="http://de.wikipedia.org/wiki/Vektorraum">Vektorraum</a>, <a href="http://de.wikipedia.org/wiki/Abbildungsmatrix">Abbildungsmatrix</a>, <a href="https://de.wikipedia.org/wiki/Rang_(Lineare_Algebra)">Rang</a></li>
 	<li><a title="Wie bestimme ich die Basiswechselmatrix?" href="../wie-bestimme-ich-die-basiswechselmatrix/">Wie bestimme ich die Basiswechselmatrix?</a></li>
 	<li>Skript von Prof. Dr. Leunzinger, ab S. 101 (im passwortgeschützten <a href="https://studium.kit.edu/sites/vab/0x869D2B3648EA0D498D68FE4A6098E555/Vorlesungsunterlagen/Forms/AllItems.aspx">VAB</a>)</li>
 </ul>

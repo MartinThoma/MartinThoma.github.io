@@ -107,7 +107,7 @@ Sie ist also nicht schöner oder einfacher geworden, hat aber eine bestimmte Str
     <li>Uwe Schöning: <i>Theoretische Informatik- kurz gefasst</i>. 5.&nbsp;Auflage. Spektrum Akademischer Verlag, Heidelberg <span style="white-space:nowrap;">2008</span>, ISBN 978-3-8274-1824-1, S.&nbsp;44, <span class="plainlinks-print"><a rel="nofollow" class="external text" href="http://d-nb.info/986529222">DNB 986529222</a></span>.</li>
     <li>KIT:
 <ul>
-<li><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/tgi_skript_ws11.pdf">Skript</a> von Prof. Dr. Dorothea Wagner, S. 98</li>
-<li><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/uebung7.pdf">Übung</a> vom 02.02.2012 - Hier ist ein sehr gutes, detailliertes Beispiel! </li>
+<li><a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/tgi_skript_ws11.pdf">Skript</a> von Prof. Dr. Dorothea Wagner, S. 98</li>
+<li><a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/uebung7.pdf">Übung</a> vom 02.02.2012 - Hier ist ein sehr gutes, detailliertes Beispiel! </li>
 </ul></li>
 </ul>

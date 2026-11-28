@@ -39,13 +39,13 @@ Worse alternatives:
 
 ## Forms
 
-[Flask-WTF](https://flask-wtf.readthedocs.io/en/stable/) is for creating forms,
+[Flask-WTF](https://flask-wtf.readthedocs.io/) is for creating forms,
 including CSRF, file upload, and reCAPTCHA.
 
 
 ## E-Mail
 
-[Flask-Mail](https://pythonhosted.org/Flask-Mail/) provides a simple interface
+[Flask-Mail](https://flask-mail.readthedocs.io/en/latest/) provides a simple interface
 to set up SMTP with your Flask application and to send messages from your views
 and scripts.
 
@@ -146,5 +146,5 @@ Flask-Mail.
 
 ## Also
 
-* [Flask-Security](https://pythonhosted.org/Flask-Security/)
+* [Flask-Security](https://flask-security.readthedocs.io/en/latest/)
 * [Flask-User](https://flask-user.readthedocs.io/en/latest/)

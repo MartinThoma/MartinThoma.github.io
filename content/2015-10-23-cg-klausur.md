@@ -984,7 +984,7 @@ Software
 
 * OpenGL
     * OpenGL [Tutorial 3 : Matrices](http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/)
-    * [OpenGL Cheat Sheet](http://www.khronos.org/files/opengl45-quick-reference-card.pdf)
+    * [OpenGL Cheat Sheet](https://www.khronos.org/files/opengl45-quick-reference-card.pdf)
     * [glBegin](https://wiki.delphigl.com/index.php/glBegin) / [2](https://www.opengl.org/sdk/docs/man2/xhtml/glBegin.xml)
 * [Terragen](http://planetside.co.uk/products/terragen3): Erzeugung von Landschaften
 * [xfrog](http://xfrog.com/): Erzeugung von Pflanzen

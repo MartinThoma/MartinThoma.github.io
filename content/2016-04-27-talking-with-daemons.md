@@ -38,7 +38,7 @@ is not in the same address space as the calling function. So basically code in
 program A calls code from program B.
 
 In Python, this is actually pretty easy to use with
-[Pyro](https://pythonhosted.org/Pyro4/).
+[Pyro](https://pyro4.readthedocs.io/en/stable/).
 
 
 ## Server
@@ -198,8 +198,8 @@ resulting in about 0.004s from sending to receiving.
 ## A small chat
 
 You could implement a very simple chat with this. I only have version 3.16 of
-[Pyro](https://pythonhosted.org/Pyro4/) which seems not to have
-[callbacks](https://pythonhosted.org/Pyro4/clientcode.html#pyro-callbacks) so
+[Pyro](https://pyro4.readthedocs.io/en/stable/) which seems not to have
+[callbacks](https://pyro4.readthedocs.io/en/stable/clientcode.html#pyro-callbacks) so
 that the server can inform the client when a new message is there. This means
 the following toy implementation expects the user to send messages to receive
 the current ones. Not nice, but I just wanted to give it a try:

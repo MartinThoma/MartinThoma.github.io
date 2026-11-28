@@ -201,7 +201,7 @@ solution. The following is a list of common RNGs:
             <td><a href="https://en.wikipedia.org/wiki/Salsa20#ChaCha20_adoption">ChaCha20</a>[^3]</td>
             <td class="text-center">?</td>
             <td class="text-center">?</td>
-            <td><a href="https://rust-random.github.io/rand/rand/rngs/struct.StdRng.html">Rust</a></td>
+            <td><a href="https://docs.rs/rand/latest/rand/rngs/struct.StdRng.html">Rust</a></td>
         </tr>
         <tr>
             <td><a href="https://en.wikipedia.org/wiki/Xorshift">xorshift128+</a></td>

@@ -24,7 +24,7 @@ you.
 
 ### Data Formats
 
-* [Pypdf2](https://pythonhosted.org/PyPDF2/)
+* [`pypdf`](https://pypdf.readthedocs.io/en/stable/)
 * [HDF5](https://support.hdfgroup.org/HDF5/): [read & write](https://stackoverflow.com/a/41586571/562769)
 * [`msgpack`](https://msgpack.org): [read & write](https://stackoverflow.com/questions/43442194/how-do-i-read-and-write-with-msgpack)
 * [PyYAML](http://pyyaml.org/wiki/PyYAML)
@@ -49,7 +49,7 @@ you.
 * [Tensorflow](https://www.tensorflow.org): Create neural networks
     * [Keras](https://keras.io): Create neural networks more easily
 * [sklearn](http://scikit-learn.org/stable/index.html): Various machine learning stuff
-* [gym](https://gym.openai.com): Creating environments for reinforcement learning
+* [gym](https://gymlibrary.dev/): Creating environments for reinforcement learning
 * [`clana`](https://github.com/MartinThoma/clana)
 
 

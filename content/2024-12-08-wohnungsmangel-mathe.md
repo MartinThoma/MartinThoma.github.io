@@ -559,7 +559,7 @@ Kerngebiet besitzen.
 
 ### Wohngeld
 
-[Wohngeld](https://de.wikipedia.org/wiki/Wohngeld_(Deutschland)) bekommen Haushalte
+[Wohngeld](https://de.wikipedia.org/wiki/Wohngeld) bekommen Haushalte
 mit geringem Einkommen, die kein Bürgergeld beziehen, z.B. Geringverdiener und
 Rentner. Wer gerade den Job verloren hat, bekommt die Wohnkosten über das
 Bürgergeld erstattet. Das Wohngeld sollte nur zeitlich begrenzt gezahlt werden,

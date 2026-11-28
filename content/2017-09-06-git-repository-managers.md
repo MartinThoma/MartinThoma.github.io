@@ -159,27 +159,27 @@ share complete repositories, but you can also [share patches with git](https://w
     <tr>
         <td>Issue Tracker</td>
         <td><a href="https://gitlab.com/hoanghoan/demo/issues"><span style="color:green;" title="Yes">&#10004;</span></a></td>
-        <td><a href="https://bitbucket.org/cffi/cffi/issues?status=new&status=open"><span style="color:green;" title="Yes">&#10004;</span></a></td>
+        <td><a href="https://github.com/python-cffi/cffi/issues"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://try.gogs.io/vac/bit-runner"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://try.gitea.io/VonC/talks"><span style="color:green;" title="Yes">&#10004;</span></a></td>
     </tr>
     <tr>
         <td>Pull Requests</td>
         <td><a href="https://gitlab.com/hoanghoan/demo/merge_requests"><span style="color:green;" title="Yes">&#10004;</span></a></td>
-        <td><a href="https://bitbucket.org/cffi/cffi/pull-requests/"><span style="color:green;" title="Yes">&#10004;</span></a></td>
+        <td><a href="https://github.com/python-cffi/cffi/pulls"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://github.com/gogits/gogs/issues/1597#issuecomment-193026382"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://try.gitea.io/VonC/talks"><span style="color:green;" title="Yes">&#10004;</span></a></td>
     </tr>
     <tr>
         <td>Wiki</td>
         <td><a href="https://gitlab.com/hoanghoan/demo/wikis/home"><span style="color:green;" title="Yes">&#10004;</span></a></td>
-        <td><a href="https://bitbucket.org/cffi/cffi/wiki/Home"><span style="color:green;" title="Yes">&#10004;</span></a></td>
+        <td><a href="https://github.com/python-cffi/cffi"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://try.gogs.io/vac/bit-runner"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://try.gitea.io/VonC/talks"><span style="color:green;" title="Yes">&#10004;</span></a></td>
     </tr>
     <tr>
         <td><a href="https://git-lfs.github.com/">Git LFS</a></td>
-        <td><a href="https://docs.gitlab.com/ee/workflow/lfs/manage_large_binaries_with_git_lfs.html"><span style="color:green;" title="Yes">&#10004;</span></a></td>
+        <td><a href="https://docs.gitlab.com/topics/git/lfs/"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://confluence.atlassian.com/bitbucket/git-large-file-storage-in-bitbucket-829078514.html"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://github.com/gogits/gogs/issues/1322"><span style="color:red;" title="No">&#10008;</span></a></td>
         <td><a href="https://github.com/go-gitea/gitea/pull/122"><span style="color:green;" title="Yes">&#10004;</span></a></td>
@@ -189,7 +189,7 @@ share complete repositories, but you can also [share patches with git](https://w
         <td><span style="color:green;" title="Yes">&#10004;</span></td>
         <td><a href="https://confluence.atlassian.com/bitbucketserver/connecting-bitbucket-server-to-an-existing-ldap-directory-776640403.html"><span style="color:green;" title="Yes">&#10004;</span></a></td>
         <td><a href="https://discuss.gogs.io/t/how-to-configure-ldap-in-gogs/767/2"><span style="color:green;" title="Yes">&#10004;</span></a></td>
-        <td><a href="https://github.com/go-gitea/gitea/blob/master/modules/auth/ldap/ldap.go"><span style="color:green;" title="Yes">&#10004;</span></a></td>
+        <td><a href="https://github.com/go-gitea/gitea/tree/main/services/auth/source/ldap"><span style="color:green;" title="Yes">&#10004;</span></a></td>
     </tr>
 </table>
 

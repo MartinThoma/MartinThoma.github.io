@@ -81,7 +81,7 @@ allerdings kann es auch passieren, dass Kinder in Deutschland geboren werden und
 
 Flüchtlinge werden durch die [Genfer Flüchtlingskonvention](https://de.wikipedia.org/wiki/Abkommen_%C3%BCber_die_Rechtsstellung_der_Fl%C3%BCchtlinge) geschützt.
 Insbesondere beinhaltet es völkerrechtlich das [Verbot der Ausweisung und
-Zurückweisung](https://de.wikipedia.org/wiki/Non-Refoulement) von Flüchtlingen.
+Zurückweisung](https://de.wikipedia.org/wiki/Grundsatz_der_Nichtzur%C3%BCckweisung) von Flüchtlingen.
 Der Gedanke ist, dass man Menschen
 nicht in den Tod schicken sollte.
 

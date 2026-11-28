@@ -89,7 +89,7 @@ electricity.
 * **Energy retailers**: Companies that sell electricity to consumers:
     * [Octopus Energy](https://en.wikipedia.org/wiki/Octopus_Energy)
     * [OVO Energy](https://en.wikipedia.org/wiki/Ovo_Energy)
-    * [E wie Einfach](https://en.wikipedia.org/wiki/E_wie_einfach)
+    * [E wie Einfach](https://de.wikipedia.org/wiki/E_wie_einfach)
     * [Yello Strom](https://de.wikipedia.org/wiki/Yello_Strom)
     * [Tibber](https://en.wikipedia.org/wiki/Tibber)
 

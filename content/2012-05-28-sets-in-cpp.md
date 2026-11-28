@@ -51,7 +51,7 @@ int main() {
 }
 ```
 
-As find is logarithmic in `size()` (source: <a href="http://www.cplusplus.com/reference/stl/set/find/">C++ Reference</a>), the membership test is also in $\mathcal{O}(\log(n))$.
+As find is logarithmic in `size()` (source: <a href="https://cplusplus.com/reference/set/set/find/">C++ Reference</a>), the membership test is also in $\mathcal{O}(\log(n))$.
 
 <h2>Sets of structs</h2>
 If you want to create a set of structs, you have to create a comparator:
@@ -66,6 +66,6 @@ bool operator<(const Edge&amp; left, const Edge&amp; right)
 ```
 <h2>See also</h2>
 <ul>
-  <li>C++ Reference: <a href="http://www.cplusplus.com/reference/stl/set/">general information</a> and <a href="http://www.cplusplus.com/reference/stl/set/set/">example</a></li>
+  <li>C++ Reference: <a href="https://cplusplus.com/reference/set/set/">general information</a> and <a href="https://cplusplus.com/reference/set/set/set/">example</a></li>
   <li><a href="http://stackoverflow.com/questions/1701067/how-to-check-that-an-element-is-in-a-stdset">How to check that an element is in a std::set?</a></li>
 </ul>

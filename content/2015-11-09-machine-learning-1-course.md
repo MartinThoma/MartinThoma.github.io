@@ -472,7 +472,7 @@ Algorithmen:
 
 #### <a name="td-learning"></a> TD-Learning
 
-* R. Sutton und A. Barto: [Temporal-Difference Learning](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node60.html). 1998.
+* R. Sutton und A. Barto: [Temporal-Difference Learning](http://incompleteideas.net/book/ebook/node60.html). 1998.
 
 Der TD-Learning-Algorithmus beschäftigt sich mit dem Schätzen der Value-Funktion
 $V^\pi$ für eine gegebene Strategie $\pi$. Das wird auch <i>policy evaluation</i>
@@ -622,7 +622,7 @@ Slide name: `MLI_05_Neuronale_Netze_slides1.pdf`
   * [Google TensorFlow](../tensor-flow-quick/)
 
 <dl>
-    <dt><dfn>Cascade Correlation</dfn> (siehe Fahlman und Lebiere: <a href="http://papers.nips.cc/paper/207-the-cascade-correlation-learning-architecture.pdf">The Cascade-Correlation Learning Architecture</a>)</dt>
+    <dt><dfn>Cascade Correlation</dfn> (siehe Fahlman und Lebiere: <a href="https://proceedings.neurips.cc/paper_files/paper/1989/hash/69adc1e107f7f7d035d7baf04342e1ca-Abstract.html">The Cascade-Correlation Learning Architecture</a>)</dt>
     <dd>Cascade Correlation ist ein konstruktiver Algorithmus zum Erzeugen
         von Feed-Forward Neuronalen Netzen. Diese haben eine andere Architektur
         als typische multilayer Perceptrons. Bei Netzen, welche durch

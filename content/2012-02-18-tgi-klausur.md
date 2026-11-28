@@ -9,14 +9,14 @@ category: German posts
 tags: Klausur, University
 featured_image: 2012/02/klausur-test-thumbnail.jpg
 ---
-<div class="info">Ich habe im WS 2011/2012 bei Frau <a href="http://i11www.iti.uni-karlsruhe.de/en/members/dorothea_wagner/index">Prof. Dr. Wagner</a> die TGI-Klausur am KIT geschrieben. Hierfür entstand dieser Artikel.</div>
+<div class="info">Ich habe im WS 2011/2012 bei Frau <a href="https://i11www.iti.kit.edu/en/members/dorothea_wagner/index">Prof. Dr. Wagner</a> die TGI-Klausur am KIT geschrieben. Hierfür entstand dieser Artikel.</div>
 
 Für die Klausur in den Theoretischen Grundlagen der Informatik sollte man Folgendes auf jeden Fall wissen:
 
 <ul>
     <li>Wie konstruiert man mittels <strong>Potenzmengen</strong> einen äquivalenten deterministischen endlichen Automaten zu einem nichtdeterministischen? &rarr; <a href="../konstruktion-eines-deterministischen-endlichen-automaten-aus-einem-nicht-deterministischem/" title="Konstruktion eines deterministischen endlichen Automaten aus einem nicht-deterministischem">Antwort</a></li>
 	<li>Wie bringt man eine Grammatik in <strong>Chomsky-Normalform</strong>? &rarr; <a href="../konstruktion-der-chomsky-normalform/" title="Konstruktion der Chomsky-Normalform">Antwort</a>.</li>
-	<li>Was macht der <strong>CYK-Algorithmus</strong> und wie funktioniert er? &rarr; siehe <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/uebung7.pdf">Beispiel</a> ab Folie 15</li>
+	<li>Was macht der <strong>CYK-Algorithmus</strong> und wie funktioniert er? &rarr; siehe <a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/uebung7.pdf">Beispiel</a> ab Folie 15</li>
 	<li>Was ist die <strong>Chomsky-Hierarchie</strong>, welche Grammatiken gibt es und mit welchen Operationen sind sie <strong>abgeschlossen</strong>? &rarr; <a href="../sprachen-automaten-und-grammatiken/" title="Sprachen, Automaten und Grammatiken: Ein Überblick">Antwort</a>.</li>
 	<li>Was ist das Postsche Korrespondenzproblem?</li>
 	<li>Welche <strong>Komplexitätsklassen</strong> sind $\cal P, NP, NPC, DTAPE, NTAPE, NPI$? &rarr; <a href="../komplexitatsklassen-in-der-informatik-ein-uberblick/" title="Komplexitätsklassen in der Informatik: Ein Überblick">Antwort</a></li>
@@ -42,16 +42,16 @@ $L_1 \setminus L_2 = \{aba, bab\}$[^3]</li>
 </ul>
 
 <h2>Termin</h2>
-<strong>Datum</strong>: Mittwoch, der 22.02.2012 um 14:00 Uhr (siehe <a href="http://i11www.iti.uni-karlsruhe.de/teaching/winter2011/tgi/index">Vorlesungswebsite</a>)<br/>
-<strong>Ort</strong>: Steht <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/anmeldung.pdf">hier</a>. Ich schreibe im Tulla, manche noch im Gaede und andere im HS a. F., Daimler oder Benz. Laut dieser Liste schreiben 295 Personen diese Klausur!<br/>
-<strong>Dauer</strong>: 120 min. (siehe <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/tgi1112-t1.pdf">erste Folie</a>)<br/>
+<strong>Datum</strong>: Mittwoch, der 22.02.2012 um 14:00 Uhr (siehe <a href="https://i11www.iti.kit.edu/teaching/winter2011/tgi/index">Vorlesungswebsite</a>)<br/>
+<strong>Ort</strong>: Steht <a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/anmeldung.pdf">hier</a>. Ich schreibe im Tulla, manche noch im Gaede und andere im HS a. F., Daimler oder Benz. Laut dieser Liste schreiben 295 Personen diese Klausur!<br/>
+<strong>Dauer</strong>: 120 min. (siehe <a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/tgi1112-t1.pdf">erste Folie</a>)<br/>
 <strong>Punkte</strong>: Bisher waren es meist ca. 60, von denen man 20 zum Bestehen benötigt hat.<br/>
-<strong>Übungsschein</strong>: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/scheine.pdf">Liste</a> der 195 Leute, die ihn bestanden haben. Der Übungsschein bringt einen Klausurbonus. Allerdings habe ich keine Ahnung, wie hoch dieser ist.
+<strong>Übungsschein</strong>: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/scheine.pdf">Liste</a> der 195 Leute, die ihn bestanden haben. Der Übungsschein bringt einen Klausurbonus. Allerdings habe ich keine Ahnung, wie hoch dieser ist.
 edit: Die Klausurnote verbessert sich um 0,3 (Danke Alexander ☺)<br/>
 
 
 <h2>Klausurergebnisse</h2>
-Die Klausurergebnisse sind nun <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/notenhk.pdf">öffentlich</a>. Die Liste scheint nach Matrikelnummer sortiert zu sein ... tolle Anonymisierung, da wir ja auch im Saal nach Matrikelnummern sortiert waren. Und falls irgendjemand es vergessen hat: Hier ist die <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/anmeldung.pdf">öffentliche Liste der Matrikelnummern</a>. Tja, so werden wir verschaukelt, was den Datenschutz angeht.
+Die Klausurergebnisse sind nun <a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/notenhk.pdf">öffentlich</a>. Die Liste scheint nach Matrikelnummer sortiert zu sein ... tolle Anonymisierung, da wir ja auch im Saal nach Matrikelnummern sortiert waren. Und falls irgendjemand es vergessen hat: Hier ist die <a href="https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/anmeldung.pdf">öffentliche Liste der Matrikelnummern</a>. Tja, so werden wir verschaukelt, was den Datenschutz angeht.
 
 edit: Das Leck scheint ausgebessert worden zu sein. Nun sind die Noten nach Klausur-ID sortiert. Sehr schön ☺
 

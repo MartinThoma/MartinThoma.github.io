@@ -110,7 +110,7 @@ ein HDMI-VGA-Adapter könnte nötig sein, wenn ihr nur einen VGA-Anschluss habt.
   aber sie hat ein interessantes Flair. Gerade für Anfänger gibt es mehr als
   genug Routen, aber man sollte nichts Vergleichbares wie in Karlsruhe / München
   erwarten. Die Halle ist ziemlich versteckt.
-* [Segeln und Surfen](http://segelschule-greifswald.com/): Segeln und Surfen
+* [Segeln und Surfen](https://segelschule-greifswald.com/): Segeln und Surfen
   bietet sich in Greifswald an. Allerdings sollte man die Teilnehmer mindestens
   2&nbsp;Wochen vorher anmelden, damit genug Plätze zur Verfügung stehen. Wir
   haben 4&nbsp;Gruppen (2x Segeln und 2x Surfen) für jeweils Mo-Do von 15:00

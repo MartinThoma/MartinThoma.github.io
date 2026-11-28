@@ -145,21 +145,21 @@ featured_image: 2012/02/klausur-test-thumbnail.jpg
 </tr>
 </thead>
 <tbody>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung2.pdf#page=18">Algorithmus von Ford und Fulkerson
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung2.pdf#page=18">Algorithmus von Ford und Fulkerson
 </a></td><td>-</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung2.pdf#page=21">Algorithmus von Edmonds und Karp
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung2.pdf#page=21">Algorithmus von Edmonds und Karp
 </a></td><td>$\mathcal{O}(|V| \cdot |E|^2)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung3.pdf#page=23">Algorithmus von Goldberg und Tarjan</a></td><td>$\mathcal{O}(|V|^3)$ oder besser, je nach Wahl des aktiven Knotens</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung5.pdf#page=7">Algorithmus von Stoer und Wagner</a></td><td>$\mathcal{O}(|V|^2 \log |V| + |V| |E|)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung7.pdf#page=12">Algorithmus von Horton</a></td><td>$\mathcal{O}(|E|^3 |V|)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung7.pdf#page=14">Algorithmus von de Pina</a></td><td>$\mathcal{O}(|E|^3 + |E| |V|^2 \log |V|)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung10.pdf#page=27">Sweep-Line-Algorithmus</a></td><td>$\mathcal{O}(n \cdot \log n)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung11.pdf#page=22">Graham-Scan</a></td><td>$\mathcal{O}(n \cdot \log n)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung11.pdf#page=22">Gift-Wrapping (Jarvis' March)</a></td><td>$\mathcal{O}(h \cdot n)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung12.pdf#page=23">Algorithmus von Rabin und Karp</a></td><td>$\mathcal{O}((n-m) \cdot m)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung12.pdf#page=28">String-Matching-Automat</a></td><td>Vorbereitung: $\mathcal{O}(|\Sigma| \cdot m^3)$<br/>Matching: $\mathcal{O}(n)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung13.pdf#page=5">Suffix-Bäume</a></td><td>Vorbereitung: $\mathcal{O}(n^2)$<br/>Matching: $\mathcal{O}(m \cdot \log |\Sigma|)$</td></tr>
-<tr><td><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung13.pdf#page=26">Suffix-Arrays</a></td><td>Vorbereitung: $\mathcal{O}(n)$<br/>Matching: $\mathcal{O}(m \cdot \log n)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung3.pdf#page=23">Algorithmus von Goldberg und Tarjan</a></td><td>$\mathcal{O}(|V|^3)$ oder besser, je nach Wahl des aktiven Knotens</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung5.pdf#page=7">Algorithmus von Stoer und Wagner</a></td><td>$\mathcal{O}(|V|^2 \log |V| + |V| |E|)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung7.pdf#page=12">Algorithmus von Horton</a></td><td>$\mathcal{O}(|E|^3 |V|)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung7.pdf#page=14">Algorithmus von de Pina</a></td><td>$\mathcal{O}(|E|^3 + |E| |V|^2 \log |V|)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung10.pdf#page=27">Sweep-Line-Algorithmus</a></td><td>$\mathcal{O}(n \cdot \log n)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung11.pdf#page=22">Graham-Scan</a></td><td>$\mathcal{O}(n \cdot \log n)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung11.pdf#page=22">Gift-Wrapping (Jarvis' March)</a></td><td>$\mathcal{O}(h \cdot n)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung12.pdf#page=23">Algorithmus von Rabin und Karp</a></td><td>$\mathcal{O}((n-m) \cdot m)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung12.pdf#page=28">String-Matching-Automat</a></td><td>Vorbereitung: $\mathcal{O}(|\Sigma| \cdot m^3)$<br/>Matching: $\mathcal{O}(n)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung13.pdf#page=5">Suffix-Bäume</a></td><td>Vorbereitung: $\mathcal{O}(n^2)$<br/>Matching: $\mathcal{O}(m \cdot \log |\Sigma|)$</td></tr>
+<tr><td><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung13.pdf#page=26">Suffix-Arrays</a></td><td>Vorbereitung: $\mathcal{O}(n)$<br/>Matching: $\mathcal{O}(m \cdot \log n)$</td></tr>
 </tbody>
 </table>
 
@@ -197,13 +197,13 @@ Es gilt: $\mathcal{RP} \subseteq \mathcal{BPP} \subseteq \mathcal{PP}$
 </div>
 
 <h2>Übungsblätter</h2>
-<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebungsblatt1.pdf">Übungsblatt 1</a>, 06.02.2013: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebung1.pdf">Lösung</a>
+<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebungsblatt1.pdf">Übungsblatt 1</a>, 06.02.2013: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebung1.pdf">Lösung</a>
 <ul>
   <li>Amortisierte Laufzeitanalyse: Buchungsmethode</li>
   <li>Was ist ein Netzwerk? Was ist ein Fluss? Was sind die Kapazitätsbedingung und die Flusserhaltung?</li>
 </ul>
 
-<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebungsblatt2.pdf">Übungsblatt 2</a>, 13.02.2013: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebung2.pdf">Lösung</a>
+<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebungsblatt2.pdf">Übungsblatt 2</a>, 13.02.2013: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebung2.pdf">Lösung</a>
 <ul>
   <li>Wie bekommt man aus dem maximalen Fluss den minimalen Schnitt mit Push-Relabel?</li>
   <li>Berechnung eines Matchings mit Hilfe eines MAX-FLOW-Algorithmus.</li>
@@ -214,26 +214,26 @@ Es gilt: $\mathcal{RP} \subseteq \mathcal{BPP} \subseteq \mathcal{PP}$
   </li>
 </ul>
 
-<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebungsblatt3.pdf">Übungsblatt 3</a>, 20.02.2013: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebung3.pdf">Lösung</a>
+<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebungsblatt3.pdf">Übungsblatt 3</a>, 20.02.2013: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebung3.pdf">Lösung</a>
 <ul>
-  <li>Algorithmus von de Pina ausführen (<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung7.pdf">Vorlesung Nr. 7</a>)</li>
+  <li>Algorithmus von de Pina ausführen (<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung7.pdf">Vorlesung Nr. 7</a>)</li>
   <li>Einiges zu Kreisbasen</li>
   <li>Wie bekomme ich mit einem nicht perfekten Münzwurf eine 50%-Wahrscheinlichkeit? &rarr; <a href="http://math.stackexchange.com/q/309003/6876">Antwort</a></li>
 </ul>
 
-<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebungsblatt4.pdf">Übungsblatt 4</a>, 20.02.2013: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebung4.pdf">Lösung</a>
+<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebungsblatt4.pdf">Übungsblatt 4</a>, 20.02.2013: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebung4.pdf">Lösung</a>
 <ul>
   <li>Wie finde ich heraus, ob sich zwei gegebene Strecken schneiden? &rarr; <a href="../how-to-check-if-two-line-segments-intersect/" title="How to check if two line segments intersect">Antwort</a></li>
 </ul>
 
-<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebungsblatt5.pdf">Übungsblatt 5</a>, 22.02.2013: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebung5.pdf">Lösung</a>
+<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebungsblatt5.pdf">Übungsblatt 5</a>, 22.02.2013: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebung5.pdf">Lösung</a>
 <ul>
-  <li>Wie berechnet man den Suffix-Baum und das Suffix-Array von mississippi? &rarr; <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/vorlesung13.pdf">Vorlesung Nr. 13</a></li>
+  <li>Wie berechnet man den Suffix-Baum und das Suffix-Array von mississippi? &rarr; <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/vorlesung13.pdf">Vorlesung Nr. 13</a></li>
   <li>Wie funktioniert der Rabin-Karp-Algorithmus zum String-Matching?</li>
   <li>Wie erstellt man einen String-Matching-Automaten?</li>
 </ul>
 
-<a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebungsblatt6.pdf">Übungsblatt 6</a>, 24.02.2013: <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/uebung6.pdf">Lösung</a>
+<a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebungsblatt6.pdf">Übungsblatt 6</a>, 24.02.2013: <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/uebung6.pdf">Lösung</a>
 <ul>
   <li>Welcher Algorithmus für <span class="smallCaps">Vertex Cover</span> hat eine Approximationsgüte von 2?</li>
 </ul>
@@ -260,7 +260,7 @@ Abwechselnd $2n$ Elemente mit dem Gewicht $\frac{1}{2}$ und $2n$ Elemente mit de
 
 <h2>Termine und Klausurablauf</h2>
 <strong>Datum</strong>: Freitag, den 1. März 2013 von 11:00 bis 13:00 Uhr (<a href="http://www.informatik.kit.edu/klausuren.php?kid=422.35">Quelle</a>)<br/>
-<strong>Ort</strong>: Tulla-Hörsaal (Siehe <a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/0225raumlisten.pdf">Liste</a>)<br/>
+<strong>Ort</strong>: Tulla-Hörsaal (Siehe <a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/0225raumlisten.pdf">Liste</a>)<br/>
 <strong>Dauer</strong>: 2 Stunden<br/>
 <strong>Punkte</strong>: 60<br/>
 <strong>Bestehensgrenze</strong>: 20<br/>
@@ -277,8 +277,8 @@ Der Termin für die Klausureinsicht ist noch nicht bekannt (Stand: 01.03.2013)
 
 Seit heute (07.03.2013) sind die Ergebnisse da:
 <ul>
-  <li><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/klausurid-note.pdf">Ergebnisse</a></li>
-  <li><a href="http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2012/algo2/ws1213-1-loesung.pdf">Musterlösung</a></li>
+  <li><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/klausurid-note.pdf">Ergebnisse</a></li>
+  <li><a href="https://i11www.iti.kit.edu/_media/teaching/winter2012/algo2/ws1213-1-loesung.pdf">Musterlösung</a></li>
   <li>Termin der Einsicht ist noch nicht bekannt (Stand: 07.03.2013)<br/>
 Update vom 09.03.2013: Einsicht ist am Dienstag, den 19. März von 15:00 bis 17:00 Uhr
 und am Donnerstag, den 4. April von 15:00 bis 17:00 Uhr, jeweils in Raum 301 im Infobau 50.34</li>

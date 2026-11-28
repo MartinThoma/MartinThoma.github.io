@@ -169,7 +169,7 @@ match_dir = foo_module
 Documentation is important as Python does not have type information directly
 visible in the code. So you want all functions to **have a docstring** which
 documents which types the parameters and the return value have.
-Decide on a format. I like the [numpydoc convention](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt).
+Decide on a format. I like the [numpydoc convention](https://numpydoc.readthedocs.io/en/latest/format.html).
 Stick to that.
 
 Every project should **have a README.md** which answers the following questions:

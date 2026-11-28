@@ -662,7 +662,7 @@ G heißt Rot-Schwarz-Baum $: \Leftrightarrow$ Für G gilt:
 </tr>
 </table>
 
-Eine Python-Implementation ist hier zu finden: <a href="https://github.com/MartinThoma/algorithms/blob/master/datastructures/redBlackTree.py">https://github.com/MartinThoma/algorithms</a>
+Eine Python-Implementation ist hier zu finden: <a href="https://github.com/MartinThoma/algorithms/blob/master/datastructures/red_black_tree.py">https://github.com/MartinThoma/algorithms</a>
 
 <h3>Heaps</h3>
 <figure>

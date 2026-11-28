@@ -263,7 +263,7 @@ See also:
 
 ## E-Mail
 
-* [Flask-Mail](https://pythonhosted.org/Flask-Mail/)
+* [Flask-Mail](https://flask-mail.readthedocs.io/en/latest/)
 * Mailgun, Mailchimp?
 * [SendGrid](https://sendgrid.com/) ([users](https://stackshare.io/sendgrid))
 * Mail-Server [Docker `tvial/docker-mailserver:latest`](https://github.com/tomav/docker-mailserver): Requires 1 GB RAM
@@ -297,7 +297,7 @@ stuff from your site and being active on that site. Or at least reachable.
 * Google Analytics
 * [gtmetrix.com](https://gtmetrix.com/reports/enzado.com/oM61ID2t): 98% speed, 93% YSlow, 0.9s, 219kb, 11 Requests
 * [thinkwithgoogle.com: Test My Site](https://www.thinkwithgoogle.com/intl/de-de/feature/testmysite): 1.6s on a 4G network
-* [IPv6](https://ipv6-test.com/validate.php)
+* [IPv6](http://ipv6-test.com/validate.php)
 
 
 ## More

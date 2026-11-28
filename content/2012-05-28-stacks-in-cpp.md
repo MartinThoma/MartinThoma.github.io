@@ -71,6 +71,6 @@ Size of stack: 100000000
 
 <h2>See also</h2>
 <ul>
-  <li>C++ Reference: <a href="http://www.cplusplus.com/reference/stl/stack/">general information</a> and <a href="http://www.cplusplus.com/reference/stl/stack/stack/">example</a></li>
+  <li>C++ Reference: <a href="https://cplusplus.com/reference/stack/stack/">general information</a> and <a href="https://cplusplus.com/reference/stack/stack/stack/">example</a></li>
   <li><a href="http://en.wikipedia.org/wiki/Stack_(data_structure)">General information about the datastructure stack</a></li>
 </ul>

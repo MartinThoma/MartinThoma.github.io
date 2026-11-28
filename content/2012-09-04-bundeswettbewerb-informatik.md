@@ -105,7 +105,7 @@ Es ist nicht zwingend erforderlich, dass ihr euch an sogenannte Style-Guides hal
 <ul>
     <li><b>C++</b>: von <a href="https://google.github.io/styleguide/cppguide.html">Google</a></li>
     <li><b>Java</b>: <a href="https://google.github.io/styleguide/javaguide.html">Google</a> oder <a href="http://www.oracle.com/technetwork/java/codeconvtoc-136057.html">Oracle</a></li>
-    <li><b>Python</b>: <a href="https://www.python.org/dev/peps/pep-0008/">PEP8</a>, <a href="http://pep8online.com/">Online-Checker</a>, <a href="https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt">NumpyDoc</a></li>
+    <li><b>Python</b>: <a href="https://www.python.org/dev/peps/pep-0008/">PEP8</a>, <a href="http://pep8online.com/">Online-Checker</a>, <a href="https://numpydoc.readthedocs.io/en/latest/format.html">NumpyDoc</a></li>
 </ul>
 
 

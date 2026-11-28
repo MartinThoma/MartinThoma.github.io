@@ -145,7 +145,7 @@ if __name__ == "__main__":
   <li>Packages:
       <ul>
           <li><a href="http://guide.python-distribute.org/creation.html">Creating a Package</a></li>
-          <li><a href="http://docs.python.org/distutils/introduction.html">An Introduction to Distutils</a></li>
+          <li><a href="https://docs.python.org/3.9/distutils/introduction.html">An Introduction to Distutils</a></li>
           <li><a href="../python-packaging-course/">Python Packaging Course</a></li>
       </ul>
   </li>

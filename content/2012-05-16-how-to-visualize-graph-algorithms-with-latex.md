@@ -260,6 +260,6 @@ You can make loops:
 <h2>Resources</h2>
 <ul>
   <li><a href="http://paws.wcu.edu/tsfoguel/tikzpgfmanual.pdf">TikZ and pgf: Manual for version 1.18</a></li>
-  <li><a href="http://www.texample.net/tikz/examples/">TeXamples.net</a>: Great page with many Tikz-Examples</li>
+  <li><a href="https://texample.net/">TeXamples.net</a>: Great page with many Tikz-Examples</li>
   <li><a href="http://www.tex.ac.uk/CTAN/macros/latex/contrib/beamer/doc/beameruserguide.pdf">The beamer class</a></li>
 </ul>

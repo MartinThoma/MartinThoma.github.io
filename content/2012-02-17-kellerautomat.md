@@ -136,5 +136,5 @@ $\delta_2(q, \varepsilon, Z_0^2) = \{(q_F, \varepsilon)\} \text{ für } q \in Q_
 ## Siehe auch
 
 - Wikipedia: [Kellerautomat](http://de.wikipedia.org/wiki/Kellerautomat)
-- [Theoretische Grundlagen der Informatik](http://i11www.iti.uni-karlsruhe.de/_media/teaching/winter2011/tgi/tgi_skript_ws11.pdf): Skript von Prof. Dr. Dorothea Wagner, ab S. 105
+- [Theoretische Grundlagen der Informatik](https://i11www.iti.kit.edu/_media/teaching/winter2011/tgi/tgi_skript_ws11.pdf): Skript von Prof. Dr. Dorothea Wagner, ab S. 105
 - [Sprachen, Automaten und Grammatiken: Ein Überblick](../sprachen-automaten-und-grammatiken/)

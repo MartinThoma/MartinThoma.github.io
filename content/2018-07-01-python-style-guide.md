@@ -200,7 +200,7 @@ The following error codes are from [`pycodestyle`](http://pycodestyle.pycqa.org/
 [`pydocstyle`](http://pep257.readthedocs.io/en/latest/error_codes.html).
 For a couple of them, I added why they exist and a suggestion whether I think you should use them
 (from ✓✓ for a strong YES to ✘✘ for a strong NO). Please also have a
-look at [lintlyci.github.io/Flake8Rules](https://lintlyci.github.io/Flake8Rules/)
+look at [lintlyci.github.io/Flake8Rules](https://www.flake8rules.com/)
 which gives a lot of good examples for those rules.
 
 There are also two footnotes for some codes:
@@ -353,7 +353,7 @@ There are also two footnotes for some codes:
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E201.html">E201</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E201.html">E201</a></td>
             <td>whitespace after <code>(</code><br/>
                 Why: Usual code style</td>
             <td></td>
@@ -428,7 +428,7 @@ There are also two footnotes for some codes:
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E242.html">E242</a> (*)</td>
+            <td><a href="https://www.flake8rules.com/rules/E242.html">E242</a> (*)</td>
             <td>tab after <code>,</code><br/>
                 Why: Try to avoid tabs in Python</td>
             <td>✓✓</td>
@@ -449,7 +449,7 @@ There are also two footnotes for some codes:
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E265.html">E265</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E265.html">E265</a></td>
             <td>block comment should start with <code># </code></td>
             <td></td>
         </tr>
@@ -496,7 +496,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E301.html">E301</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E301.html">E301</a></td>
             <td>expected 1 blank line, found 0</td>
             <td></td>
         </tr>
@@ -539,7 +539,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E401.html">E401</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E401.html">E401</a></td>
             <td>multiple imports on one line<br/>
                 Why: It's more readable to have one import per line, you can
                 structure them more easily and your editor can tell you which
@@ -547,7 +547,7 @@ There are also two footnotes for some codes:
             <td>✓✓</td>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E402.html">E402</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E402.html">E402</a></td>
             <td>module level import not at top of file<br/>
                 Why: You should have all your imports at the top of your file.
                 However, there could be other code as well in between imports.
@@ -563,7 +563,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E501.html">E501</a> (^)</td>
+            <td><a href="https://www.flake8rules.com/rules/E501.html">E501</a> (^)</td>
             <td>line too long (> 79 characters)<br/>
                 Why: See below.
             </td>
@@ -583,7 +583,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E701.html">E701</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E701.html">E701</a></td>
             <td>multiple statements on one line (colon)</td>
             <td></td>
         </tr>
@@ -669,7 +669,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr style="background-color: #ff000055">
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/E901.html">E901</a></td>
+            <td><a href="https://www.flake8rules.com/rules/E901.html">E901</a></td>
             <td>SyntaxError or IndentationError</td>
             <td></td>
         </tr>
@@ -687,7 +687,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/W191.html">W191</a></td>
+            <td><a href="https://www.flake8rules.com/rules/W191.html">W191</a></td>
             <td>indentation contains tabs</td>
             <td>✓✓</td>
         </tr>
@@ -762,7 +762,7 @@ There are also two footnotes for some codes:
             <th></th>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/W601.html">W601</a></td>
+            <td><a href="https://www.flake8rules.com/rules/W601.html">W601</a></td>
             <td>.has_key() is deprecated, use <code>in</code></td>
             <td>✓✓</td>
         </tr>
@@ -777,7 +777,7 @@ There are also two footnotes for some codes:
             <td>✓✓</td>
         </tr>
         <tr>
-            <td><a href="https://lintlyci.github.io/Flake8Rules/rules/W604.html">W604</a></td>
+            <td><a href="https://www.flake8rules.com/rules/W604.html">W604</a></td>
             <td>backticks are deprecated, use <code>repr()</code></td>
             <td>✓✓</td>
         </tr>
