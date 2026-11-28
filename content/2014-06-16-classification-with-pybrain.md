@@ -11,7 +11,7 @@ featured_image: logos/pybrain.png
 ---
 PyBrain is a Python library for machine learning. It's in version 0.31 and
 the last change was 2 months ago ([source](https://github.com/pybrain/pybrain)).
-The source code is licensed under the [BSD 3-Clause License](https://tldrlegal.com/license/bsd-3-clause-license-(revised)). The [documentation](http://pybrain.org/docs/) is usable, but far
+The source code is licensed under the [BSD 3-Clause License](https://tldrlegal.com/license/bsd-3-clause-license-(revised)). The [documentation](https://github.com/pybrain/pybrain/tree/master/docs) is usable, but far
 from perfect.
 
 ## Classification example
@@ -23,7 +23,7 @@ how PyBrain starts learning to classify 2-dimensional data points into 3 classes
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-# Source: http://pybrain.org/docs/tutorial/fnn.html
+# Source: https://github.com/pybrain/pybrain/blob/master/docs/sphinx/tutorial/fnn.txt
 from pybrain.datasets import ClassificationDataSet
 from pybrain.utilities import percentError
 from pybrain.tools.shortcuts import buildNetwork
@@ -207,7 +207,7 @@ See it in action:
 
 ## Resources
 
-* [Official website](http://pybrain.org/)
+* [Official repository](https://github.com/pybrain/pybrain)
 * StackExchange
   * [StackOverflow](http://stackoverflow.com/questions/tagged/pybrain): 134 questions
   * [stats.SE](http://stats.stackexchange.com/search?q=pybrain)

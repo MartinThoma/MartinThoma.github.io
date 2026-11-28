@@ -232,4 +232,4 @@ if __name__ == "__main__":
 ## See also
 
 * [My implementations on GitHub](https://github.com/MartinThoma/algorithms/tree/master/label-korrektur-algorithmus)
-* [Python Lists as FIFO, LIFO Queues Using Deque Collections](http://www.idiotinside.com/2015/03/01/python-lists-as-fifo-lifo-queues-using-deque-collections/)
+* [Python Lists as FIFO, LIFO Queues Using Deque Collections](https://web.archive.org/web/20180117080345/http://www.idiotinside.com/2015/03/01/python-lists-as-fifo-lifo-queues-using-deque-collections/)

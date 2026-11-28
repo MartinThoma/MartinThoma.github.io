@@ -34,7 +34,7 @@ The **small websites** example is easiest to explain: Typically, small websites 
 
 To be in the centrally controlled, physically distributed category you actually don’t have to go to different regions of the world. The [Apache Spark](https://en.wikipedia.org/wiki/Apache_Spark) **cluster-computing** framework distributes work across different machines in the same data center.
 
-Most of the commonly used big services which are centrally controlled and distributed have an alternative that is also **distributed**, but also **decentralized**. The social network Facebook has the decentralized alternative [Diaspora](https://en.wikipedia.org/wiki/Diaspora_%28social_network%29), [Filecoin](https://en.wikipedia.org/wiki/Filecoin) and Storj are alternatives for Dropbox. Tom Terado wrote an article about [decentralized storage](https://medium.com/bitfwd/what-is-decentralised-storage-ipfs-filecoin-sia-storj-swarm-5509e476995f). [Drife](https://www.drife.one/) is an alternative to Uber.
+Most of the commonly used big services which are centrally controlled and distributed have an alternative that is also **distributed**, but also **decentralized**. The social network Facebook has the decentralized alternative [Diaspora](https://en.wikipedia.org/wiki/Diaspora_%28social_network%29), [Filecoin](https://en.wikipedia.org/wiki/Filecoin) and Storj are alternatives for Dropbox. Tom Terado wrote an article about [decentralized storage](https://medium.com/bitfwd/what-is-decentralised-storage-ipfs-filecoin-sia-storj-swarm-5509e476995f). [Drife](https://spectrum.ieee.org/blockchain-ridehailing-app-drife-takes-on-uber-in-india) is an alternative to Uber.
 
 ## Examples
 

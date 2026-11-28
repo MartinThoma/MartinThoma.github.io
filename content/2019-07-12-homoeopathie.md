@@ -207,7 +207,7 @@ Homöopathie wirkt nicht über den Placebo-Effekt hinaus.
 Medikament / einem Arztbesuch nimmt, dann geht man ein Risiko ein. Das Risiko,
 dass eine Krankheit, die gut hätte behandelt werden können, im Prinzip
 ignoriert wird.
-Ein eindrucksvoller Fall ist <a href="https://www.netzwerk-homoeopathie.eu/negative-faelle-wie-homoeopathie-zu-schaden-fuehrt/66-qualvoll-an-knochenkrebs-verstorben">Qualvoll an Knochenkrebs verstorben</a>. Weitere unter <a href="https://www.netzwerk-homoeopathie.eu/negative-faelle-wie-homoeopathie-zu-schaden-fuehrt">Negative Fälle - wie Homöopathie zu Schaden führt</a> (Informationsnetzwerk Homöopathie).
+Ein eindrucksvoller Fall ist <a href="https://netzwerk-homoeopathie.info/negative-faelle-qualvoll-an-knochenkrebs-verstorben/">Qualvoll an Knochenkrebs verstorben</a>. Weitere unter <a href="https://netzwerk-homoeopathie.info/negative-faelle-wie-homoeopathie-zu-schaden-fuehrt/">Negative Fälle - wie Homöopathie zu Schaden führt</a> (Informationsnetzwerk Homöopathie).
 
 **Verschleierung**: Wenn ich mir <a href="https://www.meditonsin.de/">Meditonsin</a> anschaue, dann wird auf der Website das Wort "Homöopathie" nie erwähnt. Im Gegenteil, es wird
 als "natürliches Arzneimittel" bezeichnet und mit "Weil's wirkt. Natürlich."

@@ -148,7 +148,7 @@ It looks like this:
 
 ## Classify data
 
-Now we can use [PyBrain](http://pybrain.org/) to classify data.
+Now we can use [PyBrain](https://github.com/pybrain/pybrain) to classify data.
 
 The following code will first build the PyBrain data structure for the training
 set and the testing set. Then it will build a very simple neural network called

@@ -96,7 +96,7 @@ Assets that can be tokenized are:
 * **Real estate**: There are [multiple
   tokens](https://coinmarketcap.com/view/real-estate/) around real estate and
   several countries which look into representing real estate as a crypto
-  token. The [IHT Coin](https://ihtcoin.com/) seems to go in this direction,
+  token. The [IHT Coin](https://web.archive.org/web/20210125101700/https://www.ihtcoin.com/) seems to go in this direction,
   but it also gives the impression that it’s not ready. The concept is nice,
   but there is no ready-to-use product as far as I can tell.
 

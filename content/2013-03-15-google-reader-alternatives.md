@@ -137,7 +137,7 @@ It has no Chrome App and the <a href="https://play.google.com/store/apps/details
   <li><a href="https://www.pulse.me/">Pulse</a>: Where can I add RSS-Feeds in this service?</li>
   <li><a href="http://www.feedafever.com/#account">FeedAFever</a>: Why should I pay for this, when there are free services?</li>
   <li><a href="http://blog.feedly.com/2013/03/14/google-reader/">Feedly</a>: What is this? Is it a Web service? Is it a standalone software? Do I have to host it myself?</li>
-  <li><a href="http://hivemined.org/#wut">Hivemined</a>: Not ready yet</li>
+  <li><a href="https://web.archive.org/web/20130127040443/http://hivemined.org/">Hivemined</a>: Not ready yet</li>
   <li><a href="http://www.newsblur.com/">NewsBlur</a>: I could not sign in.</li>
   <li><a href="https://www.rolio.com/">Rolio.com</a>: No import</li>
 </ul>

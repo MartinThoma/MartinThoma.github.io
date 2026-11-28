@@ -221,7 +221,7 @@ juicer install yui_compressor
 ```
 
 ### Images
-I've included small images as base64 (used [this online tool](http://webcodertools.com/imagetobase64converter/Create)). According to [caniuse](http://caniuse.com/datauri) it's quite safe to use.
+I've included small images as base64 (made with an online converter; `base64 -w 0 image.png` creates the same string). According to [caniuse](http://caniuse.com/datauri) it's quite safe to use.
 
 ## Site Search
 Site search is a real problem. I've seen three solutions so far:
