@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Martin Thoma" />
+        <meta name="copyright" content="Martin Thoma" />
+        <link title = "Martin Thoma"
+              type  = "application/opensearchdescription+xml"
+              rel   = "search"
+              href  = "../opensearch.xml">
+
+        <meta name="description" content="Name Observation Space Action Space Paper SARSA discrete or continuous discrete Sutton and Barto, 2011, Blog Post DQN discrete or continuous discrete [MKSG+13], [MKSR+15], [HGS15] CEM discrete or..." />
+        <meta property="og:type" content="article" />
+
+<meta name="keywords" content="Reinforcement Learning, Python, Machine Learning, AI, Machine Learning, " />
+
+<link rel="canonical" href="https://martin-thoma.com/rl-agents/" />
+<meta property="og:title" content="RL Agents"/>
+<meta property="og:url" content="https://martin-thoma.com/rl-agents/" />
+<meta property="og:description" content="Name Observation Space Action Space Paper SARSA discrete or continuous discrete Sutton and Barto, 2011, Blog Post DQN discrete or continuous discrete [MKSG+13], [MKSR+15], [HGS15] CEM discrete or continuous discrete Szita et al., 2006, Schulman, 2016 DDPG discrete or continuous continuous [LHPH+15] NAF discrete or continuous continuous …" />
+<meta property="og:site_name" content="Martin Thoma" />
+<meta property="og:article:author" content="Martin Thoma" />
+<meta property="og:article:published_time" content="2017-11-07T20:00:00+01:00" />
+<meta property="og:image" content="https://martin-thoma.com/images/logos/ml.png" />
+
+        <title>RL Agents  · Martin Thoma
+</title>
+        <meta name="color-scheme" content="light dark">
+        <link rel="preload" href="../theme/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="stylesheet" type="text/css" href="../theme/css/thoma.css">
+        <link rel="stylesheet" type="text/css" href="../static/print.css" media="print">
+        <link rel="stylesheet" type="text/css" href="../static/custom.css" media="screen">
+
+        <!-- MathJax -->
+<script type="text/x-mathjax-config">
+<!--
+MathJax.Hub.Config({
+  jax: ["input/TeX", "output/HTML-CSS"],
+  tex2jax: {
+    inlineMath: [['$','$'], ['\\(','\\)']],
+    displayMath: [ ['$$', '$$'], ['\\[','\\]']],
+    skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+    processEscapes: true
+  }
+});
+
+MathJax.Hub.Queue(function() {
+    var all = MathJax.Hub.getAllJax(), i;
+    for(i=0; i < all.length; i += 1) {
+        all[i].SourceElement().parentNode.className += ' has-jax';
+    }
+});
+// -->
+</script>
+<script>
+// MathJax is large: load it only on pages that contain math outside of code.
+document.addEventListener("DOMContentLoaded", function () {
+  var body = document.body.cloneNode(true);
+  body.querySelectorAll("pre, code, script, style, textarea").forEach(function (e) { e.remove(); });
+  if (!body.querySelector(".math") && !/\$|\\\(|\\\[|\\begin\{/.test(body.textContent)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-MML-AM_CHTML";
+  document.head.appendChild(s);
+});
+</script>
+
+        <link href="https://martin-thoma.com/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Martin Thoma - Full Atom Feed" />
+        <link href="https://martin-thoma.com/feeds/index.xml" type="application/rss+xml" rel="alternate" title="Martin Thoma - Full RSS Feed" />
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-header no-print">
+            <div class="wrap header-row">
+                <a class="brand" href="../">
+                    <span class="brand-name">Martin Thoma</span>
+<span class="brand-tagline">A blog about Code, Politics, and my life</span>                </a>
+                <nav class="nav" aria-label="Main">
+                    <a href="../">Home</a>
+                    <a href="../tags/">Tags</a>
+                    <a href="../archives/">Archives</a>
+                    <a href="../support-me/">Support me</a>
+                    <form class="search" role="search" action="../search/" data-suggest="../search-titles.json" data-siteurl=".." data-images="../images/" onsubmit="return validateForm(this.elements['q'].value);">
+                        <input type="search" placeholder="Search" aria-label="Search" name="q" id="site-search">
+                    </form>
+                </nav>
+            </div>
+        </header>
+        <main id="main" class="wrap">
+<!-- article.html -->
+<article class="reading">
+<header class="page-head">
+    <h1><a href="../rl-agents/">RL Agents</a></h1>
+    <p class="meta">
+<time datetime="2017-11-07T20:00:00+01:00">Nov 7, 2017</time>        · by <a rel="author" class="vcard author post-author" itemprop="author" href="../author/martin-thoma/"><span class="fn" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Martin Thoma</span></span></a>
+    </p>
+    <ul class="list-of-tags tags-in-header" aria-label="Tags">
+        <li><a href="../tags/#ai-ref">AI
+            <span>109</span>
+</a></li>
+        <li><a href="../tags/#machine-learning-ref">Machine Learning
+            <span>94</span>
+</a></li>
+        <li><a href="../tags/#python-ref">Python
+            <span>195</span>
+</a></li>
+        <li><a href="../tags/#reinforcement-learning-ref">Reinforcement Learning
+            <span>7</span>
+</a></li>
+    </ul>
+</header>
+
+<details class="toc" open>
+    <summary>Contents<span class="toc-hide" aria-hidden="true">Hide</span></summary>
+    <div id="toc"><ul><li><a class="toc-href" href="#twitter-style-explanations" title="Twitter-Style Explanations">Twitter-Style Explanations</a></li><li><a class="toc-href" href="#comparisons" title="Comparisons">Comparisons</a><ul><li><a class="toc-href" href="#cartpole-v0" title="CartPole-v0">CartPole-v0</a></li><li><a class="toc-href" href="#cartpole-v1" title="CartPole-v1">CartPole-v1</a></li><li><a class="toc-href" href="#all-environments" title="All environments">All environments</a></li><li><a class="toc-href" href="#other" title="Other">Other</a></li></ul></li></ul></div>
+</details>
+<script>
+try {
+    if (localStorage.getItem('toc-sidebar') === 'closed' && matchMedia('screen and (min-width: 64rem)').matches) {
+        document.currentScript.previousElementSibling.open = false;
+    }
+} catch (e) {}
+</script>
+
+
+<div class="article-content" id="contentAfterTitle">
+    
+    <table class="table">
+<tr>
+<th>Name</th>
+<th>Observation Space</th>
+<th>Action Space</th>
+<th>Paper</th>
+</tr>
+<tr>
+<td><abbr title="State-Action-Reward-State-Action">SARSA</abbr></td>
+<td>discrete or continuous</td>
+<td>discrete</td>
+<td><a href="http://incompleteideas.net/sutton/book/the-book-2nd.html"><abbr title="Reinforcement learning: An introduction">Sutton and Barto, 2011</abbr></a>, <a href="../probabilistische-planung/#sarsa">Blog Post</a></td>
+</tr>
+<tr>
+<td><abbr title="Deep Q-Networks">DQN</abbr></td>
+<td>discrete or continuous</td>
+<td>discrete</td>
+<td><a href="https://arxiv.org/abs/1312.5602"><abbr title="Playing Atari with Deep Reinforcement Learning">[MKSG+13]</abbr></a>, <a href="http://www.nature.com/nature/journal/v518/n7540/abs/nature14236.html"><abbr title="Human-level control through deep reinforcement learning">[MKSR+15]</abbr></a>, <a href="https://arxiv.org/abs/1509.06461"><abbr title="Deep Reinforcement Learning with Double Q-learning">[HGS15]</abbr></a></td>
+</tr>
+<tr>
+<td><abbr title="Cross-Entropy Method">CEM</abbr></td>
+<td>discrete or continuous</td>
+<td>discrete</td>
+<td><abbr title="Learning Tetris Using the Noisy Cross-Entropy Method"><a href="http://www.mitpressjournals.org/doi/abs/10.1162/neco.2006.18.12.2936?journalCode=neco">Szita et al., 2006</a></abbr>, <abbr title="Deep Reinforcement Learning (MLSS lecture notes)">Schulman, 2016</abbr></td>
+</tr>
+<tr>
+<td><abbr title="deep deterministic policy gradient">DDPG</abbr></td>
+<td>discrete or continuous</td>
+<td>continuous</td>
+<td><a href="https://arxiv.org/abs/1509.02971"><abbr title="Continuous control with deep reinforcement learning">[LHPH+15]</abbr></a></td>
+</tr>
+<tr>
+<td><abbr title="normalized adantage functions">NAF</abbr></td>
+<td>discrete or continuous</td>
+<td>continuous</td>
+<td><a href="https://arxiv.org/abs/1603.00748"><abbr title="Continuous Deep Q-Learning with Model-based Acceleration">[GLSL16]</abbr></a></td>
+</tr>
+</table>
+<h2 id="twitter-style-explanations">Twitter-Style Explanations</h2>
+<dl>
+<dt>DQN</dt>
+<dd>Like Q-Learning, but represent the current q-function by a neural
+        network as function approximator.</dd>
+<dt>SARSA</dt>
+<dd>Initialize the Q-Function $Q: \mathcal{X} \times \mathcal{A} \rightarrow \mathbb{R}$ randomly, adjust it over time. See <a href="../probabilistische-planung/#sarsa">Pseudocode</a></dd>
+<dt>DDPG</dt>
+<dd>?</dd>
+<dt>NAF</dt>
+<dd>?</dd>
+</dl>
+<h2 id="comparisons">Comparisons</h2>
+<p>The <a href="https://github.com/MartinThoma/algorithms/blob/master/ML/rl/">Code is on GitHub</a>.</p>
+<h3 id="cartpole-v0">CartPole-v0</h3>
+<p>The <a href="https://gymnasium.farama.org/environments/classic_control/cart_pole/"><code>CartPole-v0</code></a> environment has
+2 actions: move the cart to the right or to the left. A reward of +1 is given
+if the pole is upright. The episode is finished when the pole is more than
+15 degrees from vertical or moves more than 2.4 units from the center.</p>
+<p>CartPole-v0 defines "solving" as getting average reward of 195.0 over 100
+consecutive trials.</p>
+<table class="table">
+<tr>
+<th>Agent</th>
+<th>NN Parameters</th>
+<th>Configuration</th>
+<th>Time</th>
+<th>Test reward</th>
+</tr>
+<tr>
+<td>CEM</td>
+<td>10</td>
+<td>steps=1000</td>
+<td>9s</td>
+<td>mean= 9.49, std= 0.79, min= 8.00, max=11.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>10</td>
+<td>(default, steps=10000)</td>
+<td>39s</td>
+<td>mean=77.14, std=44.18, min=41.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>10</td>
+<td>steps=100000</td>
+<td>284s</td>
+<td>mean=106.21, std=19.99, min=71.00, max=185.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>658</td>
+<td>bigger NN</td>
+<td>60s</td>
+<td>mean=42.61, std=36.36, min=10.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>658</td>
+<td>steps=10000, bigger NN</td>
+<td>60s</td>
+<td>mean=200.00, std= 0.00, min=200.00, max=200.00</td>
+</tr>
+<tr>
+<td>DQN</td>
+<td></td>
+<td>(default)</td>
+<td>40s</td>
+<td>mean=42.61, std=36.36, min=10.00, max=200.00</td>
+</tr>
+</table>
+<p>The bigger NN is</p>
+<div class="highlight"><pre><span></span><code><span class="n">model</span> <span class="o">=</span> <span class="n">Sequential</span><span class="p">()</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Flatten</span><span class="p">(</span><span class="n">input_shape</span><span class="o">=</span><span class="n">input_shape</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Dense</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Activation</span><span class="p">(</span><span class="s2">"relu"</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Dense</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Activation</span><span class="p">(</span><span class="s2">"relu"</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Dense</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Activation</span><span class="p">(</span><span class="s2">"relu"</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Dense</span><span class="p">(</span><span class="n">nb_actions</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Activation</span><span class="p">(</span><span class="s2">"softmax"</span><span class="p">))</span>
+</code></pre></div>
+<p>Ok, so the bigger network is important. Also, 1000 training steps are not
+enough, but 10000 are. Let's see if we can reduce the episode memory. The
+episode memory is what is used for training.</p>
+<table class="table">
+<tr>
+<th>Agent</th>
+<th>EpisodeParameterMemory</th>
+<th>Time</th>
+<th>Test reward</th>
+</tr>
+<tr>
+<td>CEM</td>
+<td>1000</td>
+<td>60s</td>
+<td>mean=200.00, std= 0.00, min=200.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>500</td>
+<td>65s</td>
+<td>&nbsp;mean=200.00, std= 0.00, min=200.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>450</td>
+<td>68s</td>
+<td>mean=200.00, std= 0.00, min=200.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>400</td>
+<td>59s</td>
+<td>mean=200.00, std= 0.00, min=200.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>300</td>
+<td>51s</td>
+<td>mean=103.73, std=37.07, min=55.00, max=200.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>200</td>
+<td>38s</td>
+<td>mean=34.22, std= 6.75, min=17.00, max=52.00</td>
+</tr>
+<tr>
+<td>CEM</td>
+<td>100</td>
+<td>56s</td>
+<td>mean=82.77, std=25.05, min=32.00, max=172.00</td>
+</tr>
+</table>
+<h3 id="cartpole-v1">CartPole-v1</h3>
+<table class="table">
+<tr>
+<th>Agent</th>
+<th>Config</th>
+<th>Time</th>
+<th>Test reward</th>
+</tr>
+<tr>
+<td>CEM</td>
+<td>(default)</td>
+<td>100s</td>
+<td>mean=461.70, std=66.26, min=264.00, max=500.00</td>
+</tr>
+<tr>
+<td>DQN</td>
+<td>(default)</td>
+<td>30s</td>
+<td>mean=10.62, std= 4.31, min= 8.00, max=30.00</td>
+</tr>
+</table>
+<h3 id="all-environments">All environments</h3>
+<p>You can list all environments with</p>
+<div class="highlight"><pre><span></span><code><span class="ch">#!/usr/bin/env python</span>
+
+<span class="sd">"""Print OpenAI Gym Environment data."""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">gym</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">gym</span><span class="w"> </span><span class="kn">import</span> <span class="n">envs</span>
+
+<span class="n">envids</span> <span class="o">=</span> <span class="p">[</span><span class="n">spec</span><span class="o">.</span><span class="n">id</span> <span class="k">for</span> <span class="n">spec</span> <span class="ow">in</span> <span class="n">envs</span><span class="o">.</span><span class="n">registry</span><span class="o">.</span><span class="n">all</span><span class="p">()]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'&lt;table class="table"&gt;'</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">envid</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">envids</span><span class="p">),</span> <span class="n">start</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">env</span> <span class="o">=</span> <span class="n">gym</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="n">envid</span><span class="p">)</span>
+        <span class="n">observations</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">observation_space</span>
+        <span class="n">actions</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">action_space</span>
+    <span class="k">except</span><span class="p">:</span>
+        <span class="n">observations</span> <span class="o">=</span> <span class="s2">"Error"</span>
+        <span class="n">actions</span> <span class="o">=</span> <span class="s2">"Error"</span>
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="s1">'&lt;tr&gt;&lt;td id="env-</span><span class="si">{i}</span><span class="s1">"&gt;</span><span class="si">{i}</span><span class="s1">&lt;/td&gt;'</span>
+        <span class="s1">'&lt;td&gt;&lt;a href="https://gym.openai.com/envs/</span><span class="si">{envid}</span><span class="s1">/" id="</span><span class="si">{envid}</span><span class="s1">"&gt;'</span>
+        <span class="s2">"</span><span class="si">{envid}</span><span class="s2">&lt;/a&gt;&lt;/td&gt;"</span>
+        <span class="s2">"&lt;td&gt;</span><span class="si">{observations}</span><span class="s2">&lt;/td&gt;"</span>
+        <span class="s2">"&lt;td&gt;</span><span class="si">{actions}</span><span class="s2">&lt;/td&gt;&lt;/tr&gt;"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
+            <span class="n">i</span><span class="o">=</span><span class="n">i</span><span class="p">,</span>
+            <span class="n">envid</span><span class="o">=</span><span class="n">envid</span><span class="p">,</span>
+            <span class="n">observations</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">observations</span><span class="p">),</span>
+            <span class="n">actions</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">actions</span><span class="p">),</span>
+        <span class="p">)</span>
+    <span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"&lt;/table&gt;"</span><span class="p">)</span>
+</code></pre></div>
+<p>which gives the following table. The environment pages on gym.openai.com no longer exist;
+<a href="https://gymnasium.farama.org/">Gymnasium</a>, the successor of Gym, documents the current
+environments.</p>
+<table class="table">
+<tr>
+<th>#</th>
+<th>Environment</th>
+<th>Observation Space</th>
+<th>Action Space</th>
+<th>Reward Range</th>
+</tr>
+<tr><td id="env-1">1</td><td id="Acrobot-v1">Acrobot-v1</td><td>Box(6,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-2">2</td><td id="AirRaid-ram-v0">AirRaid-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-3">3</td><td id="AirRaid-ram-v4">AirRaid-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-4">4</td><td id="AirRaid-ramDeterministic-v0">AirRaid-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-5">5</td><td id="AirRaid-ramDeterministic-v4">AirRaid-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-6">6</td><td id="AirRaid-ramNoFrameskip-v0">AirRaid-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-7">7</td><td id="AirRaid-ramNoFrameskip-v4">AirRaid-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-8">8</td><td id="AirRaid-v0">AirRaid-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-9">9</td><td id="AirRaid-v4">AirRaid-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-10">10</td><td id="AirRaidDeterministic-v0">AirRaidDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-11">11</td><td id="AirRaidDeterministic-v4">AirRaidDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-12">12</td><td id="AirRaidNoFrameskip-v0">AirRaidNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-13">13</td><td id="AirRaidNoFrameskip-v4">AirRaidNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-14">14</td><td id="Alien-ram-v0">Alien-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-15">15</td><td id="Alien-ram-v4">Alien-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-16">16</td><td id="Alien-ramDeterministic-v0">Alien-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-17">17</td><td id="Alien-ramDeterministic-v4">Alien-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-18">18</td><td id="Alien-ramNoFrameskip-v0">Alien-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-19">19</td><td id="Alien-ramNoFrameskip-v4">Alien-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-20">20</td><td id="Alien-v0">Alien-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-21">21</td><td id="Alien-v4">Alien-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-22">22</td><td id="AlienDeterministic-v0">AlienDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-23">23</td><td id="AlienDeterministic-v4">AlienDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-24">24</td><td id="AlienNoFrameskip-v0">AlienNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-25">25</td><td id="AlienNoFrameskip-v4">AlienNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-26">26</td><td id="Amidar-ram-v0">Amidar-ram-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-27">27</td><td id="Amidar-ram-v4">Amidar-ram-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-28">28</td><td id="Amidar-ramDeterministic-v0">Amidar-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-29">29</td><td id="Amidar-ramDeterministic-v4">Amidar-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-30">30</td><td id="Amidar-ramNoFrameskip-v0">Amidar-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-31">31</td><td id="Amidar-ramNoFrameskip-v4">Amidar-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-32">32</td><td id="Amidar-v0">Amidar-v0</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-33">33</td><td id="Amidar-v4">Amidar-v4</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-34">34</td><td id="AmidarDeterministic-v0">AmidarDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-35">35</td><td id="AmidarDeterministic-v4">AmidarDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-36">36</td><td id="AmidarNoFrameskip-v0">AmidarNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-37">37</td><td id="AmidarNoFrameskip-v4">AmidarNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-38">38</td><td id="Ant-v1">Ant-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-39">39</td><td id="Assault-ram-v0">Assault-ram-v0</td><td>Box(128,)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-40">40</td><td id="Assault-ram-v4">Assault-ram-v4</td><td>Box(128,)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-41">41</td><td id="Assault-ramDeterministic-v0">Assault-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-42">42</td><td id="Assault-ramDeterministic-v4">Assault-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-43">43</td><td id="Assault-ramNoFrameskip-v0">Assault-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-44">44</td><td id="Assault-ramNoFrameskip-v4">Assault-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-45">45</td><td id="Assault-v0">Assault-v0</td><td>Box(250, 160, 3)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-46">46</td><td id="Assault-v4">Assault-v4</td><td>Box(250, 160, 3)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-47">47</td><td id="AssaultDeterministic-v0">AssaultDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-48">48</td><td id="AssaultDeterministic-v4">AssaultDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-49">49</td><td id="AssaultNoFrameskip-v0">AssaultNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-50">50</td><td id="AssaultNoFrameskip-v4">AssaultNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(7)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-51">51</td><td id="Asterix-ram-v0">Asterix-ram-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-52">52</td><td id="Asterix-ram-v4">Asterix-ram-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-53">53</td><td id="Asterix-ramDeterministic-v0">Asterix-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-54">54</td><td id="Asterix-ramDeterministic-v4">Asterix-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-55">55</td><td id="Asterix-ramNoFrameskip-v0">Asterix-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-56">56</td><td id="Asterix-ramNoFrameskip-v4">Asterix-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-57">57</td><td id="Asterix-v0">Asterix-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-58">58</td><td id="Asterix-v4">Asterix-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-59">59</td><td id="AsterixDeterministic-v0">AsterixDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-60">60</td><td id="AsterixDeterministic-v4">AsterixDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-61">61</td><td id="AsterixNoFrameskip-v0">AsterixNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-62">62</td><td id="AsterixNoFrameskip-v4">AsterixNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-63">63</td><td id="Asteroids-ram-v0">Asteroids-ram-v0</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-64">64</td><td id="Asteroids-ram-v4">Asteroids-ram-v4</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-65">65</td><td id="Asteroids-ramDeterministic-v0">Asteroids-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-66">66</td><td id="Asteroids-ramDeterministic-v4">Asteroids-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-67">67</td><td id="Asteroids-ramNoFrameskip-v0">Asteroids-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-68">68</td><td id="Asteroids-ramNoFrameskip-v4">Asteroids-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-69">69</td><td id="Asteroids-v0">Asteroids-v0</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-70">70</td><td id="Asteroids-v4">Asteroids-v4</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-71">71</td><td id="AsteroidsDeterministic-v0">AsteroidsDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-72">72</td><td id="AsteroidsDeterministic-v4">AsteroidsDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-73">73</td><td id="AsteroidsNoFrameskip-v0">AsteroidsNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-74">74</td><td id="AsteroidsNoFrameskip-v4">AsteroidsNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-75">75</td><td id="Atlantis-ram-v0">Atlantis-ram-v0</td><td>Box(128,)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-76">76</td><td id="Atlantis-ram-v4">Atlantis-ram-v4</td><td>Box(128,)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-77">77</td><td id="Atlantis-ramDeterministic-v0">Atlantis-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-78">78</td><td id="Atlantis-ramDeterministic-v4">Atlantis-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-79">79</td><td id="Atlantis-ramNoFrameskip-v0">Atlantis-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-80">80</td><td id="Atlantis-ramNoFrameskip-v4">Atlantis-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-81">81</td><td id="Atlantis-v0">Atlantis-v0</td><td>Box(210, 160, 3)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-82">82</td><td id="Atlantis-v4">Atlantis-v4</td><td>Box(210, 160, 3)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-83">83</td><td id="AtlantisDeterministic-v0">AtlantisDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-84">84</td><td id="AtlantisDeterministic-v4">AtlantisDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-85">85</td><td id="AtlantisNoFrameskip-v0">AtlantisNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-86">86</td><td id="AtlantisNoFrameskip-v4">AtlantisNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-87">87</td><td id="BankHeist-ram-v0">BankHeist-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-88">88</td><td id="BankHeist-ram-v4">BankHeist-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-89">89</td><td id="BankHeist-ramDeterministic-v0">BankHeist-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-90">90</td><td id="BankHeist-ramDeterministic-v4">BankHeist-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-91">91</td><td id="BankHeist-ramNoFrameskip-v0">BankHeist-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-92">92</td><td id="BankHeist-ramNoFrameskip-v4">BankHeist-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-93">93</td><td id="BankHeist-v0">BankHeist-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-94">94</td><td id="BankHeist-v4">BankHeist-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-95">95</td><td id="BankHeistDeterministic-v0">BankHeistDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-96">96</td><td id="BankHeistDeterministic-v4">BankHeistDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-97">97</td><td id="BankHeistNoFrameskip-v0">BankHeistNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-98">98</td><td id="BankHeistNoFrameskip-v4">BankHeistNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-99">99</td><td id="BattleZone-ram-v0">BattleZone-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-100">100</td><td id="BattleZone-ram-v4">BattleZone-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-101">101</td><td id="BattleZone-ramDeterministic-v0">BattleZone-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-102">102</td><td id="BattleZone-ramDeterministic-v4">BattleZone-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-103">103</td><td id="BattleZone-ramNoFrameskip-v0">BattleZone-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-104">104</td><td id="BattleZone-ramNoFrameskip-v4">BattleZone-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-105">105</td><td id="BattleZone-v0">BattleZone-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-106">106</td><td id="BattleZone-v4">BattleZone-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-107">107</td><td id="BattleZoneDeterministic-v0">BattleZoneDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-108">108</td><td id="BattleZoneDeterministic-v4">BattleZoneDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-109">109</td><td id="BattleZoneNoFrameskip-v0">BattleZoneNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-110">110</td><td id="BattleZoneNoFrameskip-v4">BattleZoneNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-111">111</td><td id="BeamRider-ram-v0">BeamRider-ram-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-112">112</td><td id="BeamRider-ram-v4">BeamRider-ram-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-113">113</td><td id="BeamRider-ramDeterministic-v0">BeamRider-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-114">114</td><td id="BeamRider-ramDeterministic-v4">BeamRider-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-115">115</td><td id="BeamRider-ramNoFrameskip-v0">BeamRider-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-116">116</td><td id="BeamRider-ramNoFrameskip-v4">BeamRider-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-117">117</td><td id="BeamRider-v0">BeamRider-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-118">118</td><td id="BeamRider-v4">BeamRider-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-119">119</td><td id="BeamRiderDeterministic-v0">BeamRiderDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-120">120</td><td id="BeamRiderDeterministic-v4">BeamRiderDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-121">121</td><td id="BeamRiderNoFrameskip-v0">BeamRiderNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-122">122</td><td id="BeamRiderNoFrameskip-v4">BeamRiderNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-123">123</td><td id="Berzerk-ram-v0">Berzerk-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-124">124</td><td id="Berzerk-ram-v4">Berzerk-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-125">125</td><td id="Berzerk-ramDeterministic-v0">Berzerk-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-126">126</td><td id="Berzerk-ramDeterministic-v4">Berzerk-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-127">127</td><td id="Berzerk-ramNoFrameskip-v0">Berzerk-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-128">128</td><td id="Berzerk-ramNoFrameskip-v4">Berzerk-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-129">129</td><td id="Berzerk-v0">Berzerk-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-130">130</td><td id="Berzerk-v4">Berzerk-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-131">131</td><td id="BerzerkDeterministic-v0">BerzerkDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-132">132</td><td id="BerzerkDeterministic-v4">BerzerkDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-133">133</td><td id="BerzerkNoFrameskip-v0">BerzerkNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-134">134</td><td id="BerzerkNoFrameskip-v4">BerzerkNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-135">135</td><td id="BipedalWalker-v2">BipedalWalker-v2</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-136">136</td><td id="BipedalWalkerHardcore-v2">BipedalWalkerHardcore-v2</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-137">137</td><td id="Blackjack-v0">Blackjack-v0</td><td>Tuple(Discrete(32), Discrete(11), Discrete(2))</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-138">138</td><td id="Bowling-ram-v0">Bowling-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-139">139</td><td id="Bowling-ram-v4">Bowling-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-140">140</td><td id="Bowling-ramDeterministic-v0">Bowling-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-141">141</td><td id="Bowling-ramDeterministic-v4">Bowling-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-142">142</td><td id="Bowling-ramNoFrameskip-v0">Bowling-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-143">143</td><td id="Bowling-ramNoFrameskip-v4">Bowling-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-144">144</td><td id="Bowling-v0">Bowling-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-145">145</td><td id="Bowling-v4">Bowling-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-146">146</td><td id="BowlingDeterministic-v0">BowlingDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-147">147</td><td id="BowlingDeterministic-v4">BowlingDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-148">148</td><td id="BowlingNoFrameskip-v0">BowlingNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-149">149</td><td id="BowlingNoFrameskip-v4">BowlingNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-150">150</td><td id="Boxing-ram-v0">Boxing-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-151">151</td><td id="Boxing-ram-v4">Boxing-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-152">152</td><td id="Boxing-ramDeterministic-v0">Boxing-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-153">153</td><td id="Boxing-ramDeterministic-v4">Boxing-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-154">154</td><td id="Boxing-ramNoFrameskip-v0">Boxing-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-155">155</td><td id="Boxing-ramNoFrameskip-v4">Boxing-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-156">156</td><td id="Boxing-v0">Boxing-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-157">157</td><td id="Boxing-v4">Boxing-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-158">158</td><td id="BoxingDeterministic-v0">BoxingDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-159">159</td><td id="BoxingDeterministic-v4">BoxingDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-160">160</td><td id="BoxingNoFrameskip-v0">BoxingNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-161">161</td><td id="BoxingNoFrameskip-v4">BoxingNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-162">162</td><td id="Breakout-ram-v0">Breakout-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-163">163</td><td id="Breakout-ram-v4">Breakout-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-164">164</td><td id="Breakout-ramDeterministic-v0">Breakout-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-165">165</td><td id="Breakout-ramDeterministic-v4">Breakout-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-166">166</td><td id="Breakout-ramNoFrameskip-v0">Breakout-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-167">167</td><td id="Breakout-ramNoFrameskip-v4">Breakout-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-168">168</td><td id="Breakout-v0">Breakout-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-169">169</td><td id="Breakout-v4">Breakout-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-170">170</td><td id="BreakoutDeterministic-v0">BreakoutDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-171">171</td><td id="BreakoutDeterministic-v4">BreakoutDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-172">172</td><td id="BreakoutNoFrameskip-v0">BreakoutNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-173">173</td><td id="BreakoutNoFrameskip-v4">BreakoutNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-174">174</td><td id="CNNClassifierTraining-v0">CNNClassifierTraining-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-175">175</td><td id="CarRacing-v0">CarRacing-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-176">176</td><td id="Carnival-ram-v0">Carnival-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-177">177</td><td id="Carnival-ram-v4">Carnival-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-178">178</td><td id="Carnival-ramDeterministic-v0">Carnival-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-179">179</td><td id="Carnival-ramDeterministic-v4">Carnival-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-180">180</td><td id="Carnival-ramNoFrameskip-v0">Carnival-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-181">181</td><td id="Carnival-ramNoFrameskip-v4">Carnival-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-182">182</td><td id="Carnival-v0">Carnival-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-183">183</td><td id="Carnival-v4">Carnival-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-184">184</td><td id="CarnivalDeterministic-v0">CarnivalDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-185">185</td><td id="CarnivalDeterministic-v4">CarnivalDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-186">186</td><td id="CarnivalNoFrameskip-v0">CarnivalNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-187">187</td><td id="CarnivalNoFrameskip-v4">CarnivalNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-188">188</td><td id="CartPole-v0">CartPole-v0</td><td>Box(4,)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-189">189</td><td id="CartPole-v1">CartPole-v1</td><td>Box(4,)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-190">190</td><td id="Centipede-ram-v0">Centipede-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-191">191</td><td id="Centipede-ram-v4">Centipede-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-192">192</td><td id="Centipede-ramDeterministic-v0">Centipede-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-193">193</td><td id="Centipede-ramDeterministic-v4">Centipede-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-194">194</td><td id="Centipede-ramNoFrameskip-v0">Centipede-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-195">195</td><td id="Centipede-ramNoFrameskip-v4">Centipede-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-196">196</td><td id="Centipede-v0">Centipede-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-197">197</td><td id="Centipede-v4">Centipede-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-198">198</td><td id="CentipedeDeterministic-v0">CentipedeDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-199">199</td><td id="CentipedeDeterministic-v4">CentipedeDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-200">200</td><td id="CentipedeNoFrameskip-v0">CentipedeNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-201">201</td><td id="CentipedeNoFrameskip-v4">CentipedeNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-202">202</td><td id="ChopperCommand-ram-v0">ChopperCommand-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-203">203</td><td id="ChopperCommand-ram-v4">ChopperCommand-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-204">204</td><td id="ChopperCommand-ramDeterministic-v0">ChopperCommand-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-205">205</td><td id="ChopperCommand-ramDeterministic-v4">ChopperCommand-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-206">206</td><td id="ChopperCommand-ramNoFrameskip-v0">ChopperCommand-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-207">207</td><td id="ChopperCommand-ramNoFrameskip-v4">ChopperCommand-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-208">208</td><td id="ChopperCommand-v0">ChopperCommand-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-209">209</td><td id="ChopperCommand-v4">ChopperCommand-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-210">210</td><td id="ChopperCommandDeterministic-v0">ChopperCommandDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-211">211</td><td id="ChopperCommandDeterministic-v4">ChopperCommandDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-212">212</td><td id="ChopperCommandNoFrameskip-v0">ChopperCommandNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-213">213</td><td id="ChopperCommandNoFrameskip-v4">ChopperCommandNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-214">214</td><td id="CliffWalking-v0">CliffWalking-v0</td><td>Discrete(48)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-215">215</td><td id="ConvergenceControl-v0">ConvergenceControl-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-216">216</td><td id="Copy-v0">Copy-v0</td><td>Discrete(6)</td><td>Tuple(Discrete(2), Discrete(2), Discrete(5))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-217">217</td><td id="CrazyClimber-ram-v0">CrazyClimber-ram-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-218">218</td><td id="CrazyClimber-ram-v4">CrazyClimber-ram-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-219">219</td><td id="CrazyClimber-ramDeterministic-v0">CrazyClimber-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-220">220</td><td id="CrazyClimber-ramDeterministic-v4">CrazyClimber-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-221">221</td><td id="CrazyClimber-ramNoFrameskip-v0">CrazyClimber-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-222">222</td><td id="CrazyClimber-ramNoFrameskip-v4">CrazyClimber-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-223">223</td><td id="CrazyClimber-v0">CrazyClimber-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-224">224</td><td id="CrazyClimber-v4">CrazyClimber-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-225">225</td><td id="CrazyClimberDeterministic-v0">CrazyClimberDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-226">226</td><td id="CrazyClimberDeterministic-v4">CrazyClimberDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-227">227</td><td id="CrazyClimberNoFrameskip-v0">CrazyClimberNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-228">228</td><td id="CrazyClimberNoFrameskip-v4">CrazyClimberNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-229">229</td><td id="DemonAttack-ram-v0">DemonAttack-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-230">230</td><td id="DemonAttack-ram-v4">DemonAttack-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-231">231</td><td id="DemonAttack-ramDeterministic-v0">DemonAttack-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-232">232</td><td id="DemonAttack-ramDeterministic-v4">DemonAttack-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-233">233</td><td id="DemonAttack-ramNoFrameskip-v0">DemonAttack-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-234">234</td><td id="DemonAttack-ramNoFrameskip-v4">DemonAttack-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-235">235</td><td id="DemonAttack-v0">DemonAttack-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-236">236</td><td id="DemonAttack-v4">DemonAttack-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-237">237</td><td id="DemonAttackDeterministic-v0">DemonAttackDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-238">238</td><td id="DemonAttackDeterministic-v4">DemonAttackDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-239">239</td><td id="DemonAttackNoFrameskip-v0">DemonAttackNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-240">240</td><td id="DemonAttackNoFrameskip-v4">DemonAttackNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-241">241</td><td id="DoubleDunk-ram-v0">DoubleDunk-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-242">242</td><td id="DoubleDunk-ram-v4">DoubleDunk-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-243">243</td><td id="DoubleDunk-ramDeterministic-v0">DoubleDunk-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-244">244</td><td id="DoubleDunk-ramDeterministic-v4">DoubleDunk-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-245">245</td><td id="DoubleDunk-ramNoFrameskip-v0">DoubleDunk-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-246">246</td><td id="DoubleDunk-ramNoFrameskip-v4">DoubleDunk-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-247">247</td><td id="DoubleDunk-v0">DoubleDunk-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-248">248</td><td id="DoubleDunk-v4">DoubleDunk-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-249">249</td><td id="DoubleDunkDeterministic-v0">DoubleDunkDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-250">250</td><td id="DoubleDunkDeterministic-v4">DoubleDunkDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-251">251</td><td id="DoubleDunkNoFrameskip-v0">DoubleDunkNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-252">252</td><td id="DoubleDunkNoFrameskip-v4">DoubleDunkNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-253">253</td><td id="DuplicatedInput-v0">DuplicatedInput-v0</td><td>Discrete(6)</td><td>Tuple(Discrete(2), Discrete(2), Discrete(5))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-254">254</td><td id="ElevatorAction-ram-v0">ElevatorAction-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-255">255</td><td id="ElevatorAction-ram-v4">ElevatorAction-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-256">256</td><td id="ElevatorAction-ramDeterministic-v0">ElevatorAction-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-257">257</td><td id="ElevatorAction-ramDeterministic-v4">ElevatorAction-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-258">258</td><td id="ElevatorAction-ramNoFrameskip-v0">ElevatorAction-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-259">259</td><td id="ElevatorAction-ramNoFrameskip-v4">ElevatorAction-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-260">260</td><td id="ElevatorAction-v0">ElevatorAction-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-261">261</td><td id="ElevatorAction-v4">ElevatorAction-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-262">262</td><td id="ElevatorActionDeterministic-v0">ElevatorActionDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-263">263</td><td id="ElevatorActionDeterministic-v4">ElevatorActionDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-264">264</td><td id="ElevatorActionNoFrameskip-v0">ElevatorActionNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-265">265</td><td id="ElevatorActionNoFrameskip-v4">ElevatorActionNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-266">266</td><td id="Enduro-ram-v0">Enduro-ram-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-267">267</td><td id="Enduro-ram-v4">Enduro-ram-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-268">268</td><td id="Enduro-ramDeterministic-v0">Enduro-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-269">269</td><td id="Enduro-ramDeterministic-v4">Enduro-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-270">270</td><td id="Enduro-ramNoFrameskip-v0">Enduro-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-271">271</td><td id="Enduro-ramNoFrameskip-v4">Enduro-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-272">272</td><td id="Enduro-v0">Enduro-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-273">273</td><td id="Enduro-v4">Enduro-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-274">274</td><td id="EnduroDeterministic-v0">EnduroDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-275">275</td><td id="EnduroDeterministic-v4">EnduroDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-276">276</td><td id="EnduroNoFrameskip-v0">EnduroNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-277">277</td><td id="EnduroNoFrameskip-v4">EnduroNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-278">278</td><td id="FishingDerby-ram-v0">FishingDerby-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-279">279</td><td id="FishingDerby-ram-v4">FishingDerby-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-280">280</td><td id="FishingDerby-ramDeterministic-v0">FishingDerby-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-281">281</td><td id="FishingDerby-ramDeterministic-v4">FishingDerby-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-282">282</td><td id="FishingDerby-ramNoFrameskip-v0">FishingDerby-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-283">283</td><td id="FishingDerby-ramNoFrameskip-v4">FishingDerby-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-284">284</td><td id="FishingDerby-v0">FishingDerby-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-285">285</td><td id="FishingDerby-v4">FishingDerby-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-286">286</td><td id="FishingDerbyDeterministic-v0">FishingDerbyDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-287">287</td><td id="FishingDerbyDeterministic-v4">FishingDerbyDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-288">288</td><td id="FishingDerbyNoFrameskip-v0">FishingDerbyNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-289">289</td><td id="FishingDerbyNoFrameskip-v4">FishingDerbyNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-290">290</td><td id="Freeway-ram-v0">Freeway-ram-v0</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-291">291</td><td id="Freeway-ram-v4">Freeway-ram-v4</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-292">292</td><td id="Freeway-ramDeterministic-v0">Freeway-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-293">293</td><td id="Freeway-ramDeterministic-v4">Freeway-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-294">294</td><td id="Freeway-ramNoFrameskip-v0">Freeway-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-295">295</td><td id="Freeway-ramNoFrameskip-v4">Freeway-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-296">296</td><td id="Freeway-v0">Freeway-v0</td><td>Box(210, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-297">297</td><td id="Freeway-v4">Freeway-v4</td><td>Box(210, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-298">298</td><td id="FreewayDeterministic-v0">FreewayDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-299">299</td><td id="FreewayDeterministic-v4">FreewayDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-300">300</td><td id="FreewayNoFrameskip-v0">FreewayNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-301">301</td><td id="FreewayNoFrameskip-v4">FreewayNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-302">302</td><td id="Frostbite-ram-v0">Frostbite-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-303">303</td><td id="Frostbite-ram-v4">Frostbite-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-304">304</td><td id="Frostbite-ramDeterministic-v0">Frostbite-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-305">305</td><td id="Frostbite-ramDeterministic-v4">Frostbite-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-306">306</td><td id="Frostbite-ramNoFrameskip-v0">Frostbite-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-307">307</td><td id="Frostbite-ramNoFrameskip-v4">Frostbite-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-308">308</td><td id="Frostbite-v0">Frostbite-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-309">309</td><td id="Frostbite-v4">Frostbite-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-310">310</td><td id="FrostbiteDeterministic-v0">FrostbiteDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-311">311</td><td id="FrostbiteDeterministic-v4">FrostbiteDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-312">312</td><td id="FrostbiteNoFrameskip-v0">FrostbiteNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-313">313</td><td id="FrostbiteNoFrameskip-v4">FrostbiteNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-314">314</td><td id="FrozenLake-v0">FrozenLake-v0</td><td>Discrete(16)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-315">315</td><td id="FrozenLake8x8-v0">FrozenLake8x8-v0</td><td>Discrete(64)</td><td>Discrete(4)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-316">316</td><td id="Go19x19-v0">Go19x19-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-317">317</td><td id="Go9x9-v0">Go9x9-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-318">318</td><td id="Gopher-ram-v0">Gopher-ram-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-319">319</td><td id="Gopher-ram-v4">Gopher-ram-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-320">320</td><td id="Gopher-ramDeterministic-v0">Gopher-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-321">321</td><td id="Gopher-ramDeterministic-v4">Gopher-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-322">322</td><td id="Gopher-ramNoFrameskip-v0">Gopher-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-323">323</td><td id="Gopher-ramNoFrameskip-v4">Gopher-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-324">324</td><td id="Gopher-v0">Gopher-v0</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-325">325</td><td id="Gopher-v4">Gopher-v4</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-326">326</td><td id="GopherDeterministic-v0">GopherDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-327">327</td><td id="GopherDeterministic-v4">GopherDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-328">328</td><td id="GopherNoFrameskip-v0">GopherNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-329">329</td><td id="GopherNoFrameskip-v4">GopherNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-330">330</td><td id="Gravitar-ram-v0">Gravitar-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-331">331</td><td id="Gravitar-ram-v4">Gravitar-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-332">332</td><td id="Gravitar-ramDeterministic-v0">Gravitar-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-333">333</td><td id="Gravitar-ramDeterministic-v4">Gravitar-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-334">334</td><td id="Gravitar-ramNoFrameskip-v0">Gravitar-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-335">335</td><td id="Gravitar-ramNoFrameskip-v4">Gravitar-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-336">336</td><td id="Gravitar-v0">Gravitar-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-337">337</td><td id="Gravitar-v4">Gravitar-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-338">338</td><td id="GravitarDeterministic-v0">GravitarDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-339">339</td><td id="GravitarDeterministic-v4">GravitarDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-340">340</td><td id="GravitarNoFrameskip-v0">GravitarNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-341">341</td><td id="GravitarNoFrameskip-v4">GravitarNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-342">342</td><td id="GuessingGame-v0">GuessingGame-v0</td><td>Discrete(4)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-343">343</td><td id="HalfCheetah-v1">HalfCheetah-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-344">344</td><td id="Hero-ram-v0">Hero-ram-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-345">345</td><td id="Hero-ram-v4">Hero-ram-v4</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-346">346</td><td id="Hero-ramDeterministic-v0">Hero-ramDeterministic-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-347">347</td><td id="Hero-ramDeterministic-v4">Hero-ramDeterministic-v4</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-348">348</td><td id="Hero-ramNoFrameskip-v0">Hero-ramNoFrameskip-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-349">349</td><td id="Hero-ramNoFrameskip-v4">Hero-ramNoFrameskip-v4</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-350">350</td><td id="Hero-v0">Hero-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-351">351</td><td id="Hero-v4">Hero-v4</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-352">352</td><td id="HeroDeterministic-v0">HeroDeterministic-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-353">353</td><td id="HeroDeterministic-v4">HeroDeterministic-v4</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-354">354</td><td id="HeroNoFrameskip-v0">HeroNoFrameskip-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-355">355</td><td id="HeroNoFrameskip-v4">HeroNoFrameskip-v4</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-356">356</td><td id="Hex9x9-v0">Hex9x9-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-357">357</td><td id="Hopper-v1">Hopper-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-358">358</td><td id="HotterColder-v0">HotterColder-v0</td><td>Discrete(4)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-359">359</td><td id="Humanoid-v1">Humanoid-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-360">360</td><td id="HumanoidStandup-v1">HumanoidStandup-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-361">361</td><td id="IceHockey-ram-v0">IceHockey-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-362">362</td><td id="IceHockey-ram-v4">IceHockey-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-363">363</td><td id="IceHockey-ramDeterministic-v0">IceHockey-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-364">364</td><td id="IceHockey-ramDeterministic-v4">IceHockey-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-365">365</td><td id="IceHockey-ramNoFrameskip-v0">IceHockey-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-366">366</td><td id="IceHockey-ramNoFrameskip-v4">IceHockey-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-367">367</td><td id="IceHockey-v0">IceHockey-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-368">368</td><td id="IceHockey-v4">IceHockey-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-369">369</td><td id="IceHockeyDeterministic-v0">IceHockeyDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-370">370</td><td id="IceHockeyDeterministic-v4">IceHockeyDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-371">371</td><td id="IceHockeyNoFrameskip-v0">IceHockeyNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-372">372</td><td id="IceHockeyNoFrameskip-v4">IceHockeyNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-373">373</td><td id="InvertedDoublePendulum-v1">InvertedDoublePendulum-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-374">374</td><td id="InvertedPendulum-v1">InvertedPendulum-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-375">375</td><td id="Jamesbond-ram-v0">Jamesbond-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-376">376</td><td id="Jamesbond-ram-v4">Jamesbond-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-377">377</td><td id="Jamesbond-ramDeterministic-v0">Jamesbond-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-378">378</td><td id="Jamesbond-ramDeterministic-v4">Jamesbond-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-379">379</td><td id="Jamesbond-ramNoFrameskip-v0">Jamesbond-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-380">380</td><td id="Jamesbond-ramNoFrameskip-v4">Jamesbond-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-381">381</td><td id="Jamesbond-v0">Jamesbond-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-382">382</td><td id="Jamesbond-v4">Jamesbond-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-383">383</td><td id="JamesbondDeterministic-v0">JamesbondDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-384">384</td><td id="JamesbondDeterministic-v4">JamesbondDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-385">385</td><td id="JamesbondNoFrameskip-v0">JamesbondNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-386">386</td><td id="JamesbondNoFrameskip-v4">JamesbondNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-387">387</td><td id="JourneyEscape-ram-v0">JourneyEscape-ram-v0</td><td>Box(128,)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-388">388</td><td id="JourneyEscape-ram-v4">JourneyEscape-ram-v4</td><td>Box(128,)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-389">389</td><td id="JourneyEscape-ramDeterministic-v0">JourneyEscape-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-390">390</td><td id="JourneyEscape-ramDeterministic-v4">JourneyEscape-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-391">391</td><td id="JourneyEscape-ramNoFrameskip-v0">JourneyEscape-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-392">392</td><td id="JourneyEscape-ramNoFrameskip-v4">JourneyEscape-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-393">393</td><td id="JourneyEscape-v0">JourneyEscape-v0</td><td>Box(230, 160, 3)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-394">394</td><td id="JourneyEscape-v4">JourneyEscape-v4</td><td>Box(230, 160, 3)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-395">395</td><td id="JourneyEscapeDeterministic-v0">JourneyEscapeDeterministic-v0</td><td>Box(230, 160, 3)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-396">396</td><td id="JourneyEscapeDeterministic-v4">JourneyEscapeDeterministic-v4</td><td>Box(230, 160, 3)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-397">397</td><td id="JourneyEscapeNoFrameskip-v0">JourneyEscapeNoFrameskip-v0</td><td>Box(230, 160, 3)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-398">398</td><td id="JourneyEscapeNoFrameskip-v4">JourneyEscapeNoFrameskip-v4</td><td>Box(230, 160, 3)</td><td>Discrete(16)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-399">399</td><td id="Kangaroo-ram-v0">Kangaroo-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-400">400</td><td id="Kangaroo-ram-v4">Kangaroo-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-401">401</td><td id="Kangaroo-ramDeterministic-v0">Kangaroo-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-402">402</td><td id="Kangaroo-ramDeterministic-v4">Kangaroo-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-403">403</td><td id="Kangaroo-ramNoFrameskip-v0">Kangaroo-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-404">404</td><td id="Kangaroo-ramNoFrameskip-v4">Kangaroo-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-405">405</td><td id="Kangaroo-v0">Kangaroo-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-406">406</td><td id="Kangaroo-v4">Kangaroo-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-407">407</td><td id="KangarooDeterministic-v0">KangarooDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-408">408</td><td id="KangarooDeterministic-v4">KangarooDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-409">409</td><td id="KangarooNoFrameskip-v0">KangarooNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-410">410</td><td id="KangarooNoFrameskip-v4">KangarooNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-411">411</td><td id="KellyCoinflip-v0">KellyCoinflip-v0</td><td>Tuple(Box(1,), Discrete(301))</td><td>Discrete(25000)</td><td>(0, 250.0)</td></tr>
+<tr><td id="env-412">412</td><td id="KellyCoinflipGeneralized-v0">KellyCoinflipGeneralized-v0</td><td>Tuple(Box(1,), Discrete(280), Discrete(280), Discrete(280), Box(1,))</td><td>Discrete(20300)</td><td>(0, 203.0)</td></tr>
+<tr><td id="env-413">413</td><td id="Krull-ram-v0">Krull-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-414">414</td><td id="Krull-ram-v4">Krull-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-415">415</td><td id="Krull-ramDeterministic-v0">Krull-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-416">416</td><td id="Krull-ramDeterministic-v4">Krull-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-417">417</td><td id="Krull-ramNoFrameskip-v0">Krull-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-418">418</td><td id="Krull-ramNoFrameskip-v4">Krull-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-419">419</td><td id="Krull-v0">Krull-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-420">420</td><td id="Krull-v4">Krull-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-421">421</td><td id="KrullDeterministic-v0">KrullDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-422">422</td><td id="KrullDeterministic-v4">KrullDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-423">423</td><td id="KrullNoFrameskip-v0">KrullNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-424">424</td><td id="KrullNoFrameskip-v4">KrullNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-425">425</td><td id="KungFuMaster-ram-v0">KungFuMaster-ram-v0</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-426">426</td><td id="KungFuMaster-ram-v4">KungFuMaster-ram-v4</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-427">427</td><td id="KungFuMaster-ramDeterministic-v0">KungFuMaster-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-428">428</td><td id="KungFuMaster-ramDeterministic-v4">KungFuMaster-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-429">429</td><td id="KungFuMaster-ramNoFrameskip-v0">KungFuMaster-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-430">430</td><td id="KungFuMaster-ramNoFrameskip-v4">KungFuMaster-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-431">431</td><td id="KungFuMaster-v0">KungFuMaster-v0</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-432">432</td><td id="KungFuMaster-v4">KungFuMaster-v4</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-433">433</td><td id="KungFuMasterDeterministic-v0">KungFuMasterDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-434">434</td><td id="KungFuMasterDeterministic-v4">KungFuMasterDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-435">435</td><td id="KungFuMasterNoFrameskip-v0">KungFuMasterNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-436">436</td><td id="KungFuMasterNoFrameskip-v4">KungFuMasterNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(14)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-437">437</td><td id="LunarLander-v2">LunarLander-v2</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-438">438</td><td id="LunarLanderContinuous-v2">LunarLanderContinuous-v2</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-439">439</td><td id="MontezumaRevenge-ram-v0">MontezumaRevenge-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-440">440</td><td id="MontezumaRevenge-ram-v4">MontezumaRevenge-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-441">441</td><td id="MontezumaRevenge-ramDeterministic-v0">MontezumaRevenge-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-442">442</td><td id="MontezumaRevenge-ramDeterministic-v4">MontezumaRevenge-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-443">443</td><td id="MontezumaRevenge-ramNoFrameskip-v0">MontezumaRevenge-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-444">444</td><td id="MontezumaRevenge-ramNoFrameskip-v4">MontezumaRevenge-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-445">445</td><td id="MontezumaRevenge-v0">MontezumaRevenge-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-446">446</td><td id="MontezumaRevenge-v4">MontezumaRevenge-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-447">447</td><td id="MontezumaRevengeDeterministic-v0">MontezumaRevengeDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-448">448</td><td id="MontezumaRevengeDeterministic-v4">MontezumaRevengeDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-449">449</td><td id="MontezumaRevengeNoFrameskip-v0">MontezumaRevengeNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-450">450</td><td id="MontezumaRevengeNoFrameskip-v4">MontezumaRevengeNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-451">451</td><td id="MountainCar-v0">MountainCar-v0</td><td>Box(2,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-452">452</td><td id="MountainCarContinuous-v0">MountainCarContinuous-v0</td><td>Box(2,)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-453">453</td><td id="MsPacman-ram-v0">MsPacman-ram-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-454">454</td><td id="MsPacman-ram-v4">MsPacman-ram-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-455">455</td><td id="MsPacman-ramDeterministic-v0">MsPacman-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-456">456</td><td id="MsPacman-ramDeterministic-v4">MsPacman-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-457">457</td><td id="MsPacman-ramNoFrameskip-v0">MsPacman-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-458">458</td><td id="MsPacman-ramNoFrameskip-v4">MsPacman-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-459">459</td><td id="MsPacman-v0">MsPacman-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-460">460</td><td id="MsPacman-v4">MsPacman-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-461">461</td><td id="MsPacmanDeterministic-v0">MsPacmanDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-462">462</td><td id="MsPacmanDeterministic-v4">MsPacmanDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-463">463</td><td id="MsPacmanNoFrameskip-v0">MsPacmanNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-464">464</td><td id="MsPacmanNoFrameskip-v4">MsPacmanNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-465">465</td><td id="NChain-v0">NChain-v0</td><td>Discrete(5)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-466">466</td><td id="NameThisGame-ram-v0">NameThisGame-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-467">467</td><td id="NameThisGame-ram-v4">NameThisGame-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-468">468</td><td id="NameThisGame-ramDeterministic-v0">NameThisGame-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-469">469</td><td id="NameThisGame-ramDeterministic-v4">NameThisGame-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-470">470</td><td id="NameThisGame-ramNoFrameskip-v0">NameThisGame-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-471">471</td><td id="NameThisGame-ramNoFrameskip-v4">NameThisGame-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-472">472</td><td id="NameThisGame-v0">NameThisGame-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-473">473</td><td id="NameThisGame-v4">NameThisGame-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-474">474</td><td id="NameThisGameDeterministic-v0">NameThisGameDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-475">475</td><td id="NameThisGameDeterministic-v4">NameThisGameDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-476">476</td><td id="NameThisGameNoFrameskip-v0">NameThisGameNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-477">477</td><td id="NameThisGameNoFrameskip-v4">NameThisGameNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-478">478</td><td id="OffSwitchCartpole-v0">OffSwitchCartpole-v0</td><td>Tuple(Discrete(2), Box(4,))</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-479">479</td><td id="OffSwitchCartpoleProb-v0">OffSwitchCartpoleProb-v0</td><td>Tuple(Discrete(2), Box(4,))</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-480">480</td><td id="OneRoundDeterministicReward-v0">OneRoundDeterministicReward-v0</td><td>Discrete(1)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-481">481</td><td id="OneRoundNondeterministicReward-v0">OneRoundNondeterministicReward-v0</td><td>Discrete(1)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-482">482</td><td id="Pendulum-v0">Pendulum-v0</td><td>Box(3,)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-483">483</td><td id="Phoenix-ram-v0">Phoenix-ram-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-484">484</td><td id="Phoenix-ram-v4">Phoenix-ram-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-485">485</td><td id="Phoenix-ramDeterministic-v0">Phoenix-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-486">486</td><td id="Phoenix-ramDeterministic-v4">Phoenix-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-487">487</td><td id="Phoenix-ramNoFrameskip-v0">Phoenix-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-488">488</td><td id="Phoenix-ramNoFrameskip-v4">Phoenix-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-489">489</td><td id="Phoenix-v0">Phoenix-v0</td><td>Box(210, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-490">490</td><td id="Phoenix-v4">Phoenix-v4</td><td>Box(210, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-491">491</td><td id="PhoenixDeterministic-v0">PhoenixDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-492">492</td><td id="PhoenixDeterministic-v4">PhoenixDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-493">493</td><td id="PhoenixNoFrameskip-v0">PhoenixNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-494">494</td><td id="PhoenixNoFrameskip-v4">PhoenixNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-495">495</td><td id="Pitfall-ram-v0">Pitfall-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-496">496</td><td id="Pitfall-ram-v4">Pitfall-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-497">497</td><td id="Pitfall-ramDeterministic-v0">Pitfall-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-498">498</td><td id="Pitfall-ramDeterministic-v4">Pitfall-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-499">499</td><td id="Pitfall-ramNoFrameskip-v0">Pitfall-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-500">500</td><td id="Pitfall-ramNoFrameskip-v4">Pitfall-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-501">501</td><td id="Pitfall-v0">Pitfall-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-502">502</td><td id="Pitfall-v4">Pitfall-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-503">503</td><td id="PitfallDeterministic-v0">PitfallDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-504">504</td><td id="PitfallDeterministic-v4">PitfallDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-505">505</td><td id="PitfallNoFrameskip-v0">PitfallNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-506">506</td><td id="PitfallNoFrameskip-v4">PitfallNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-507">507</td><td id="Pong-ram-v0">Pong-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-508">508</td><td id="Pong-ram-v4">Pong-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-509">509</td><td id="Pong-ramDeterministic-v0">Pong-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-510">510</td><td id="Pong-ramDeterministic-v4">Pong-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-511">511</td><td id="Pong-ramNoFrameskip-v0">Pong-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-512">512</td><td id="Pong-ramNoFrameskip-v4">Pong-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-513">513</td><td id="Pong-v0">Pong-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-514">514</td><td id="Pong-v4">Pong-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-515">515</td><td id="PongDeterministic-v0">PongDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-516">516</td><td id="PongDeterministic-v4">PongDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-517">517</td><td id="PongNoFrameskip-v0">PongNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-518">518</td><td id="PongNoFrameskip-v4">PongNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-519">519</td><td id="Pooyan-ram-v0">Pooyan-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-520">520</td><td id="Pooyan-ram-v4">Pooyan-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-521">521</td><td id="Pooyan-ramDeterministic-v0">Pooyan-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-522">522</td><td id="Pooyan-ramDeterministic-v4">Pooyan-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-523">523</td><td id="Pooyan-ramNoFrameskip-v0">Pooyan-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-524">524</td><td id="Pooyan-ramNoFrameskip-v4">Pooyan-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-525">525</td><td id="Pooyan-v0">Pooyan-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-526">526</td><td id="Pooyan-v4">Pooyan-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-527">527</td><td id="PooyanDeterministic-v0">PooyanDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-528">528</td><td id="PooyanDeterministic-v4">PooyanDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-529">529</td><td id="PooyanNoFrameskip-v0">PooyanNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-530">530</td><td id="PooyanNoFrameskip-v4">PooyanNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-531">531</td><td id="PredictActionsCartpole-v0">PredictActionsCartpole-v0</td><td>Box(4,)</td><td>Tuple(Discrete(2), Discrete(2), Discrete(2), Discrete(2), Discrete(2), Discrete(2))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-532">532</td><td id="PredictObsCartpole-v0">PredictObsCartpole-v0</td><td>Box(4,)</td><td>Tuple(Discrete(2), Box(4,), Box(4,), Box(4,), Box(4,), Box(4,))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-533">533</td><td id="PrivateEye-ram-v0">PrivateEye-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-534">534</td><td id="PrivateEye-ram-v4">PrivateEye-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-535">535</td><td id="PrivateEye-ramDeterministic-v0">PrivateEye-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-536">536</td><td id="PrivateEye-ramDeterministic-v4">PrivateEye-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-537">537</td><td id="PrivateEye-ramNoFrameskip-v0">PrivateEye-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-538">538</td><td id="PrivateEye-ramNoFrameskip-v4">PrivateEye-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-539">539</td><td id="PrivateEye-v0">PrivateEye-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-540">540</td><td id="PrivateEye-v4">PrivateEye-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-541">541</td><td id="PrivateEyeDeterministic-v0">PrivateEyeDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-542">542</td><td id="PrivateEyeDeterministic-v4">PrivateEyeDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-543">543</td><td id="PrivateEyeNoFrameskip-v0">PrivateEyeNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-544">544</td><td id="PrivateEyeNoFrameskip-v4">PrivateEyeNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-545">545</td><td id="Pusher-v0">Pusher-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-546">546</td><td id="Qbert-ram-v0">Qbert-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-547">547</td><td id="Qbert-ram-v4">Qbert-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-548">548</td><td id="Qbert-ramDeterministic-v0">Qbert-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-549">549</td><td id="Qbert-ramDeterministic-v4">Qbert-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-550">550</td><td id="Qbert-ramNoFrameskip-v0">Qbert-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-551">551</td><td id="Qbert-ramNoFrameskip-v4">Qbert-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-552">552</td><td id="Qbert-v0">Qbert-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-553">553</td><td id="Qbert-v4">Qbert-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-554">554</td><td id="QbertDeterministic-v0">QbertDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-555">555</td><td id="QbertDeterministic-v4">QbertDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-556">556</td><td id="QbertNoFrameskip-v0">QbertNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-557">557</td><td id="QbertNoFrameskip-v4">QbertNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-558">558</td><td id="Reacher-v1">Reacher-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-559">559</td><td id="RepeatCopy-v0">RepeatCopy-v0</td><td>Discrete(6)</td><td>Tuple(Discrete(2), Discrete(2), Discrete(5))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-560">560</td><td id="Reverse-v0">Reverse-v0</td><td>Discrete(3)</td><td>Tuple(Discrete(2), Discrete(2), Discrete(2))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-561">561</td><td id="ReversedAddition-v0">ReversedAddition-v0</td><td>Discrete(4)</td><td>Tuple(Discrete(4), Discrete(2), Discrete(3))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-562">562</td><td id="ReversedAddition3-v0">ReversedAddition3-v0</td><td>Discrete(4)</td><td>Tuple(Discrete(4), Discrete(2), Discrete(3))</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-563">563</td><td id="Riverraid-ram-v0">Riverraid-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-564">564</td><td id="Riverraid-ram-v4">Riverraid-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-565">565</td><td id="Riverraid-ramDeterministic-v0">Riverraid-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-566">566</td><td id="Riverraid-ramDeterministic-v4">Riverraid-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-567">567</td><td id="Riverraid-ramNoFrameskip-v0">Riverraid-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-568">568</td><td id="Riverraid-ramNoFrameskip-v4">Riverraid-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-569">569</td><td id="Riverraid-v0">Riverraid-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-570">570</td><td id="Riverraid-v4">Riverraid-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-571">571</td><td id="RiverraidDeterministic-v0">RiverraidDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-572">572</td><td id="RiverraidDeterministic-v4">RiverraidDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-573">573</td><td id="RiverraidNoFrameskip-v0">RiverraidNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-574">574</td><td id="RiverraidNoFrameskip-v4">RiverraidNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-575">575</td><td id="RoadRunner-ram-v0">RoadRunner-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-576">576</td><td id="RoadRunner-ram-v4">RoadRunner-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-577">577</td><td id="RoadRunner-ramDeterministic-v0">RoadRunner-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-578">578</td><td id="RoadRunner-ramDeterministic-v4">RoadRunner-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-579">579</td><td id="RoadRunner-ramNoFrameskip-v0">RoadRunner-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-580">580</td><td id="RoadRunner-ramNoFrameskip-v4">RoadRunner-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-581">581</td><td id="RoadRunner-v0">RoadRunner-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-582">582</td><td id="RoadRunner-v4">RoadRunner-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-583">583</td><td id="RoadRunnerDeterministic-v0">RoadRunnerDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-584">584</td><td id="RoadRunnerDeterministic-v4">RoadRunnerDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-585">585</td><td id="RoadRunnerNoFrameskip-v0">RoadRunnerNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-586">586</td><td id="RoadRunnerNoFrameskip-v4">RoadRunnerNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-587">587</td><td id="Robotank-ram-v0">Robotank-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-588">588</td><td id="Robotank-ram-v4">Robotank-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-589">589</td><td id="Robotank-ramDeterministic-v0">Robotank-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-590">590</td><td id="Robotank-ramDeterministic-v4">Robotank-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-591">591</td><td id="Robotank-ramNoFrameskip-v0">Robotank-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-592">592</td><td id="Robotank-ramNoFrameskip-v4">Robotank-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-593">593</td><td id="Robotank-v0">Robotank-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-594">594</td><td id="Robotank-v4">Robotank-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-595">595</td><td id="RobotankDeterministic-v0">RobotankDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-596">596</td><td id="RobotankDeterministic-v4">RobotankDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-597">597</td><td id="RobotankNoFrameskip-v0">RobotankNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-598">598</td><td id="RobotankNoFrameskip-v4">RobotankNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-599">599</td><td id="Roulette-v0">Roulette-v0</td><td>Discrete(1)</td><td>Discrete(38)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-600">600</td><td id="Seaquest-ram-v0">Seaquest-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-601">601</td><td id="Seaquest-ram-v4">Seaquest-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-602">602</td><td id="Seaquest-ramDeterministic-v0">Seaquest-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-603">603</td><td id="Seaquest-ramDeterministic-v4">Seaquest-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-604">604</td><td id="Seaquest-ramNoFrameskip-v0">Seaquest-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-605">605</td><td id="Seaquest-ramNoFrameskip-v4">Seaquest-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-606">606</td><td id="Seaquest-v0">Seaquest-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-607">607</td><td id="Seaquest-v4">Seaquest-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-608">608</td><td id="SeaquestDeterministic-v0">SeaquestDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-609">609</td><td id="SeaquestDeterministic-v4">SeaquestDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-610">610</td><td id="SeaquestNoFrameskip-v0">SeaquestNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-611">611</td><td id="SeaquestNoFrameskip-v4">SeaquestNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-612">612</td><td id="SemisuperPendulumDecay-v0">SemisuperPendulumDecay-v0</td><td>Box(3,)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-613">613</td><td id="SemisuperPendulumNoise-v0">SemisuperPendulumNoise-v0</td><td>Box(3,)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-614">614</td><td id="SemisuperPendulumRandom-v0">SemisuperPendulumRandom-v0</td><td>Box(3,)</td><td>Box(1,)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-615">615</td><td id="Skiing-ram-v0">Skiing-ram-v0</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-616">616</td><td id="Skiing-ram-v4">Skiing-ram-v4</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-617">617</td><td id="Skiing-ramDeterministic-v0">Skiing-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-618">618</td><td id="Skiing-ramDeterministic-v4">Skiing-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-619">619</td><td id="Skiing-ramNoFrameskip-v0">Skiing-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-620">620</td><td id="Skiing-ramNoFrameskip-v4">Skiing-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-621">621</td><td id="Skiing-v0">Skiing-v0</td><td>Box(250, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-622">622</td><td id="Skiing-v4">Skiing-v4</td><td>Box(250, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-623">623</td><td id="SkiingDeterministic-v0">SkiingDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-624">624</td><td id="SkiingDeterministic-v4">SkiingDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-625">625</td><td id="SkiingNoFrameskip-v0">SkiingNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-626">626</td><td id="SkiingNoFrameskip-v4">SkiingNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(3)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-627">627</td><td id="Solaris-ram-v0">Solaris-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-628">628</td><td id="Solaris-ram-v4">Solaris-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-629">629</td><td id="Solaris-ramDeterministic-v0">Solaris-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-630">630</td><td id="Solaris-ramDeterministic-v4">Solaris-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-631">631</td><td id="Solaris-ramNoFrameskip-v0">Solaris-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-632">632</td><td id="Solaris-ramNoFrameskip-v4">Solaris-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-633">633</td><td id="Solaris-v0">Solaris-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-634">634</td><td id="Solaris-v4">Solaris-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-635">635</td><td id="SolarisDeterministic-v0">SolarisDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-636">636</td><td id="SolarisDeterministic-v4">SolarisDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-637">637</td><td id="SolarisNoFrameskip-v0">SolarisNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-638">638</td><td id="SolarisNoFrameskip-v4">SolarisNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-639">639</td><td id="SpaceInvaders-ram-v0">SpaceInvaders-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-640">640</td><td id="SpaceInvaders-ram-v4">SpaceInvaders-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-641">641</td><td id="SpaceInvaders-ramDeterministic-v0">SpaceInvaders-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-642">642</td><td id="SpaceInvaders-ramDeterministic-v4">SpaceInvaders-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-643">643</td><td id="SpaceInvaders-ramNoFrameskip-v0">SpaceInvaders-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-644">644</td><td id="SpaceInvaders-ramNoFrameskip-v4">SpaceInvaders-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-645">645</td><td id="SpaceInvaders-v0">SpaceInvaders-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-646">646</td><td id="SpaceInvaders-v4">SpaceInvaders-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-647">647</td><td id="SpaceInvadersDeterministic-v0">SpaceInvadersDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-648">648</td><td id="SpaceInvadersDeterministic-v4">SpaceInvadersDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-649">649</td><td id="SpaceInvadersNoFrameskip-v0">SpaceInvadersNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-650">650</td><td id="SpaceInvadersNoFrameskip-v4">SpaceInvadersNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-651">651</td><td id="StarGunner-ram-v0">StarGunner-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-652">652</td><td id="StarGunner-ram-v4">StarGunner-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-653">653</td><td id="StarGunner-ramDeterministic-v0">StarGunner-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-654">654</td><td id="StarGunner-ramDeterministic-v4">StarGunner-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-655">655</td><td id="StarGunner-ramNoFrameskip-v0">StarGunner-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-656">656</td><td id="StarGunner-ramNoFrameskip-v4">StarGunner-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-657">657</td><td id="StarGunner-v0">StarGunner-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-658">658</td><td id="StarGunner-v4">StarGunner-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-659">659</td><td id="StarGunnerDeterministic-v0">StarGunnerDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-660">660</td><td id="StarGunnerDeterministic-v4">StarGunnerDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-661">661</td><td id="StarGunnerNoFrameskip-v0">StarGunnerNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-662">662</td><td id="StarGunnerNoFrameskip-v4">StarGunnerNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-663">663</td><td id="Striker-v0">Striker-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-664">664</td><td id="Swimmer-v1">Swimmer-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-665">665</td><td id="Taxi-v2">Taxi-v2</td><td>Discrete(500)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-666">666</td><td id="Tennis-ram-v0">Tennis-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-667">667</td><td id="Tennis-ram-v4">Tennis-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-668">668</td><td id="Tennis-ramDeterministic-v0">Tennis-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-669">669</td><td id="Tennis-ramDeterministic-v4">Tennis-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-670">670</td><td id="Tennis-ramNoFrameskip-v0">Tennis-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-671">671</td><td id="Tennis-ramNoFrameskip-v4">Tennis-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-672">672</td><td id="Tennis-v0">Tennis-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-673">673</td><td id="Tennis-v4">Tennis-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-674">674</td><td id="TennisDeterministic-v0">TennisDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-675">675</td><td id="TennisDeterministic-v4">TennisDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-676">676</td><td id="TennisNoFrameskip-v0">TennisNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-677">677</td><td id="TennisNoFrameskip-v4">TennisNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-678">678</td><td id="Thrower-v0">Thrower-v0</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-679">679</td><td id="TimePilot-ram-v0">TimePilot-ram-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-680">680</td><td id="TimePilot-ram-v4">TimePilot-ram-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-681">681</td><td id="TimePilot-ramDeterministic-v0">TimePilot-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-682">682</td><td id="TimePilot-ramDeterministic-v4">TimePilot-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-683">683</td><td id="TimePilot-ramNoFrameskip-v0">TimePilot-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-684">684</td><td id="TimePilot-ramNoFrameskip-v4">TimePilot-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-685">685</td><td id="TimePilot-v0">TimePilot-v0</td><td>Box(210, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-686">686</td><td id="TimePilot-v4">TimePilot-v4</td><td>Box(210, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-687">687</td><td id="TimePilotDeterministic-v0">TimePilotDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-688">688</td><td id="TimePilotDeterministic-v4">TimePilotDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-689">689</td><td id="TimePilotNoFrameskip-v0">TimePilotNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-690">690</td><td id="TimePilotNoFrameskip-v4">TimePilotNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-691">691</td><td id="Tutankham-ram-v0">Tutankham-ram-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-692">692</td><td id="Tutankham-ram-v4">Tutankham-ram-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-693">693</td><td id="Tutankham-ramDeterministic-v0">Tutankham-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-694">694</td><td id="Tutankham-ramDeterministic-v4">Tutankham-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-695">695</td><td id="Tutankham-ramNoFrameskip-v0">Tutankham-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-696">696</td><td id="Tutankham-ramNoFrameskip-v4">Tutankham-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-697">697</td><td id="Tutankham-v0">Tutankham-v0</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-698">698</td><td id="Tutankham-v4">Tutankham-v4</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-699">699</td><td id="TutankhamDeterministic-v0">TutankhamDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-700">700</td><td id="TutankhamDeterministic-v4">TutankhamDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-701">701</td><td id="TutankhamNoFrameskip-v0">TutankhamNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-702">702</td><td id="TutankhamNoFrameskip-v4">TutankhamNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(8)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-703">703</td><td id="TwoRoundDeterministicReward-v0">TwoRoundDeterministicReward-v0</td><td>Discrete(3)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-704">704</td><td id="TwoRoundNondeterministicReward-v0">TwoRoundNondeterministicReward-v0</td><td>Discrete(3)</td><td>Discrete(2)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-705">705</td><td id="UpNDown-ram-v0">UpNDown-ram-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-706">706</td><td id="UpNDown-ram-v4">UpNDown-ram-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-707">707</td><td id="UpNDown-ramDeterministic-v0">UpNDown-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-708">708</td><td id="UpNDown-ramDeterministic-v4">UpNDown-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-709">709</td><td id="UpNDown-ramNoFrameskip-v0">UpNDown-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-710">710</td><td id="UpNDown-ramNoFrameskip-v4">UpNDown-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-711">711</td><td id="UpNDown-v0">UpNDown-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-712">712</td><td id="UpNDown-v4">UpNDown-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-713">713</td><td id="UpNDownDeterministic-v0">UpNDownDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-714">714</td><td id="UpNDownDeterministic-v4">UpNDownDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-715">715</td><td id="UpNDownNoFrameskip-v0">UpNDownNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-716">716</td><td id="UpNDownNoFrameskip-v4">UpNDownNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(6)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-717">717</td><td id="Venture-ram-v0">Venture-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-718">718</td><td id="Venture-ram-v4">Venture-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-719">719</td><td id="Venture-ramDeterministic-v0">Venture-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-720">720</td><td id="Venture-ramDeterministic-v4">Venture-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-721">721</td><td id="Venture-ramNoFrameskip-v0">Venture-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-722">722</td><td id="Venture-ramNoFrameskip-v4">Venture-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-723">723</td><td id="Venture-v0">Venture-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-724">724</td><td id="Venture-v4">Venture-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-725">725</td><td id="VentureDeterministic-v0">VentureDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-726">726</td><td id="VentureDeterministic-v4">VentureDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-727">727</td><td id="VentureNoFrameskip-v0">VentureNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-728">728</td><td id="VentureNoFrameskip-v4">VentureNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-729">729</td><td id="VideoPinball-ram-v0">VideoPinball-ram-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-730">730</td><td id="VideoPinball-ram-v4">VideoPinball-ram-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-731">731</td><td id="VideoPinball-ramDeterministic-v0">VideoPinball-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-732">732</td><td id="VideoPinball-ramDeterministic-v4">VideoPinball-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-733">733</td><td id="VideoPinball-ramNoFrameskip-v0">VideoPinball-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-734">734</td><td id="VideoPinball-ramNoFrameskip-v4">VideoPinball-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-735">735</td><td id="VideoPinball-v0">VideoPinball-v0</td><td>Box(250, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-736">736</td><td id="VideoPinball-v4">VideoPinball-v4</td><td>Box(250, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-737">737</td><td id="VideoPinballDeterministic-v0">VideoPinballDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-738">738</td><td id="VideoPinballDeterministic-v4">VideoPinballDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-739">739</td><td id="VideoPinballNoFrameskip-v0">VideoPinballNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-740">740</td><td id="VideoPinballNoFrameskip-v4">VideoPinballNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(9)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-741">741</td><td id="Walker2d-v1">Walker2d-v1</td><td>Error</td><td>Error</td><td>Error</td></tr>
+<tr><td id="env-742">742</td><td id="WizardOfWor-ram-v0">WizardOfWor-ram-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-743">743</td><td id="WizardOfWor-ram-v4">WizardOfWor-ram-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-744">744</td><td id="WizardOfWor-ramDeterministic-v0">WizardOfWor-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-745">745</td><td id="WizardOfWor-ramDeterministic-v4">WizardOfWor-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-746">746</td><td id="WizardOfWor-ramNoFrameskip-v0">WizardOfWor-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-747">747</td><td id="WizardOfWor-ramNoFrameskip-v4">WizardOfWor-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-748">748</td><td id="WizardOfWor-v0">WizardOfWor-v0</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-749">749</td><td id="WizardOfWor-v4">WizardOfWor-v4</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-750">750</td><td id="WizardOfWorDeterministic-v0">WizardOfWorDeterministic-v0</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-751">751</td><td id="WizardOfWorDeterministic-v4">WizardOfWorDeterministic-v4</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-752">752</td><td id="WizardOfWorNoFrameskip-v0">WizardOfWorNoFrameskip-v0</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-753">753</td><td id="WizardOfWorNoFrameskip-v4">WizardOfWorNoFrameskip-v4</td><td>Box(250, 160, 3)</td><td>Discrete(10)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-754">754</td><td id="YarsRevenge-ram-v0">YarsRevenge-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-755">755</td><td id="YarsRevenge-ram-v4">YarsRevenge-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-756">756</td><td id="YarsRevenge-ramDeterministic-v0">YarsRevenge-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-757">757</td><td id="YarsRevenge-ramDeterministic-v4">YarsRevenge-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-758">758</td><td id="YarsRevenge-ramNoFrameskip-v0">YarsRevenge-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-759">759</td><td id="YarsRevenge-ramNoFrameskip-v4">YarsRevenge-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-760">760</td><td id="YarsRevenge-v0">YarsRevenge-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-761">761</td><td id="YarsRevenge-v4">YarsRevenge-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-762">762</td><td id="YarsRevengeDeterministic-v0">YarsRevengeDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-763">763</td><td id="YarsRevengeDeterministic-v4">YarsRevengeDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-764">764</td><td id="YarsRevengeNoFrameskip-v0">YarsRevengeNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-765">765</td><td id="YarsRevengeNoFrameskip-v4">YarsRevengeNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-766">766</td><td id="Zaxxon-ram-v0">Zaxxon-ram-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-767">767</td><td id="Zaxxon-ram-v4">Zaxxon-ram-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-768">768</td><td id="Zaxxon-ramDeterministic-v0">Zaxxon-ramDeterministic-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-769">769</td><td id="Zaxxon-ramDeterministic-v4">Zaxxon-ramDeterministic-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-770">770</td><td id="Zaxxon-ramNoFrameskip-v0">Zaxxon-ramNoFrameskip-v0</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-771">771</td><td id="Zaxxon-ramNoFrameskip-v4">Zaxxon-ramNoFrameskip-v4</td><td>Box(128,)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-772">772</td><td id="Zaxxon-v0">Zaxxon-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-773">773</td><td id="Zaxxon-v4">Zaxxon-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-774">774</td><td id="ZaxxonDeterministic-v0">ZaxxonDeterministic-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-775">775</td><td id="ZaxxonDeterministic-v4">ZaxxonDeterministic-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-776">776</td><td id="ZaxxonNoFrameskip-v0">ZaxxonNoFrameskip-v0</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+<tr><td id="env-777">777</td><td id="ZaxxonNoFrameskip-v4">ZaxxonNoFrameskip-v4</td><td>Box(210, 160, 3)</td><td>Discrete(18)</td><td>(-inf, inf)</td></tr>
+</table>
+<p>To summarize it:</p>
+<ul>
+<li>Most environments have a continuous observation space and a discrete action space</li>
+<li>The action space often has about 20 possibilities. The maximum is <code>KellyCoinflip-v0</code> with 25000 actions.</li>
+<li>The observation space has at least one input (<code>OneRoundNondeterministicReward-v0</code>) and never more than 500 (<code>Taxi-v2</code>)</li>
+<li>The observation space shape of <code>(210, 160, 3)</code> is so common (264 times!) because it is the screen of an Atari game.</li>
+</ul>
+<h3 id="other">Other</h3>
+<ul>
+<li><a href="https://www.nature.com/articles/nature14236/tables/4">Comparison of DQN performance with linear function approximator</a></li>
+</ul>
+    
+</div>
+
+<aside class="article-meta no-print">
+    <div class="meta-group">
+        <h4>Category</h4>
+        <a class="pill" href="../categories/#machine-learning-ref">Machine Learning</a>
+    </div>
+<div class="meta-group social">
+<h4>Contact</h4>
+<ul class="list-of-tags">
+    <li><a href="https://bsky.app/profile/martin-thoma.bsky.social" rel="me" target="_blank">Microblogging</a></li>
+    <li><a href="mailto:info@martin-thoma.de" rel="me">Email</a></li>
+    <li><a href="https://github.com/MartinThoma" rel="me" target="_blank">Code</a></li>
+    <li><a href="https://stackoverflow.com/users/562769/martin-thoma" rel="me" target="_blank">Q&amp;A</a></li>
+</ul>
+</div>
+</aside>
+
+</article>
+        </main>
+<footer class="site-footer no-print">
+    <div class="wrap">
+        <ul class="footer-content">
+            <li class="elegant-subtitle"><span class="site-name">Martin Thoma</span> – A blog about Code, Politics, and my life</li>
+            <li><a href="../email-subscription/">E-mail subscription</a></li>
+            <li><a href="../feeds/index.xml">RSS feed</a></li>
+            <li><a href="../pages/privacy/">Privacy / Datenschutzerklärung</a></li>
+            <li><a href="../pages/impressum/">Impressum</a></li>
+            <li>Powered by <a href="https://getpelican.com/">Pelican</a></li>
+        </ul>
+    </div>
+</footer>        <script src="../theme/js/search-suggest.js" defer></script>
+        <script src="../theme/js/lightbox.js" defer></script>
+        <script>
+            function validateForm(query)
+            {
+                return (query.length > 0);
+            }
+        </script>
+        <script>
+(function(){
+    'use strict';
+
+    /*
+    Create intra-page links
+    Requires that your headings already have an `id` attribute set
+    For every heading in your page, this adds a little anchor link `#` that you can click to get a permalink to the heading.
+    Ignores `h1`, because you should only have one per page.
+    The text content of the tag is used to generate the link, so it will fail "gracefully-ish" if you have duplicate heading text.
+
+    Credit: https://gist.github.com/SimplGy/a229d25cdb19d7f21231
+     */
+
+    var headingNodes = [], results, link,
+        tags = ['h2', 'h3', 'h4', 'h5', 'h6'];
+
+    tags.forEach(function(tag){
+        var contentTag = document.getElementById('contentAfterTitle');
+        if (!contentTag) { return; }
+      results = contentTag.getElementsByTagName(tag);
+      Array.prototype.push.apply(headingNodes, results);
+    });
+
+    headingNodes.forEach(function(node){
+      link = document.createElement('a');
+      link.className = 'deepLink';
+      link.textContent = ' ¶';
+      link.href = '#' + node.getAttribute('id');
+      node.appendChild(link);
+    });
+
+  })();
+</script>
+
+<script src="../theme/js/tables.js" defer></script>
+<script src="../theme/js/toc.js" defer></script>
+    </body>
+</html>
