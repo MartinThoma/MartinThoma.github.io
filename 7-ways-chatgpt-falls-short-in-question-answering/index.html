@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Martin Thoma" />
+        <meta name="copyright" content="Martin Thoma" />
+        <link title = "Martin Thoma"
+              type  = "application/opensearchdescription+xml"
+              rel   = "search"
+              href  = "../opensearch.xml">
+
+        <meta name="description" content="Why Jordan Peterson is wrong about ChatGPT" />
+        <meta property="og:type" content="article" />
+
+<meta name="keywords" content="AI, NLP, Machine Learning, " />
+
+<link rel="canonical" href="https://martin-thoma.com/7-ways-chatgpt-falls-short-in-question-answering/" />
+<meta property="og:title" content="7 Ways ChatGPT Falls Short in Question Answering"/>
+<meta property="og:url" content="https://martin-thoma.com/7-ways-chatgpt-falls-short-in-question-answering/" />
+<meta property="og:description" content="Why Jordan Peterson is wrong about ChatGPT" />
+<meta property="og:site_name" content="Martin Thoma" />
+<meta property="og:article:author" content="Martin Thoma" />
+<meta property="og:article:published_time" content="2022-12-30T17:28:00+01:00" />
+<meta property="og:image" content="https://martin-thoma.com/images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-1.jpg" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+
+        <title>7 Ways ChatGPT Falls Short in Question Answering  · Martin Thoma
+</title>
+        <meta name="color-scheme" content="light dark">
+        <link rel="preload" href="../theme/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="stylesheet" type="text/css" href="../theme/css/thoma.css">
+        <link rel="stylesheet" type="text/css" href="../static/print.css" media="print">
+        <link rel="stylesheet" type="text/css" href="../static/custom.css" media="screen">
+
+        <!-- MathJax -->
+<script type="text/x-mathjax-config">
+<!--
+MathJax.Hub.Config({
+  jax: ["input/TeX", "output/HTML-CSS"],
+  tex2jax: {
+    inlineMath: [['$','$'], ['\\(','\\)']],
+    displayMath: [ ['$$', '$$'], ['\\[','\\]']],
+    skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+    processEscapes: true
+  }
+});
+
+MathJax.Hub.Queue(function() {
+    var all = MathJax.Hub.getAllJax(), i;
+    for(i=0; i < all.length; i += 1) {
+        all[i].SourceElement().parentNode.className += ' has-jax';
+    }
+});
+// -->
+</script>
+<script>
+// MathJax is large: load it only on pages that contain math outside of code.
+document.addEventListener("DOMContentLoaded", function () {
+  var body = document.body.cloneNode(true);
+  body.querySelectorAll("pre, code, script, style, textarea").forEach(function (e) { e.remove(); });
+  if (!body.querySelector(".math") && !/\$|\\\(|\\\[|\\begin\{/.test(body.textContent)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-MML-AM_CHTML";
+  document.head.appendChild(s);
+});
+</script>
+
+        <link href="https://martin-thoma.com/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Martin Thoma - Full Atom Feed" />
+        <link href="https://martin-thoma.com/feeds/index.xml" type="application/rss+xml" rel="alternate" title="Martin Thoma - Full RSS Feed" />
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-header no-print">
+            <div class="wrap header-row">
+                <a class="brand" href="../">
+                    <span class="brand-name">Martin Thoma</span>
+<span class="brand-tagline">A blog about Code, Politics, and my life</span>                </a>
+                <nav class="nav" aria-label="Main">
+                    <a href="../">Home</a>
+                    <a href="../tags/">Tags</a>
+                    <a href="../archives/">Archives</a>
+                    <a href="../support-me/">Support me</a>
+                    <form class="search" role="search" action="../search/" data-suggest="../search-titles.json" data-siteurl=".." data-images="../images/" onsubmit="return validateForm(this.elements['q'].value);">
+                        <input type="search" placeholder="Search" aria-label="Search" name="q" id="site-search">
+                    </form>
+                </nav>
+            </div>
+        </header>
+        <main id="main" class="wrap">
+<!-- article.html -->
+<article class="reading">
+<header class="page-head">
+    <h1><a href="../7-ways-chatgpt-falls-short-in-question-answering/">7 Ways ChatGPT Falls Short in Question Answering</a></h1>
+    <p class="meta">
+<time datetime="2022-12-30T17:28:00+01:00">Dez 30, 2022</time>        · by <a rel="author" class="vcard author post-author" itemprop="author" href="../author/martin-thoma/"><span class="fn" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Martin Thoma</span></span></a>
+    </p>
+    <ul class="list-of-tags tags-in-header" aria-label="Tags">
+        <li><a href="../tags/#ai-ref">AI
+            <span>110</span>
+</a></li>
+        <li><a href="../tags/#nlp-ref">NLP
+            <span>7</span>
+</a></li>
+    </ul>
+</header>
+
+<details class="toc" open>
+    <summary>Contents<span class="toc-hide" aria-hidden="true">Hide</span></summary>
+    <div id="toc"><ul><li><a class="toc-href" href="#no1-code-generation" title="&numero;1: Code Generation">&numero;1: Code Generation</a></li><li><a class="toc-href" href="#no2-writing-mathematical-proofs" title="&numero;2: Writing Mathematical Proofs">&numero;2: Writing Mathematical Proofs</a></li><li><a class="toc-href" href="#no3-computing-prime-factors" title="&numero;3: Computing Prime&nbsp;Factors">&numero;3: Computing Prime&nbsp;Factors</a></li><li><a class="toc-href" href="#no4-reverse-a-hash-function" title="&numero;4: Reverse a hash&nbsp;function">&numero;4: Reverse a hash&nbsp;function</a></li><li><a class="toc-href" href="#no5-rhymes-in-german" title="&numero;5: Rhymes in&nbsp;German">&numero;5: Rhymes in&nbsp;German</a></li><li><a class="toc-href" href="#no6-current-data" title="&numero;6: Current&nbsp;Data">&numero;6: Current&nbsp;Data</a></li><li><a class="toc-href" href="#no7-vagueness-and-missing-guidance" title="&numero;7: Vagueness and missing&nbsp;guidance">&numero;7: Vagueness and missing&nbsp;guidance</a></li><li><a class="toc-href" href="#summary" title="Summary">Summary</a></li></ul></div>
+</details>
+<script>
+try {
+    if (localStorage.getItem('toc-sidebar') === 'closed' && matchMedia('screen and (min-width: 64rem)').matches) {
+        document.currentScript.previousElementSibling.open = false;
+    }
+} catch (e) {}
+</script>
+
+
+<div class="article-content" id="contentAfterTitle">
+    
+    <figure class="ai-generated">
+<a href="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-1.jpg"><img alt="A robot sitting at a table next to a layered cake, with the overlay text &ldquo;ChatGPT Failures&rdquo;" height="800" src="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-1.jpg" width="800"/></a>
+</figure>
+<p>I&rsquo;ve just watched a clip of Jordan Peterson talking about ChatGPT. While <a href="../chatgpt-the-new-ai-tool-everybody-is-talking-about/">I&rsquo;m very impressed by ChatGPT</a> as well, I&rsquo;m certain he is completely wrong with his assessment of the current and future capabilities of ChatGPT.</p>
+<p>It&rsquo;s hard to estimate what we will be able to do in the future, but let me show you some things that ChatGPT <strong>cannot</strong> do right now.</p>
+<h2 id="no1-code-generation">&numero;1: Code Generation</h2>
+<blockquote>
+<p>Prompt: &ldquo;Create a Pong game with pygame&rdquo;</p>
+</blockquote>
+<p>That&rsquo;s a rather simple task for a reasonably experienced software developer. ChatGPT also generates something, but there are several issues:</p>
+<ol>
+<li>The player does not have any way to control the paddle</li>
+<li>The opponent is not doing anything</li>
+<li>Collision detection of the ball with the paddle is missing</li>
+<li>The screen is not refreshed&hairsp;&mdash;&hairsp;the new paddle is just printed on top of the last printed screen.</li>
+</ol>
+<h2 id="no2-writing-mathematical-proofs">&numero;2: Writing Mathematical Proofs</h2>
+<blockquote>
+<p>Prompt: &ldquo;Prove P vs NP&rdquo;</p>
+</blockquote>
+<p>We have several open mathematical problems. <a href="https://en.wikipedia.org/wiki/Millennium_Prize_Problems">The 7 Millennium problems</a> are the most famous ones. If any of them got solved, the person who solved it gets a US\$1 million prize. They were defined in 2000 and by 2022 only one is solved so far.</p>
+<p>There are other open problems as well. Some others are the Collatz conjecture, the Goldbach Conjecture, and the Hodge conjecture.</p>
+<p>But you don&rsquo;t have to make it that complicated. I just prompted ChatGPT with some of the tasks I got as a first-term undergraduate in mathematics. It failed.</p>
+<h2 id="no3-computing-prime-factors">&numero;3: Computing Prime&nbsp;Factors</h2>
+<figure>
+<a href="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-4.png"><img alt="ChatGPT asked for the prime factors of 62015621: it claims 3 &middot; 20718773 and lists wrong division steps that start with dividing the odd number by 2" height="266" loading="lazy" src="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-4.png" width="800"/></a>
+</figure>
+<blockquote>
+<p>Prompt: &ldquo;What are the prime factors of 62015621?&rdquo;</p>
+</blockquote>
+<p>ChatGPT is a question-answering system. It uses data that is already out there but combines it in a very clever way. It cannot use tools, which is easily seen for computational tasks. This specific factorization task was probably never asked on the Internet. ChatGPT hasn&rsquo;t seen the answer. So it cannot answer the question. Even worse, it doesn&rsquo;t even understand that it is completely and utterly wrong.</p>
+<p>This task is trivial for a software developer.</p>
+<h2 id="no4-reverse-a-hash-function">&numero;4: Reverse a hash&nbsp;function</h2>
+<figure>
+<a href="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-5.png"><img alt="ChatGPT asked to reverse an MD5 hash: it explains that MD5 is a one-way function and that the input cannot be determined" height="476" loading="lazy" src="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-5.png" width="800"/></a>
+</figure>
+<blockquote>
+<p>Prompt: md5(x) = &ldquo;3858f62230ac3c915f300c664312c63f&rdquo;. What is x?</p>
+</blockquote>
+<p>Again, ChatGPT gave a very elaborate answer. It&rsquo;s kind of right&hellip; but it misses some important things. You can just do trial and error, e.g. with a dictionary or a precomputed <a href="https://en.wikipedia.org/wiki/Rainbow_table">rainbow table</a>. That's something you learn in the 4th semester of computer science (undergraduate). <a href="https://en.wikipedia.org/wiki/John_the_Ripper">John the Ripper</a> and <a href="https://en.wikipedia.org/wiki/Hashcat">Hashcat</a> are tools that make those tries very quick.</p>
+<p>Or you could simply Google for the hash.</p>
+<h2 id="no5-rhymes-in-german">&numero;5: Rhymes in&nbsp;German</h2>
+<p>I&rsquo;ve created a pretty nice love poem in English with ChatGPT. It had details of my relationship with my wife in it. Pretty awesome.</p>
+<p>I tried to do the same in German, but ChatGPT failed to make it rhyme. I tried it a lot of times.</p>
+<p>This is a random failure which I don&rsquo;t understand. That should even be easier than in English, as words that end with the same letters usually rhyme in German.</p>
+<h2 id="no6-current-data">&numero;6: Current&nbsp;Data</h2>
+<figure class="ai-generated">
+<a href="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-7.jpg"><img alt="A child standing on a cliff and looking at a rainbow over a misty valley" height="800" loading="lazy" src="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-7.jpg" width="800"/></a>
+<figcaption>Created by Martin Thoma via <a href="https://creator.nightcafe.studio/creation/DYVjB6nuQ64KeSxhtVt2">NightCafe</a></figcaption>
+</figure>
+<p>ChatGPT cannot use current data. And it cannot use tools. That means it cannot tell you how the weather will be tomorrow. It cannot tell you the current price of Microsoft stocks. It cannot give you a summary of current events.</p>
+<h2 id="no7-vagueness-and-missing-guidance">&numero;7: Vagueness and missing&nbsp;guidance</h2>
+<p>In many cases, people don&rsquo;t know how to ask questions properly. They lack the knowledge to do so. Some examples are &ldquo;Why is my computer/printer not working&rdquo;.</p>
+<p>If you ask &ldquo;Do I need a visa to go to the US?&rdquo;, you will see that <strong>ChatGPT struggles with vagueness</strong>. A person would directly ask questions to get the details:</p>
+<ul>
+<li>How long do you want to stay in the US?</li>
+<li>What is your nationality?</li>
+<li>Why do you go to the US?</li>
+</ul>
+<p><strong>ChatGPT cannot guide</strong>: In consulting, you might even learn to point the person into a different direction than the person originally asked because it&rsquo;s more in their interest than what they originally had in mind.</p>
+<h2 id="summary">Summary</h2>
+<p><strong>ChatGPT is amazing</strong> but has obvious limitations. Some of the limitations are relatively clear, like <strong>tool use</strong> and incorporating <strong>more recent data</strong>. Other limitations are more substantial: How can we make it generate code?</p>
+<p>Think of ChatGPT as a pretty amazing <strong>search engine</strong>. It cannot invent what doesn&rsquo;t exist. It can just re-combine.</p>
+    
+</div>
+
+<aside class="article-meta no-print">
+    <div class="meta-group">
+        <h4>Category</h4>
+        <a class="pill" href="../categories/#machine-learning-ref">Machine Learning</a>
+    </div>
+<div class="meta-group social">
+<h4>Contact</h4>
+<ul class="list-of-tags">
+    <li><a href="https://bsky.app/profile/martin-thoma.bsky.social" rel="me" target="_blank">Microblogging</a></li>
+    <li><a href="mailto:info@martin-thoma.de" rel="me">Email</a></li>
+    <li><a href="https://github.com/MartinThoma" rel="me" target="_blank">Code</a></li>
+    <li><a href="https://stackoverflow.com/users/562769/martin-thoma" rel="me" target="_blank">Q&amp;A</a></li>
+</ul>
+</div>
+</aside>
+
+</article>
+        </main>
+<footer class="site-footer no-print">
+    <div class="wrap">
+        <ul class="footer-content">
+            <li class="elegant-subtitle"><span class="site-name">Martin Thoma</span> – A blog about Code, Politics, and my life</li>
+            <li><a href="../email-subscription/">E-mail subscription</a></li>
+            <li><a href="../feeds/index.xml">RSS feed</a></li>
+            <li><a href="../pages/privacy/">Privacy / Datenschutzerklärung</a></li>
+            <li><a href="../pages/impressum/">Impressum</a></li>
+            <li>Powered by <a href="https://getpelican.com/">Pelican</a></li>
+        </ul>
+    </div>
+</footer>        <script src="../theme/js/search-suggest.js" defer></script>
+        <script src="../theme/js/lightbox.js" defer></script>
+        <script>
+            function validateForm(query)
+            {
+                return (query.length > 0);
+            }
+        </script>
+        <script>
+(function(){
+    'use strict';
+
+    /*
+    Create intra-page links
+    Requires that your headings already have an `id` attribute set
+    For every heading in your page, this adds a little anchor link `#` that you can click to get a permalink to the heading.
+    Ignores `h1`, because you should only have one per page.
+    The text content of the tag is used to generate the link, so it will fail "gracefully-ish" if you have duplicate heading text.
+
+    Credit: https://gist.github.com/SimplGy/a229d25cdb19d7f21231
+     */
+
+    var headingNodes = [], results, link,
+        tags = ['h2', 'h3', 'h4', 'h5', 'h6'];
+
+    tags.forEach(function(tag){
+        var contentTag = document.getElementById('contentAfterTitle');
+        if (!contentTag) { return; }
+      results = contentTag.getElementsByTagName(tag);
+      Array.prototype.push.apply(headingNodes, results);
+    });
+
+    headingNodes.forEach(function(node){
+      link = document.createElement('a');
+      link.className = 'deepLink';
+      link.textContent = ' ¶';
+      link.href = '#' + node.getAttribute('id');
+      node.appendChild(link);
+    });
+
+  })();
+</script>
+
+<script src="../theme/js/toc.js" defer></script>
+    </body>
+</html>
