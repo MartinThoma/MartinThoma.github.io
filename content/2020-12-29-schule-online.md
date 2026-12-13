@@ -97,7 +97,7 @@ werden und vom Schüler jederzeit abgerufen werden können.
 * **Video-Vorlesungen**: Lange Lerneinheiten; wird von Universitäten eingesetzt (z.B. [ocw.mit.edu](https://ocw.mit.edu/index.htm), [KIT Webcasts](https://www.youtube.com/c/KITWEBCAST/playlists))
 * **Video-Stream**: Wird häufig von Universitäten und auf Konferenzen eingesetzt
 * **Chats**: Schriftliche Echtzeitkommunikation, z.B. [chat.stackexchange.com](https://chat.stackexchange.com/rooms/24938/language-overflow)
-* **Foren**: Schriftliche asynchrone Kommunikation, z.B. [chemiestudent.de](https://www.chemiestudent.de/forum/) oder [ell.stackexchange.com](https://ell.stackexchange.com/?tab=month)
+* **Foren**: Schriftliche asynchrone Kommunikation, z.B. [chemiestudent.de](https://web.archive.org/web/20201202054725/https://www.chemiestudent.de/forum/) oder [ell.stackexchange.com](https://ell.stackexchange.com/?tab=month)
 * **1-on-1 Video-Call**: Einzelunterricht
 * **Gruppen-Video-Call**: Eine Klasse, nur online.
 
@@ -308,7 +308,7 @@ Bitte gebt mir Feedback zu den verschiedenen Ideen. Insbesondere Lehrer und
 aktuelle Schüler: `info@martin-thoma.de` oder via
 Twitter an [`@_martinthoma`](https://twitter.com/_martinthoma). Als Hashtag
 schlage ich [`#SchuleOnlineRocks`](https://twitter.com/hashtag/SchuleOnlineRocks) vor;
-[schule-online.rocks](http://schule-online.rocks/) verweist hier her.
+[schule-online.rocks](https://web.archive.org/web/20220125171623/http://schule-online.rocks/) verweist hier her.
 
 Wir müssen dieses Anliegen in die Politik tragen. Man kann sofort starten.
 Motivierte Lehrer können mir gerne Links auf freie Inhalte (Link + Lizenz +

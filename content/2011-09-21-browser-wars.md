@@ -11,9 +11,9 @@ featured_image: 2011/09/FF-Chrome-IE-300x198.jpg
 ---
 The usage of different browser versions is very interesting for me. Internet Explorer 6 causes many problems in Webdesign as it doesn't handle CSS and HTML as it should.
 
-This might be the reason why <a href="http://ie6update.com/">many</a> <a href="https://web.archive.org/web/20110131191859/http://www.ie6nomore.com/">Webdesigners</a> <a href="http://wordpress.org/extend/plugins/stop-ie6/screenshots/">want</a> <a href="http://www.ie6death.com/">IE6</a> to <a href="http://www.bringdownie6.com/">die</a>.
+This might be the reason why <a href="https://web.archive.org/web/20110923170939/http://ie6update.com/">many</a> <a href="https://web.archive.org/web/20110131191859/http://www.ie6nomore.com/">Webdesigners</a> <a href="http://wordpress.org/extend/plugins/stop-ie6/screenshots/">want</a> <a href="http://www.ie6death.com/">IE6</a> to <a href="https://web.archive.org/web/20110622093255/http://www.bringdownie6.com/">die</a>.
 
-(Before I forget it: Thanks to <a href="http://www.flickr.com/photos/jeffmcneill/5883030204/sizes/o/in/photostream/" title="jeffmcneill">jeffmcneill</a> for sharing this image as CC BY-SA.)
+(Before I forget it: Thanks to jeffmcneill for sharing this image as CC BY-SA.)
 
 As Google has stopped to support Internet Explorer 6 I hope the decline of its usage will speed up.
 

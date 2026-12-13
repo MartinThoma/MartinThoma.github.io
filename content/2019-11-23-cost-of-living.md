@@ -2788,7 +2788,7 @@ pills and maybe a couple of months for creams and ointment.
             <td>12 € / 2 time</td>
         </tr>
         <tr>
-            <td><a href="https://www.check24.de/handytarife">SIM card</a></td>
+            <td><a href="https://web.archive.org/web/20191121040916/https://www.check24.de/handytarife/">SIM card</a></td>
             <td>8.95 € / month</td>
             <td>Each month</td>
             <td>107.40 € / year</td>

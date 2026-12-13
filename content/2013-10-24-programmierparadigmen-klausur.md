@@ -24,7 +24,7 @@ featured_image: 2012/02/klausur-test-thumbnail.jpg
 <tr>
 <td>23.10.2013</td>
 <td>Funktionale Programmierung <a href="http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/intern/10_FunktionaleProgrammierung.pdf">10</a></td>
-<td>Haskell: Quicksort, Listen, <a href="http://learnyouahaskell.com/higher-order-functions#maps-and-filters">Filter</a>, <a href="http://www.haskell.org/haskellwiki/Syntactic_sugar/Cons">Cons-Operator</a></td>
+<td>Haskell: Quicksort, Listen, <a href="https://web.archive.org/web/20130729064549/http://learnyouahaskell.com/higher-order-functions#maps-and-filters">Filter</a>, <a href="http://www.haskell.org/haskellwiki/Syntactic_sugar/Cons">Cons-Operator</a></td>
 </tr>
 <tr>
 <td>25.10.2013</td>
@@ -114,7 +114,7 @@ let f = \x.1 in (f 7) + (f["a"])    ^= (\ f.   ) (\ x. 1)
 
 ## Material
 * [Inoffizielles Skript](https://github.com/MartinThoma/LaTeX-examples/blob/master/documents/Programmierparadigmen/Programmierparadigmen.pdf?raw=true) in A5 ([LaTeX-Quellen](https://github.com/MartinThoma/LaTeX-examples/tree/master/documents/Programmierparadigmen)): Wer das gerne für ca. 10 Euro in SW gedruckt mit Ringbindung hätte, soll mir eine E-Mail schreiben
-* [Vorlesungswebsite](http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/) und [Übungsblätter](http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/uebung/#unterlagen)
+* [Vorlesungswebsite](http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/) und [Übungsblätter](https://web.archive.org/web/20190919051110/https://pp.ipd.kit.edu/lehre/WS201314/paradigmen/uebung/#unterlagen)
 * Ein [Anki-Deck](https://ankiweb.net/shared/info/3121773115) (NICHT meines!)
 * StackExchange:
   * [What is the meaning of M ⊨ φ?](http://math.stackexchange.com/q/704401/6876)
@@ -134,7 +134,7 @@ let f = \x.1 in (f 7) + (f["a"])    ^= (\ f.   ) (\ x. 1)
 
 ## Übungsbetrieb
 
-* Wo sind die Übungsblätter: [Link](http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/uebung/#unterlagen)
+* Wo sind die Übungsblätter: [Link](https://web.archive.org/web/20190919051110/https://pp.ipd.kit.edu/lehre/WS201314/paradigmen/uebung/#unterlagen)
 * Abgabeform: auf Papier und via E-Mail
 * Abgabe: Datum steht auf den Übungsblättern; Ort: Kasten im Keller des Infobaus
 * Rücknahme: im Tutorium
@@ -147,8 +147,8 @@ let f = \x.1 in (f 7) + (f["a"])    ^= (\ f.   ) (\ x. 1)
 Siehe [Klausurtermine-Seite](http://www.informatik.kit.edu/klausuren.php) für
 zukünftige Termine (z.B. [Programmierparadigmen am 23.09.2014](http://www.informatik.kit.edu/klausuren.php?kid=504.35))
 
-**Datum**: Donnerstag, den 10. April 2014 von 14:00 bis 16:00 Uhr ([Quelle](https://pp.info.uni-karlsruhe.de/lehre/WS201314/paradigmen/))<br/>
-**Ort**: Audimax ([Quelle](https://pp.info.uni-karlsruhe.de/lehre/WS201314/paradigmen/#klausuren))<br/>
+**Datum**: Donnerstag, den 10. April 2014 von 14:00 bis 16:00 Uhr ([Quelle](https://web.archive.org/web/20150502002715/http://pp.info.uni-karlsruhe.de/lehre/WS201314/paradigmen/))<br/>
+**Ort**: Audimax ([Quelle](https://web.archive.org/web/20150502002715/http://pp.info.uni-karlsruhe.de/lehre/WS201314/paradigmen/#klausuren))<br/>
 **Punkte**: 120<br/>
 **Punkteverteilung**: Vermutlich etwas in dieser Richtung:
 
@@ -164,7 +164,7 @@ zukünftige Termine (z.B. [Programmierparadigmen am 23.09.2014](http://www.infor
 **Übungsschein**: Gibt es nicht.<br/>
 **Bonuspunkte**: Gibt es nicht.<br/>
 **Ergebnisse**: stehen seit dem 17.04.2014 fest<br/>
-**Einsicht**: am Mittwoch, den 30.04.2014, 14:00&ndash;16:00 Uhr in Raum 010, Informatikgebäude (Geb. 50.34) (bekanntgegeben über [Vorlesungswebsite](http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/index.php) am 17.04.2014)<br/>
+**Einsicht**: am Mittwoch, den 30.04.2014, 14:00&ndash;16:00 Uhr in Raum 010, Informatikgebäude (Geb. 50.34) (bekanntgegeben über [Vorlesungswebsite](https://web.archive.org/web/20190919051543/https://pp.ipd.kit.edu/lehre/WS201314/paradigmen/index.php) am 17.04.2014)<br/>
 **Erlaubte Hilfsmittel**: (siehe <a href="http://pp.ipd.kit.edu/lehre/WS201314/paradigmen/">Website</a>)
 
 <blockquote>Erlaubte Hilfsmittel für die Klausur sind alle Quellen in Papierform, insbesondere

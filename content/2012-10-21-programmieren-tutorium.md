@@ -44,7 +44,7 @@ Folgendes textbasierte Tutorial wurde mir von einem Studenten empfohlen: <a href
 
 Aber hier sind <a href="../learning-java/">Video-Tutorials</a> zu finden.
 
-Ich habe gerade <a href="http://www.javatutorialhub.com/java-platform.html">javatutorialhub.com</a> gefunden. Das erweckt auch einen guten ersten Eindruck.
+Ich habe gerade <a href="https://web.archive.org/web/20121014234626/http://www.javatutorialhub.com/java-platform.html">javatutorialhub.com</a> gefunden. Das erweckt auch einen guten ersten Eindruck.
 
 Auf Udacity, einer Online-Universität, gibt es eine <a href="https://www.udacity.com/course/cs046">Einführung in die Programmierung mit Java</a>.
 
@@ -60,10 +60,8 @@ Ich habe ein paar Artikel geschrieben, die für euch interessant sein könnten:
 <h2>Links</h2>
 <h3>Uni-Links</h3>
 <ul>
-  <li><a href="https://praktomat.info.uni-karlsruhe.de/">Praktomat</a></li>
-  <li><a href="http://baldur.iti.uka.de/programmieren/">Folien, Übungsblätter und Checkstyle</a> (offiziell)</li>
+  <li><a href="https://web.archive.org/web/20130105023756/http://baldur.iti.uka.de/programmieren/">Folien, Übungsblätter und Checkstyle</a> (offiziell)</li>
   <li><a href="http://verialg.iti.kit.edu/english/583.php">Carsten Sinz</a></li>
-  <li><a href="https://praktomat.info.uni-karlsruhe.de/praktomat_2012_WS_Abschluss">Abschlussaufgaben-Praktomat</a> (nur über VPN/KIT-Netz)</li>
 </ul>
 
 <h3>Weiterführende Links</h3>

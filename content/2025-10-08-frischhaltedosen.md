@@ -77,7 +77,7 @@ $$V(h) = 150{,}31\,\text{cm}^2 \cdot h$$
 ## Kandidaten
 
 * [Ikea 365+](https://www.ikea.com/de/de/p/ikea-365-vorratsbehaelter-mit-deckel-rechteckig-glas-kunststoff-s89269071/): Warum gibt es die nur in 1l? Der wäre nahezu perfekt.
-* [Lock&Lock](https://www.locknlock.de/index.php/top-class): Mal wieder zu viele Deckel und die Größen passen nicht - nur 380ml ist zu klein, aber 630ml ist zu groß.
+* [Lock&Lock](https://web.archive.org/web/20251118091500/https://www.locknlock.de/index.php/top-class): Mal wieder zu viele Deckel und die Größen passen nicht - nur 380ml ist zu klein, aber 630ml ist zu groß.
 * [Emsa](https://www.emsa.com/produkt/clip-close-frischhaltedose-glas-3er-set-18l-45l-13l): Dasselbe Problem wie bei Lock&Lock. Die [0,55L-Dose](https://www.emsa.com/produkt/clip-close-frischhaltedosen-rechteckig) ist perfekt für vieles, aber der Deckel passt halt nur auf diese Größe.
 * [OXO](https://www.oxo.de.com/lebensmittelaufbewahrung/) scheint auch nichts zu haben.
 

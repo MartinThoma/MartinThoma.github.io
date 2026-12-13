@@ -97,7 +97,7 @@ There are various commands with the "bang" `!`:
 ## .dotfiles git repository
 
 Dotfiles are files which start with a `.`. Those files are hidden in Linux and
-often contain configuration files. Here is [mine](https://github.com/MartinThoma/dotfiles).
+often contain configuration files. Here is [mine](https://web.archive.org/web/20180611112123/https://github.com/MartinThoma/dotfiles).
 
 
 ## Tools

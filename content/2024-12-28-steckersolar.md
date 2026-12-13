@@ -161,7 +161,7 @@ In Summe: 630 kWh pro Jahr bei 2626.3 Sonnenstunden mit 1 kWp.
 * Strompreis (Arbeitspreis): 0,26 €/kWh
 * Jahresertrag (geschätzt): 630 kWh, also 163,80 €
 
-Das Gerät kostet inzwischen nur noch [370€](https://epp.solar/product/1000w-balkonkraftwerk-mit-hoymiles-hms-800w-2t-upgradefahiger-wifi-wechselrichter-5/),
+Das Gerät kostet inzwischen nur noch [370€](https://web.archive.org/web/20241214204306/https://epp.solar/product/1000w-balkonkraftwerk-mit-hoymiles-hms-800w-2t-upgradefahiger-wifi-wechselrichter-5/),
 die Aufständerung vielleicht nochmals 80€. In Summe also 450€. Das hätte man nach
 drei Jahren wieder drin (Amortisation).
 
@@ -194,4 +194,4 @@ Selbst hier sind wir noch konservativ:
     * [Mikrowechselrichter-Liste](https://akkudoktor.net/pub/mikrowechselrichter-liste)
 * [Wechselrichter: Test und Vergleich 2024](https://gruenes.haus/wechselrichter-test-vergleich/)
 * Lidl und Netto besser nicht: [youtube.com/watch?v=2fDy71J2E\_M](https://www.youtube.com/watch?v=2fDy71J2E_M)
-* [Anker Solix](https://www.anker.com/eu-de/ankerpower/balkonkraftwerk-produkteinfuehrung) klang auch interessant. Einfach nur deshalb, weil Anker eine bekannte Marke ist.
+* [Anker Solix](https://web.archive.org/web/20230602212314/https://www.anker.com/eu-de/ankerpower/balkonkraftwerk-produkteinfuehrung) klang auch interessant. Einfach nur deshalb, weil Anker eine bekannte Marke ist.

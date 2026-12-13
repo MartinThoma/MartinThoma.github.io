@@ -122,10 +122,10 @@ This standardization might come in a gradual way. The EU might mandate new noteb
 
 When I visit a city in Europe, I always try to figure out the name of the website of the public transportation agency of that city:
 
-* Amsterdam: [GVB](https://en.gvb.nl/)
+* Amsterdam: [GVB](https://web.archive.org/web/20211222111315/https://en.gvb.nl/)
 * Berlin: [berlin.de: Public transportation](https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html)
-* Munich: [MVV](https://www.mvv-muenchen.de/en/index.html)
-* Cologne: [KVB](https://auskunft.kvb-koeln.de/kvb/cgi?lang=UK)
+* Munich: [MVV](https://web.archive.org/web/20211227031732/https://www.mvv-muenchen.de/en/index.html)
+* Cologne: [KVB](https://web.archive.org/web/20220117215058/https://auskunft.kvb-koeln.de/kvb/cgi?lang=UK)
 
 I need to figure out what the cheapest tickets for my activities are, in which area they are valid, and how to figure out how to get from A to B.
 

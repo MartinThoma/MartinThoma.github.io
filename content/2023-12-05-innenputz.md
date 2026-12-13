@@ -38,7 +38,7 @@ featured_image: logos/house.png
             <td><a href="https://www.sanier.de/malerarbeiten/putz/kalkzementputz">✔</a></td>
             <td>0.33 W/(m*K)</td>
             <td>13,3 kg/m²</td>
-            <td><a href="https://www.globus-baumarkt.de/p/sakret-kalk-innenputz-kip-altweiss-30-kg-0779100802/">Sakret, 0.42€/kg</a>, <a href="https://www.globus-baumarkt.de/p/sakret-gips-kalk-maschinenputz-glaettputz-weiss-30-kg-0779100574/">Sakret, 0.37€/kg</a>, <a href="https://www.tierrfino.de/shop/grundputz/kalkgrundputz-kalk-25kg-zementfrei">Tierrfino 0.53€/kg</a> / <a href="https://www.tierrfino.de/shop/grundputz/kalkfeinputz-kalk-zementfrei-25kg">Tierrfino 1.04€/kg</a></td>
+            <td><a href="https://www.globus-baumarkt.de/p/sakret-kalk-innenputz-kip-altweiss-30-kg-0779100802/">Sakret, 0.42€/kg</a>, Sakret, 0.37€/kg, <a href="https://www.tierrfino.de/shop/grundputz/kalkgrundputz-kalk-25kg-zementfrei">Tierrfino 0.53€/kg</a> / <a href="https://www.tierrfino.de/shop/grundputz/kalkfeinputz-kalk-zementfrei-25kg">Tierrfino 1.04€/kg</a></td>
         </tr>
         <tr>
             <td><a href="https://de.wikipedia.org/wiki/Kalkzementputz">Kalkzementputz</a></td>
@@ -96,7 +96,7 @@ featured_image: logos/house.png
             <td><a href="https://www.globus-baumarkt.de/p/sakret-maschinen-zementputz-mzp-30-kg-sack-0779100570/">Sakret 0.30€/kg</a></td>
         </tr>
         <tr>
-            <td><a href="https://media.fixit-holding.com/CIP/mediadelivery/rendition/100_226799/TM-Fixit-222-Aerogel-Hochleistungsd%C3%A4mmputz-de">Aerogelputz</a></td>
+            <td><a href="https://web.archive.org/web/20240221073528/https://media.fixit-holding.com/CIP/mediadelivery/rendition/100_226799/TM-Fixit-222-Aerogel-Hochleistungsd%C3%A4mmputz-de">Aerogelputz</a></td>
             <td></td>
             <td>A2-s1-d0</td>
             <td></td>
@@ -111,7 +111,7 @@ featured_image: logos/house.png
 
 Außerdem:
 
-* <a href="https://shop.mega.de/store/mega/de/EUR/MEGA/D%C3%A4mmsysteme-und-Putze/WDVS/Klebe-Armierm%C3%B6rtel/Mineralisch/BRANELIT-Perlit-W%C3%A4rmed%C3%A4mmputz/p/3088718">Perliteputz</a>: <a href="https://www.lehmwelt.de/rohbau/kalkputz/206/klimasan-perlit-waermedaemmputz-i/w-50-ltr./">Klimasan 0.65€/Liter</a>
+* <a href="https://web.archive.org/web/20240302155648/https://shop.mega.de/store/mega/de/EUR/MEGA/D%C3%A4mmsysteme-und-Putze/WDVS/Klebe-Armierm%C3%B6rtel/Mineralisch/BRANELIT-Perlit-W%C3%A4rmed%C3%A4mmputz/p/3088718">Perliteputz</a>: <a href="https://www.lehmwelt.de/rohbau/kalkputz/206/klimasan-perlit-waermedaemmputz-i/w-50-ltr./">Klimasan 0.65€/Liter</a>
 
 ## Schimmel
 

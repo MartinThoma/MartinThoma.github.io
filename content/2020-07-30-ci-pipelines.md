@@ -87,7 +87,7 @@ You can also click on the Actions tab and inspect the last run:
 
 CircleCI is another possibility for a CI pipeline. They have a concept they call [Orbs](https://circleci.com/orbs/), which are reusable sets of configuration. It reminds me a bit of how you can have a Docker base image.
 
-The Python orb is on GitHub at [CircleCI-Public/python-orb](https://github.com/circleci-public/python-orb). The interesting parts are in `src/commands`. CircleCI has an [example page](https://circleci.com/orbs/registry/orb/circleci/python) for the Python orb and a [Python language overview](https://circleci.com/docs/2.0/language-python/).
+The Python orb is on GitHub at [CircleCI-Public/python-orb](https://github.com/circleci-public/python-orb). The interesting parts are in `src/commands`. CircleCI has an [example page](https://circleci.com/orbs/registry/orb/circleci/python) for the Python orb and a [Python language overview](https://web.archive.org/web/20200921005925/https://circleci.com/docs/2.0/language-python/).
 
 The configuration I use for [mpu](https://github.com/MartinThoma/mpu) only uses the checkout step. The rest is manually defined. The following is in `.circleci/config.yml`:
 
@@ -269,7 +269,7 @@ A point which I didn’t bring up so far is **continuous delivery (CD)**. All of
 
 <figure>
     <a href="../images/2020/07/geek-and-poke-automated-tests.jpg"><img src="../images/2020/07/geek-and-poke-automated-tests.jpg" alt="Geek and Poke: CI" width="512" height="578" loading="lazy"></a>
-    <figcaption>Geek and Poke: <a href="http://geek-and-poke.com/geekandpoke/2010/10/26/geekpokes-list-of-best-practices-today-continuous-integratio.html">CI</a></figcaption>
+    <figcaption>Geek and Poke: <a href="https://web.archive.org/web/20191014130051/http://geek-and-poke.com/geekandpoke/2010/10/26/geekpokes-list-of-best-practices-today-continuous-integratio.html">CI</a></figcaption>
 </figure>
 
 ## See also

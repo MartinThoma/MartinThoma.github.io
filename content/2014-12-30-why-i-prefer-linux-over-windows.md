@@ -37,7 +37,7 @@ are Microsoft products so User unfriendly?</a>)
 
 Here are some everyday examples:
 <ul>
-  <li>Changing the sound volume on a notebook: You will see an indicator in Ubuntu <a href="http://www.markshuttleworth.com/wp-content/uploads/2009/02/notify-osd-screenshot.png">like this</a>. On Windows, you have to guess or wait until your movie starts.</li>
+  <li>Changing the sound volume on a notebook: You will see an indicator in Ubuntu <a href="https://web.archive.org/web/20141230113558/http://www.markshuttleworth.com/wp-content/uploads/2009/02/notify-osd-screenshot.png">like this</a>. On Windows, you have to guess or wait until your movie starts.</li>
   <li>Taking a screenshot: In Ubuntu, you only have to press "Print Screen". On Windows, you have to know the Snipping Tool or install some additional software. Additionally, it seems not to be possible to get the key "Print Screen" as a shortcut for taking screenshots (<a href="http://superuser.com/q/524357/64857">source</a>).</li>
   <li>Different workspaces, pinning a window to "always in foreground" are definitely missing in Windows.</li>
   <li><a href="../pdf-printing-on-windows-7/">PDF-Printers</a>: oh my god. This is really sad.</li>

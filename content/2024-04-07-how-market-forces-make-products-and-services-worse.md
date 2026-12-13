@@ -37,7 +37,7 @@ As a side-note: The tax should always be included. Looking at you, US👀
 
 * Consumer goods, pharmaceuticals, and beauty products almost always **exaggerate** the benefits in advertisement. Photos of food — I’ve never gotten a hamburger from McDonald’s that looks like they advertise it. I’d also include **shrinkflation**.
 * Companies exaggerate product benefits or make unsubstantiated claims to **increase sales**.
-* Regulators should enforce [truth in advertising laws](https://www.ftc.gov/news-events/topics/truth-advertising) more rigorously, imposing fines for deceptive marketing practices. Standardized product information sheets help a lot, e.g. the ones we have in the EU on light bulbs and many electrical devices. Prices in supermarkets should also show what the same amount of food cost a month ago. The chain [dm](https://en.wikipedia.org/wiki/Dm-drogerie_markt) is doing that in Germany. It prevents that consumers get tricked by first offering false discounts.
+* Regulators should enforce [truth in advertising laws](https://web.archive.org/web/20240407031457/https://www.ftc.gov/news-events/topics/truth-advertising) more rigorously, imposing fines for deceptive marketing practices. Standardized product information sheets help a lot, e.g. the ones we have in the EU on light bulbs and many electrical devices. Prices in supermarkets should also show what the same amount of food cost a month ago. The chain [dm](https://en.wikipedia.org/wiki/Dm-drogerie_markt) is doing that in Germany. It prevents that consumers get tricked by first offering false discounts.
 
 ## № 3: Poor Product Quality
 

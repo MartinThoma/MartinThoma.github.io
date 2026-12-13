@@ -71,7 +71,7 @@ for this problem.
 
 ## Other Benchmarks
 
-[MySQL Performance on Amazon EC2](https://www.flexera.com/blog/cloud/2007/11/mysql-performance-on-amazon-ec2/), 2007:
+[MySQL Performance on Amazon EC2](https://web.archive.org/web/20191018215915/https://www.flexera.com/blog/cloud/2007/11/mysql-performance-on-amazon-ec2/), 2007:
 
 * EC2 small: 227 reads/s; 116 read+writes / s
 * EC2 large: 430 reads/s; 310 read+writes / s
@@ -320,7 +320,7 @@ to higher numbers additionally increases the throughput.
 * Andreas Wittig: [EC2 Network Performance Cheat Sheet](https://cloudonaut.io/ec2-network-performance-cheat-sheet/), 2018.
 * [keyv](https://github.com/lukechilds/keyv): An interesting JavaScript project which abstracts the implementation of key-value stores away.
 * MariaDB: [Choosing the Right Storage Engine](https://mariadb.com/kb/en/library/choosing-the-right-storage-engine/)
-* Jan Bodnar: [MySQL storage engines](http://zetcode.com/databases/mysqltutorial/storageengines/), 2017.
+* Jan Bodnar: [MySQL storage engines](https://web.archive.org/web/20191004034750/http://zetcode.com/databases/mysqltutorial/storageengines/), 2017.
 * [When to use MyISAM and InnoDB?](https://stackoverflow.com/q/15678406/562769)
 * [How can I speed up bulk inserts into MySQL with SQLAlchemy?](https://stackoverflow.com/q/58153472/562769)
 

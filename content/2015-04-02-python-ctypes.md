@@ -120,7 +120,7 @@ Python you have arbitrary length integers. This might lead to problems.
 
 ## See also
 
-* [Calling Rust from C (and Python!)](http://harkablog.com/calling-rust-from-c-and-python.html)
+* [Calling Rust from C (and Python!)](https://web.archive.org/web/20150315044730/http://harkablog.com/calling-rust-from-c-and-python.html)
 * [doc.rust-lang.org/book/ffi](http://doc.rust-lang.org/book/): Foreign Function Interface
 * [doc.rust-lang.org](http://doc.rust-lang.org/reference.html#ffi-attributes): FFI attributes
 * [rustbyexample.com](https://doc.rust-lang.org/rust-by-example/attribute/crate.html): Crates

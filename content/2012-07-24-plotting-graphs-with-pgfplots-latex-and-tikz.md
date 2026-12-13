@@ -121,7 +121,7 @@ svg:
 <h2>See also</h2>
 <ul>
   <li><a href="../plotting-function-graphs-with-latex/">Plotting function graphs with LaTeX</a></li>
-  <li><a href="http://www.texample.net/tikz/examples/tag/plots/">Plotting examples</a></li>
+  <li><a href="https://web.archive.org/web/20120626104628/http://www.texample.net/tikz/examples/tag/plots/">Plotting examples</a></li>
   <li><a href="http://www.texample.net/tikz/examples/area/mathematics/">Mathematics examples</a></li>
   <li><a href="http://tex.stackexchange.com/questions/tagged/pgfplots?sort=votes">tex.stackexchange.com</a></li>
 </ul>

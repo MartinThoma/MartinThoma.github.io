@@ -19,7 +19,7 @@ it.
 > The GPS signal in space will provide a "worst case" pseudorange accuracy of
 > 7.8 meters at a 95% confidence level.
 
-Source: [gps.gov](http://www.gps.gov/systems/gps/performance/accuracy/), see also [What is the maximum Theoretical accuracy of GPS?](http://gis.stackexchange.com/a/43657/70242)
+Source: [gps.gov](https://web.archive.org/web/20160807214652/http://www.gps.gov/systems/gps/performance/accuracy/), see also [What is the maximum Theoretical accuracy of GPS?](http://gis.stackexchange.com/a/43657/70242)
 
 The Kalman filter is the optimal linear filter (<span style="color:blue;">BLUE</span>: <span style="color:blue;">B</span>est <span style="color:blue;">L</span>inear <span style="color:blue;">U</span>nbiased <span style="color:blue;">E</span>stimator). This means,
 there is no estimator for the state which has a linear state model which is
@@ -358,7 +358,7 @@ There are several lectures at KIT which introduce Kalman filters:
 * [Probabilistische Planung](../probabilistische-planung/)
 * [Informationsfusion](../informationsfusion/)
 * Lokalisierung mobiler Agenten
-* [Analyse und Entwurf multisensorieller Systeme](http://www.ite.kit.edu/lehrveranstaltungen_analyse_und_entwurf_multisens_sys.php)
+* [Analyse und Entwurf multisensorieller Systeme](https://web.archive.org/web/20160325004450/http://www.ite.kit.edu/lehrveranstaltungen_analyse_und_entwurf_multisens_sys.php)
 
 There is also a series of YouTube videos I can recommend:
 

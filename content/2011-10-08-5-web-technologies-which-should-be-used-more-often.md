@@ -30,7 +30,7 @@ It is really annoying to register on every single page you use. The idea behind 
 Here is another explanation:
 <iframe title="YouTube video player" class="youtube-player" type="text/html" width="512" height="414" src="//www.youtube.com/embed/xcmY8Pk-qEk" frameborder="0" allowFullScreen></iframe>
 
-The process seems to be too complex for many users, so Google developed the <a href="http://code.google.com/intl/de-DE/apis/identitytoolkit/index.html">Google Identity Toolkit</a> (GIT). The technique is really nice, but I don't like the idea that I have to force my users to use Google (or a service of them). Though I use Google for almost everything.
+The process seems to be too complex for many users, so Google developed the <a href="https://web.archive.org/web/20110926181849/http://code.google.com/intl/de-DE/apis/identitytoolkit/index.html">Google Identity Toolkit</a> (GIT). The technique is really nice, but I don't like the idea that I have to force my users to use Google (or a service of them). Though I use Google for almost everything.
 
 
 ## Ajax
@@ -71,7 +71,7 @@ I wrote "Hierarchical Labels", because sometimes you have one label, that comes 
     <figcaption>Gravatar-Logo</figcaption>
 </figure>
 <h2>Gravatar</h2>
-Have you ever noticed <a href="http://www.sembeo.com/ninja/comment-page-2/" rel="nofollow">blogs</a> or <a href="http://stackoverflow.com/questions/4880891/javascript-settimeout-and-changes-to-system-time-cause-problems" rel="nofollow">other</a> sites where some people have avatars and others don't? Sometimes, if a possibility to login is provided this is not really amazing. But where does the website get the pictures from if there is no possibility to log in?
+Have you ever noticed <a href="https://web.archive.org/web/20110805022901/http://www.sembeo.com/ninja/comment-page-2/" rel="nofollow">blogs</a> or <a href="http://stackoverflow.com/questions/4880891/javascript-settimeout-and-changes-to-system-time-cause-problems" rel="nofollow">other</a> sites where some people have avatars and others don't? Sometimes, if a possibility to login is provided this is not really amazing. But where does the website get the pictures from if there is no possibility to log in?
 
 <a href="http://en.wikipedia.org/wiki/Gravatar" rel="nofollow">Gravatar</a> (an abbreviation for globally recognized avatar) is a service for providing globally-unique avatars. This is good for any website, where you don't have the possibility to store large amounts of data or you don't want to be annoyed with different file types, resizing and users who can't manage to use your software.
 

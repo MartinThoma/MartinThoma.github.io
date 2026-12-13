@@ -723,5 +723,5 @@ Generationen im Haus leben zu können.
 [^2]: [Korkinfo](https://www.bauladen-kirchheim.de/boden/kork3.htm) via Der Bauladen, abgerufen am 27.09.2026.
 [^3]: [Linoleum vorgestellt: Vorteile & Nachteile des Bodenbelags](https://www.bodenfuchs24.de/ratgeber/linoleum-vorteile-nachteile) via bodenfuchs24.de, abgerufen am 27.09.2026.
 [^4]: [Linoleum Vorteile und Nachteile](https://hamitaga-boden.de/linoleum-vorteile-und-nachteile) via Hamitaga Boden, 02.03.2022.
-[^5]: Uske Berndt: [Linoleum als Bodenbelag: Alle Vorteile und Nachteile auf einen Blick](https://wohnglueck.de/artikel/linoleum-vorteile-und-nachteile-6011) via wohnglueck.de, abgerufen am 27.09.2026.
+[^5]: Uske Berndt: [Linoleum als Bodenbelag: Alle Vorteile und Nachteile auf einen Blick](https://web.archive.org/web/20230927211223/https://wohnglueck.de/artikel/linoleum-vorteile-und-nachteile-6011) via wohnglueck.de, abgerufen am 27.09.2026.
 [^6]: [Fachinformation Bodenbeläge – Fußbodenmaterial](https://cdn.vbg.de/media/7b279f9c90e74217a108fe7c27afad8b/dld:attachment/07.2021_fi_boden_fussboden_arbeitsstaette.pdf) via VBG, Juli 2021.

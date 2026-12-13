@@ -127,7 +127,7 @@ Für jede lineare Abbildungen $\Phi: V \rightarrow W$ (wobei V und W <strong>end
 Wie sieht dann die Abbildungsmatrix folgender Abbildung aus?
 <blockquote>Sei $V:= \{p \in \mathbb{R}[t] | \deg(p) \leq 5 \}$ der Vektorraum aller Polynome in t mit reellen Koeffizienten und Grad $ \leq 5$.
 Sei $F: V \rightarrow V$ die Shift-Abbildung $(Fp)(t) = p(t+1)$
-<p class="quote-source">(Quelle: <a href="http://matheraum.de/forum/Shift-Abbildung/t463098">Matheraum.de</a>)</p>
+<p class="quote-source">(Quelle: <a href="https://web.archive.org/web/20220626151227/https://matheraum.de/forum/Shift-Abbildung/t463098">Matheraum.de</a>)</p>
 </blockquote>
 
 Wenn V allerdings der $\mathbb{Z}/ 2 \mathbb{Z}$ und W der $\mathbb{Z}/ 3 \mathbb{Z}$ über jeweils den Körper $\mathbb{Z}/ 2 \mathbb{Z}$ sind, dann ist die Abbildungsmatrix eine 1x1 Matrix. Das eine Element dieser 1x1 Matrix kann zwei verschiedene Werte - 0 und 1 - annehmen. Selbst wenn W der $\mathbb{Z}/ 41 \mathbb{Z}$ wäre, würde es nur zwei verschiedene Abbildungen geben.

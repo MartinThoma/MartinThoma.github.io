@@ -35,14 +35,12 @@ There were several key points:
 * 21st of October 2020: [PayPal Launches New &#91;Bitcoin&#93; Service](https://newsroom.paypal-corp.com/2020-10-21-PayPal-Launches-New-Service-Enabling-Users-to-Buy-Hold-and-Sell-Cryptocurrency)
 * 27th of November 2020: A leaked report from Citibank, titled ‘Bitcoin: 21st Century Gold’ said the price of the bitcoin could hit the \$318,000 mark by December 2021 ([source](https://economictimes.indiatimes.com/markets/stocks/news/bitcoin-the-new-gold-analysts-see-19-times-upside-by-dec-2021/articleshow/79444961.cms))
 * 20th of December 2020: Jeff Currie, global head of commodities research at Goldman Sachs, revealed his outlook for bitcoin, gold, and copper on Thursday. Commenting on the recent surge in bitcoin’s price, he said on Bloomberg Markets that looking at its price chart, bitcoin looks “very similar” to copper ([source](https://siliconangle.com/2020/12/20/bitcoins-december-rally-continues-price-breaks-24000/))
-* 3rd of February 2021: Ruffer Turns Bitcoin Investment Into \$750M Profit in Under 2 Months ([source](https://www.coindesk.com/ruffer-turns-bitcoin-investment-into-750m-profit-in-under-2-months))
+* 3rd of February 2021: Ruffer Turns Bitcoin Investment Into \$750M Profit in Under 2 Months ([source](https://web.archive.org/web/20211023132626/https://www.coindesk.com/ruffer-turns-bitcoin-investment-into-750m-profit-in-under-2-months/))
 * 8th of February 2021: [Tesla buys \$1.5 billion in Bitcoin](https://www.cnbc.com/2021/02/08/tesla-buys-1point5-billion-in-bitcoin.html)
 
 In summary: A lot of bets on bitcoin, much news that positions bitcoin similar to gold as a store of value or as a very risky, but also an extremely profitable investment. Next to those are many social media mentions that look very superficially at the topic. As I was in a bubble around various cryptocurrencies, I was collecting over 100 crypto price predictions:
 
-[**Crypto-Predictions** *Sheet1 Coin,Date of Statement,Expected,Expected Date,Actual,Currency,Value at Statement,Expected Increase,Actual…*](https://docs.google.com/spreadsheets/d/1qIoIk7qvYbWjq8YlrFQKa4tbSUOG7CKAIVGoltp5ON8/edit?usp=sharing)
-
-The predictions are not always phrased like this. Sometimes people just say “this is what I do” or “it will go to the moon”. Depending on how strong statements are and which comparisons people take, I will put a number on it so that we can check them.
+The predictions are not always phrased with an expected value and an expected date. Sometimes people just say “this is what I do” or “it will go to the moon”. Depending on how strong statements are and which comparisons people take, I will put a number on it so that we can check them.
 
 ## Warning Sign № 1: Emoji use 🤑💎💸
 
@@ -78,7 +76,7 @@ If people tell you not to listen to them, don’t continue watching their videos
 ## Bitcoin Predictions
 
 * ❌ \$318,000 USD per Bitcoin by December 2021: Citibank ([source](https://economictimes.indiatimes.com/markets/stocks/news/bitcoin-the-new-gold-analysts-see-19-times-upside-by-dec-2021/articleshow/79444961.cms))
-* ❌ \$4.7M USD per Bitcoin: Michael Saylor (“Bitcoin will be a 100-Trillion Dollar Market”, [source](https://www.youtube.com/watch?v=qCA6j4rYDrw&t=290s))
+* ❌ \$4.7M USD per Bitcoin: Michael Saylor (“Bitcoin will be a 100-Trillion Dollar Market”)
 * ❌ Bitcoin will drop to 0 USD in August 2021: Damien Soylash ([source](https://www.tiktok.com/@damiensoylash/video/6966220763963657477))
 
 ## Other Cryptocurrency Predictions
@@ -91,7 +89,7 @@ If people tell you not to listen to them, don’t continue watching their videos
 * ❌ 21.03.2021: Polkadot will go up at least 100x ([thegingerbanks@TikTok](https://www.tiktok.com/@thegingerbanks/video/6942129137679158533))
 * ❌ 21.03.2021: [SafeMoon](https://coinmarketcap.com/de/currencies/safemoon/social/) will go up at least 100x ([egilkobberstad@TikTok](https://www.tiktok.com/@egilkobberstad/video/6942222771556470022))
 * ❌ 21.03.2021: [Pundi X](https://coinmarketcap.com/de/currencies/pundi-x/) will be \$0.05 end of 2021, [StormX](https://coinmarketcap.com/de/currencies/stormx/) will be \$0.80 end of 2021, [VeChain](https://coinmarketcap.com/de/currencies/vechain/) will be \$1.10 end of 2021 ([mockstarket@TikTok](https://www.tiktok.com/@mockstarket/video/6942157523923324166))
-* ✅ 29.03.2021: BNB will hit \$460 in April 2021 ([Young and Investing](https://youtu.be/8wpc0-dr7RY?t=658) on YouTube), was at \$270 when the video was published (+70% in a month)
+* ✅ 29.03.2021: BNB will hit \$460 in April 2021 (Young and Investing on YouTube), was at \$270 when the video was published (+70% in a month)
 * 🤷 30.03.2021: BNB will go from 304 USD to over 500 USD in 2024 and 2028 to over 1000 USD ([MonetenDave](https://youtu.be/q8KeYnSyq14?t=475) on YouTube). That would be +64% in 3 years and +228% in 7 years. He also mentions coinpedia which expects 1000 USD to be reached in 2024. This cannot be evaluated yet.
 
 ## Stock market predictions

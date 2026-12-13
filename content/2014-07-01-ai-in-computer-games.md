@@ -25,7 +25,7 @@ There are a number of games which are solved. That means the A.I.
 plays perfectly:
 
 * Tic-Tac-Toe
-* Connect Four: [A Knowledge-based Approach of Connect-Four](http://www.informatik.uni-trier.de/~fernau/DSL0607/Masterthesis-Viergewinnt.pdf). Amsterdam, 1988. Victor Allis.
+* Connect Four: [A Knowledge-based Approach of Connect-Four](https://web.archive.org/web/20131205035711/http://www.informatik.uni-trier.de/~fernau/DSL0607/Masterthesis-Viergewinnt.pdf). Amsterdam, 1988. Victor Allis.
 * Checkers
 
 See also: [Solved Game](https://en.wikipedia.org/wiki/Solved_game)

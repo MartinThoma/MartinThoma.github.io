@@ -176,15 +176,15 @@ Man hat gezeigt, dass beliebig viele Schnitte von offenen Mengen wieder offen si
 
 <h2>Weitere Übungen</h2>
 <ul>
-    <li>KIT, GBI: <a href="http://gbi.ira.uka.de/archiv/2008/blatt-uebung2-aufgaben.pdf">Zusatzblatt 2</a>, Übungsaufgabe 16 - <a href="http://gbi.ira.uka.de/archiv/2008/blatt-uebung2-aufgaben.pdf">Lösungen</a></li>
-    <li>KIT, GBI: <a href="http://gbi.ira.uka.de/archiv/2008/blatt-uebung3-aufgaben.pdf">Zusatzblatt 3</a>, Übungsaufgabe 26 d) und 38 d) - <a href="http://gbi.ira.uka.de/archiv/2008/blatt-uebung3-loesungen.pdf">Lösungen</a></li>
+    <li>KIT, GBI: <a href="https://web.archive.org/web/20111110074415/http://gbi.ira.uka.de/archiv/2008/blatt-uebung2-aufgaben.pdf">Zusatzblatt 2</a>, Übungsaufgabe 16 - <a href="https://web.archive.org/web/20111110074415/http://gbi.ira.uka.de/archiv/2008/blatt-uebung2-aufgaben.pdf">Lösungen</a></li>
+    <li>KIT, GBI: <a href="https://web.archive.org/web/20111110073813/http://gbi.ira.uka.de/archiv/2008/blatt-uebung3-aufgaben.pdf">Zusatzblatt 3</a>, Übungsaufgabe 26 d) und 38 d) - <a href="https://web.archive.org/web/20111110074422/http://gbi.ira.uka.de/archiv/2008/blatt-uebung3-loesungen.pdf">Lösungen</a></li>
     <li>Otto Forster: Übungsbuch zur Analysis I, 5. Auflage, S. 3 - 6. ISBN 978-3-8348-1252-0.</li>
 </ul>
 
 <h2>Quellen</h2>
 <ul>
   <li>Otto Forster: Analysis I, 10. Auflage, S. 1 - 11. ISBN 978-3-8348-1251-3. (Sehr zu empfehlen!)</li>
-  <li><a href="http://gbi.ira.uka.de/uebungen/uebung-2.pdf">Folien zur GBI-Übung</a> am KIT</li>
-  <li><a href="http://gbi.ira.uka.de/vorlesungen/VL11.01.2012.pdf">Vorlesung vom 11.01.2012</a></li>
+  <li><a href="https://web.archive.org/web/20111111200608/http://gbi.ira.uka.de/uebungen/uebung-2.pdf">Folien zur GBI-Übung</a> am KIT</li>
+  <li><a href="https://web.archive.org/web/20120127123329/http://gbi.ira.uka.de/vorlesungen/VL11.01.2012.pdf">Vorlesung vom 11.01.2012</a></li>
   <li><a href="http://mitschriebwiki.nomeata.de/WS07/Ana1.html">Analysis I Skript</a> (inoffiziell)</li>
 </ul>

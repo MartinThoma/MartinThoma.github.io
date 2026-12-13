@@ -18,7 +18,7 @@ Here is a good example by <a href="http://www.varini.org/">Felice Varini</a>:
 </figure>
 
 <h2>Pavement Drawings</h2>
-Pavement Drawings can be combined with anamorphic art. One great artist I've found is <a href="http://www.julianbeever.net/pave.htm">Julian Beever</a>. Here is one example:
+Pavement Drawings can be combined with anamorphic art. One great artist I've found is <a href="https://web.archive.org/web/20120228174434/http://www.julianbeever.net/pave.htm">Julian Beever</a>. Here is one example:
 
 <figure>
     <a href="../images/2012/02/pavement-drawing-snail.jpg"><img src="../images/2012/02/pavement-drawing-snail.jpg" alt="Pavement Drawing by Julian Beever" width="450" height="300" loading="lazy"></a>
@@ -33,7 +33,7 @@ You might already know body painting. <a href="http://www.guidodaniele.com/?page
 </figure>
 
 <h2>Hair Sculptures</h2>
-<a href="http://en.wikipedia.org/wiki/Willard_Wigan">Willard Wigan</a> is a sculptor from Birmingham, England, who makes microscopic art. His sculptures are typically placed in the eye of a needle or on the head of a pin. A single sculpture can be as small as 0.005 mm. Here is an example from his <a href="http://www.willard-wigan.com/gallery.aspx">gallery</a>:
+<a href="http://en.wikipedia.org/wiki/Willard_Wigan">Willard Wigan</a> is a sculptor from Birmingham, England, who makes microscopic art. His sculptures are typically placed in the eye of a needle or on the head of a pin. A single sculpture can be as small as 0.005 mm. Here is an example from his <a href="https://web.archive.org/web/20120616163000/http://www.willard-wigan.com/gallery.aspx?">gallery</a>:
 <figure>
     <a href="../images/2012/02/Harry-Potter.jpg"><img src="../images/2012/02/Harry-Potter.jpg" alt="Harry Potter by Willard Wigan" width="512" height="319" loading="lazy"></a>
     <figcaption>Harry Potter by Willard Wigan</figcaption>
@@ -47,7 +47,7 @@ It is amazing what can be done with sand. <a href="http://en.wikipedia.org/wiki/
 </figure>
 
 <h2>Origami</h2>
-Robert J. Lang seems to invest a serious amount of time in <a href="http://en.wikipedia.org/wiki/Origami">Origami</a>. His <a href="http://www.langorigami.com/art/gallery/gallery.php?tag=mammals&name=bull_moose">gallery of mammals</a> is very impressive. Here is a moose:
+Robert J. Lang seems to invest a serious amount of time in <a href="http://en.wikipedia.org/wiki/Origami">Origami</a>. His <a href="https://web.archive.org/web/20120310130857/http://www.langorigami.com/art/gallery/gallery.php?tag=mammals&name=bull_moose">gallery of mammals</a> is very impressive. Here is a moose:
 <figure>
     <a href="../images/2012/02/lang-origami-moose.png"><img src="../images/2012/02/lang-origami-moose.png" alt="Origami moose by Robert J. Lang" width="368" height="316" loading="lazy"></a>
     <figcaption>Origami moose by Robert J. Lang</figcaption>

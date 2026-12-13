@@ -128,7 +128,7 @@ Enter some code (e.g. `print(3*7)`) and hit Shift+Enter. It should now print 21 
     <figcaption>Enter Python code</figcaption>
 </figure>
 
-Amazing, you’ve just used Jupyter notebooks the first time! There are [way](https://nbviewer.jupyter.org/github/vincentarelbundock/Reinhart-Rogoff/blob/master/reinhart-rogoff.ipynb) [more](https://nbviewer.jupyter.org/github/changhiskhan/talks/blob/master/pydata2012/pandas_timeseries.ipynb) [things](https://nbviewer.jupyter.org/gist/twiecki/3962843) [you](https://nbviewer.jupyter.org/github/ggventurini/python-deltasigma/blob/master/examples/dsdemo1.ipynb) [can](http://holoviews.org/Tutorials/Showcase.html) [do](https://anaconda.org/jbednar/nyc_taxi/notebook) [with](https://anaconda.org/jbednar/census/notebook) [Jupyter](https://towardsdatascience.com/bringing-the-best-out-of-jupyter-notebooks-for-data-science-f0871519ca29).
+Amazing, you’ve just used Jupyter notebooks the first time! There are [way](https://nbviewer.jupyter.org/github/vincentarelbundock/Reinhart-Rogoff/blob/master/reinhart-rogoff.ipynb) [more](https://nbviewer.jupyter.org/github/changhiskhan/talks/blob/master/pydata2012/pandas_timeseries.ipynb) [things](https://nbviewer.jupyter.org/gist/twiecki/3962843) [you](https://nbviewer.jupyter.org/github/ggventurini/python-deltasigma/blob/master/examples/dsdemo1.ipynb) [can](https://web.archive.org/web/20210416041449/http://holoviews.org/Tutorials/Showcase.html) [do](https://web.archive.org/web/20200621124320/https://anaconda.org/jbednar/nyc_taxi/notebook) [with](https://web.archive.org/web/20201129113039/https://anaconda.org/jbednar/census/notebook) [Jupyter](https://towardsdatascience.com/bringing-the-best-out-of-jupyter-notebooks-for-data-science-f0871519ca29).
 
 ## How can I continue?
 

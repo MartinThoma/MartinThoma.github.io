@@ -38,7 +38,7 @@ a != b
 
 <figure>
     <a href="../images/2020/09/write-flake8-plugins-1.png"><img src="../images/2020/09/write-flake8-plugins-1.png" alt="Cartoon by Geek-and-Poke (Oliver Widder)" width="2000" height="621"></a>
-    <figcaption>Cartoon by <a href="http://geek-and-poke.com/geekandpoke/2019/10/20/qa-best-practices">Geek-and-Poke</a> (Oliver Widder)</figcaption>
+    <figcaption>Cartoon by <a href="https://web.archive.org/web/20201029221714/http://geek-and-poke.com/geekandpoke/2019/10/20/qa-best-practices">Geek-and-Poke</a> (Oliver Widder)</figcaption>
 </figure>
 
 ## About Flake8

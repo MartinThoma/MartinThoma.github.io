@@ -28,7 +28,7 @@ Admittedly, CSRF attacks with a huge impact didn’t happen for a while. They ar
 * 2022: Atlassian Jira had a CSRF vulnerability ([source](https://jira.atlassian.com/browse/JRASERVER-73138))
 * 2019: Cert-Bund, an official German security website, was vulnerable to a CSRF attack that would have allowed attackers to see non-disclosed vulnerabilities ([source](https://www.golem.de/news/websicherheit-cert-bund-war-anfaellig-fuer-csrf-angriff-1910-144699.html))
 * **2012: Millions of DSL modems hacked in Brazil, spread banking malware** ([source](https://thehackernews.com/2012/10/millions-of-dsl-modems-hacked-in-brazil.html), [source](https://nakedsecurity.sophos.com/2012/10/01/hacked-routers-brazil-vb2012/))
-* 2008: Home DSL routers were vulnerable ([source](https://www.techrepublic.com/article/csrf-attacks-home-dsl-routers-are-vulnerable/))
+* 2008: Home DSL routers were vulnerable ([source](https://web.archive.org/web/20220816155635/https://www.techrepublic.com/article/csrf-attacks-home-dsl-routers-are-vulnerable/))
 
 ## How are CSRF attacks executed?
 

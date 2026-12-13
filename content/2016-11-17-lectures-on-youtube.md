@@ -169,7 +169,7 @@ So time / money is a valid reason why lectures are not available online.
 
 So what? If we really don't need them (which I really doubt), we could use them
 for something else. For example, for paper discussion groups such as the one
-I organized for machine learning (see <a href="https://ml-ka.de/paper-discussion-group/">ML-KA/PDG</a>). Or we could have more small rooms for learning in silence / in
+I organized for machine learning (see ML-KA/PDG). Or we could have more small rooms for learning in silence / in
 groups.
 
 
@@ -196,7 +196,7 @@ waiting times, at least half of the students look at their smartphones.
 Students get to know each other in leisure time activities, Facebook groups for
 the different lectures, in search of other students for exam preparation (via
 e-mail lists and Facebook groups) or via student groups like my machine
-learning group <a href="https://ml-ka.de/">ML-KA</a>.
+learning group <a href="https://web.archive.org/web/20170529043448/http://ml-ka.de/">ML-KA</a>.
 
 
 ### KIT is an "Elite University"

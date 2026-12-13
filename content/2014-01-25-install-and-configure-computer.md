@@ -49,13 +49,13 @@ If possible, I will give the Debian package names in the following list:
 * [Google Chrome](https://www.google.com/intl/de/chrome/browser/)
 * Multimedia
     * [`vlc`](http://www.videolan.org/vlc/): A very good DVD player
-    * [OnlineTvRecorder](http://wiki.ubuntuusers.de/OnlineTvRecorder) and especially [OTR-Verwaltung](http://wiki.ubuntuusers.de/OTR-Verwaltung)
+    * [OnlineTvRecorder](http://wiki.ubuntuusers.de/OnlineTvRecorder) and especially [OTR-Verwaltung](https://web.archive.org/web/20140118033222/http://wiki.ubuntuusers.de/OTR-Verwaltung)
     * `avidemux wine mplayer`
     * `sudo add-apt-repository ppa:clipgrab-team && sudo apt-get update && sudo apt-get install clipgrab`
 * Graphics
     * [`gimp`](http://www.gimp.org/)
     * [`inkscape`](http://www.inkscape.org/)
-    * [`imagemagick`](http://www.imagemagick.org/script/index.php)
+    * [`imagemagick`](https://web.archive.org/web/20140128074610/http://www.imagemagick.org/script/index.php)
     * `pdf2svg librsvg2-bin`
 * Programming
     * `zsh` and [Oh-my-zsh](../working-terminal/)
@@ -68,7 +68,7 @@ If possible, I will give the Debian package names in the following list:
     * PHP: `apache2 php5 php5-mysql`
     * JavaScript: `sudo apt-get install nodejs npm`
 * Themes
-    * Balanzan theme from [bisigi-project](http://www.bisigi-project.org/?page_id=8&lang=en) (simply download it.)
+    * Balanzan theme from [bisigi-project](https://web.archive.org/web/20140206203300/http://www.bisigi-project.org/?page_id=8&lang=en) (simply download it.)
 * Work
     * [Slack](https://slack.com/intl/de-de/downloads/linux)
     * [Zoom](https://support.zoom.us/hc/en-us/articles/204206269-Installing-or-updating-Zoom-on-Linux)
@@ -132,7 +132,7 @@ sudo regionset #use that with caution
 ```
 
 ### dotfiles
-See [github.com/MartinThoma/dotfiles](https://github.com/MartinThoma/dotfiles).
+See [github.com/MartinThoma/dotfiles](https://web.archive.org/web/20180611112123/https://github.com/MartinThoma/dotfiles).
 
 ## Data
 Download / copy all data back from GitHub / external HDDs to my internal HDD.

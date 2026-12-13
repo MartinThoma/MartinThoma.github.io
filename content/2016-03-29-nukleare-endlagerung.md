@@ -143,7 +143,7 @@ geschrieben.[^3]
 Liest man sich diesen durch, findet man schnell den Grund, warum seit über
 50&nbsp;Jahren kein Endlager gefunden wurde:
 
-<blockquote cite="http://www.bmub.bund.de/fileadmin/bmu-import/files/pdfs/allgemein/application/pdf/sicherheitsanforderungen_endlagerung_bf.pdf">
+<blockquote cite="https://web.archive.org/web/20160509232645/http://www.bmub.bund.de/fileadmin/bmu-import/files/pdfs/allgemein/application/pdf/sicherheitsanforderungen_endlagerung_bf.pdf">
     <p>Zur Vermeidung unzumutbarer Lasten und Verpflichtungen für zukünftige
        Generationen sind folgende Sicherheitsprinzipien zu beachten:</p>
 
@@ -229,7 +229,7 @@ vor 2005, von denen ich leider nicht weiß, wie groß sie sind.
 
 Laut [kiefermedia.de](http://www.kiefermedia.de/fakten/atommuell) haben wir
 in Deutschland bis 2022 etwa 17&numsp;200&nbsp;Tonnen Atommüll, laut [Greenpeace](https://www.greenpeace.de/themen/energiewende/atomkraft/atommuell) wird es bis dahin 15&numsp;000&nbsp;Tonnen Atommüll geben.
-Laut [BUND](http://www.bund.net/themen_und_projekte/atomkraft/atommuell/) sind
+Laut [BUND](https://web.archive.org/web/20160325043938/http://www.bund.net/themen_und_projekte/atomkraft/atommuell/) sind
 es 17&numsp;000&nbsp;Tonnen und 300&numsp;000&nbsp;m<sup>3</sup>.[^7]
 
 Laut [Statista](http://de.statista.com/statistik/daten/studie/167241/umfrage/jaehrlich-produzierte-menge-an-atommuell-in-ausgewaehlten-laendern/) sind in Deutschland alleine im
@@ -252,7 +252,7 @@ Atommüll sondern
 
 [^1]: Wolfram König: [Atomare Endlagerung im Spannungsfeld zwischen fachlichen Notwendigkeiten und gesellschaftlichen Realitäten](http://www.bfs.de/SharedDocs/Reden/BfS/DE/2003-02-07-koenig-atom-end.html) via Bundesamt für Strahlenschutz, 07.02.2003 (Vortrag an der Evangelischen Akademie Loccum).
 [^2]: [Schutzmöglichkeiten vor ionisierender Strahlung: Alphastrahlen](http://www.zw-jena.de/energie/schutz.html#alpha) via Zukunftswerkstatt Jena, abgerufen am 27.09.2026.
-[^3]: [Sicherheitsanforderungen an die Endlagerung wärmeentwickelnder radioaktiver Abfälle](http://www.bmub.bund.de/fileadmin/bmu-import/files/pdfs/allgemein/application/pdf/sicherheitsanforderungen_endlagerung_bf.pdf) via Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit, 30.09.2010.
+[^3]: [Sicherheitsanforderungen an die Endlagerung wärmeentwickelnder radioaktiver Abfälle](https://web.archive.org/web/20160509232645/http://www.bmub.bund.de/fileadmin/bmu-import/files/pdfs/allgemein/application/pdf/sicherheitsanforderungen_endlagerung_bf.pdf) via Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit, 30.09.2010.
 [^4]: Dagmar Dehmer: [Energiekonzerne blockieren Atomkompromiss](http://www.tagesspiegel.de/politik/atom-rueckstellungen-energiekonzerne-blockieren-atomkompromiss/13027254.html) via Der Tagesspiegel, 28.02.2016.
 [^5]: Der Homo Sapiens ist etwa 200&numsp;000&nbsp;Jahre alt; die ersten staatlichen Gebilde sind ca.&nbsp;6000&nbsp;Jahre alt. Und da wollen wir für etwas planen, was mehr als 100&numsp;000&nbsp;Jahre in der Zukunft liegt? Lächerlich.
 [^6]: Reuters: [The robots sent into Fukushima have 'died'](http://europe.newsweek.com/robots-sent-fukushima-have-died-435332?rm=eu) via Newsweek, 10.03.2016.

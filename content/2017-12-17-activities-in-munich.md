@@ -14,14 +14,14 @@ featured_image: logos/munich.png
 The [Hallenbad Grünwald](https://www.gruenwalder-freizeitpark.de/) ([maps](https://goo.gl/maps/q5PAWoXhdwG2))
 has one small pool for babies/children, one pool for swimming and one outdoor
 pool. It is open from 9:00 to 21:00 o'clock. Swimming for 2 hours costs only
-3.00 EUR ([price list](https://www.gruenwalder-freizeitpark.de/schwimmbad-sauna/schwimmbad/)).
+3.00 EUR.
 
-There are [many other swimming halls](http://www.muenchen.de/freizeit/mbaeder/therme-erlebnisbad.html).
+There are [many other swimming halls](https://web.archive.org/web/20170630222603/http://www.muenchen.de/freizeit/mbaeder/therme-erlebnisbad.html).
 
 
 ## Mini-Golf
 
-In the [Dreambowl Palace](https://www.dreambowl.de/standorte/dream-bowl-palace-muenchen-unterfoehring/indoor-minigolf/) ([maps](https://goo.gl/maps/FZthKWVHfcR2), [website](https://www.dreambowl.de/standorte/dream-bowl-palace-muenchen-unterfoehring/indoor-minigolf/)) you can play Bowling, Mini-Golf and Air Hockey. The price for [Mini-Golf is 5.50 EUR](https://www.dreambowl.de/wp-content/uploads/PA-Preisliste_NEU_ab_01.09.2017.pdf).
+In the [Dreambowl Palace](https://www.dreambowl.de/standorte/dream-bowl-palace-muenchen-unterfoehring/indoor-minigolf/) ([maps](https://goo.gl/maps/FZthKWVHfcR2), [website](https://www.dreambowl.de/standorte/dream-bowl-palace-muenchen-unterfoehring/indoor-minigolf/)) you can play Bowling, Mini-Golf and Air Hockey. The price for Mini-Golf is 5.50 EUR.
 
 <figure>
     <a href="../images/2017/12/1001-minigolf.jpg"><img src="../images/2017/12/1001-minigolf.jpg" alt="1001 Nacht Moonlight Minigolf" width="512" height="384"></a>
@@ -31,7 +31,7 @@ In the [Dreambowl Palace](https://www.dreambowl.de/standorte/dream-bowl-palace-m
 ## Zoo
 
 The [Tierpark Hellabrunn](https://de.wikipedia.org/wiki/Tierpark_Hellabrunn) ([map](https://goo.gl/maps/DXc6ApHk2Q22))
-has about 19000 animals. It is open [from 9:00 to 17:00](http://www.hellabrunn.de/besuch-planen/oeffnungszeiten/) o'clock
+has about 19000 animals. It is open [from 9:00 to 17:00](https://web.archive.org/web/20171213114426/http://www.hellabrunn.de/besuch-planen/oeffnungszeiten/) o'clock
 and costs [15.00 EUR for adults](http://www.hellabrunn.de/besuch-planen/tickets/).
 
 <div class="gallery">
@@ -49,7 +49,7 @@ and costs [15.00 EUR for adults](http://www.hellabrunn.de/besuch-planen/tickets/
     </figure>
 </div>
 
-There is also [Sea Life](https://www.visitsealife.com/de/de/muenchen/). It
+There is also [Sea Life](https://web.archive.org/web/20171115102708/https://www.visitsealife.com/de/de/muenchen/). It
 costs 13.50 EUR.
 
 The [Botanical Garden](http://www.botmuc.de/de/) is reachable with Tram 17, Bus 143. It costs 4.50 EUR.
@@ -71,7 +71,7 @@ high. And most people are not that good anyway.
 
 ## Airhop
 
-[Airhop](http://www.airhoppark.de/muenchen/) is in the north of Munich ([maps](https://goo.gl/maps/siYRbCjYgSw)), it costs [12.00 EUR for one hour](http://www.airhoppark.de/preise-muenchen/).
+[Airhop](https://web.archive.org/web/20171211033219/http://www.airhoppark.de/muenchen/?) is in the north of Munich ([maps](https://goo.gl/maps/siYRbCjYgSw)), it costs [12.00 EUR for one hour](https://web.archive.org/web/20171205110207/http://www.airhoppark.de/preise-muenchen).
 
 
 ## Escape Games
@@ -86,7 +86,7 @@ In Munich, there are:
 * [Escape Game Munich](http://escapegame-muenchen.de/)
 * [Exit the Room](https://www.exittheroom.de/muenchen)
 * [Adventure Rooms](http://www.adventurerooms-munich.de)
-* [Team Escape](https://teamescape.com/munich/de/escape-room-munich.html)
+* Team Escape
 * [Foxinabox](http://foxinaboxmuenchen.de/)
 
 and likely many more. I haven't tried any of those as you need a team for it...
@@ -95,8 +95,8 @@ and coordinating / planning to do this is difficult.
 
 ## Cinema
 
-* [Filmpalast Royal](https://royal-muenchen.de/kino/home/city308): [Map](https://goo.gl/maps/HC9sQaTh2QN2) (near U3/U6 Goetheplatz)
-* [Cinemaxx Munich](https://www.cinemaxx.de/muenchen): [Map](https://goo.gl/maps/KnjU3PoSFnu) (near Isartor)
+* [Filmpalast Royal](https://web.archive.org/web/20180606033537/https://royal-muenchen.de/kino/home/city308): [Map](https://goo.gl/maps/HC9sQaTh2QN2) (near U3/U6 Goetheplatz)
+* [Cinemaxx Munich](https://web.archive.org/web/20171024215619/https://www.cinemaxx.de/muenchen): [Map](https://goo.gl/maps/KnjU3PoSFnu) (near Isartor)
 * [Many more](https://www.kino.de/kinoprogramm/stadt/muenchen/)
 
 
@@ -121,7 +121,7 @@ See [Tollwood Website](https://www.tollwood.de/)
 
 I would like to try the following:
 
-* [Ja Mai](http://www.ja-mai.com)
+* [Ja Mai](https://web.archive.org/web/20180112175355/http://www.ja-mai.com/)
 * [Trader Vic](http://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/trader-vics.html)
 
 

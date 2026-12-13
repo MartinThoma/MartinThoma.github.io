@@ -208,7 +208,7 @@ better.
 
 Another idea that is much better is [Duolingo](http://www.duolingo.com/).
 
-[getlocalization.com](http://www.getlocalization.com/) might also be worth a
+[getlocalization.com](https://web.archive.org/web/20130929182445/http://www.getlocalization.com/) might also be worth a
 try.
 
 ## Wiki-like Dictionary
@@ -348,8 +348,7 @@ Michael Stapelberg, the creator of it, described how he did it in
 I would like to have the same for Python code. This could be done by
 downloading all Python packages. I already did this part, see
 [Analyzing PyPI Metadata](../analyzing-pypi-metadata/)
-and the follow-up post which is still on my TODO-list to be published (see
-[draft](https://github.com/MartinThoma/MartinThoma.github.io/blob/source/_drafts/2015-12-07-analyzing-pypi-metadata-2.md)).
+and the follow-up post which is still on my TODO-list to be published.
 
 It would also be possible to add GitHub repositories.
 
@@ -568,7 +567,7 @@ What I don't consider relevant:
     * CriticMarkup: No fenced code blocks
     * CommonMark: No Syntax highlighting, no footnotes
     * GFM: No footnotes
-    * <a href="https://rawgit.com/fletcher/human-markdown-reference/master/index.html">MultiMarkdown</a> (MMD): Despite being powerful, it is not well-known and I'm not sure if there is a solid implementation
+    * <a href="https://web.archive.org/web/20140904080441/https://rawgit.com/fletcher/human-markdown-reference/master/index.html">MultiMarkdown</a> (MMD): Despite being powerful, it is not well-known and I'm not sure if there is a solid implementation
 * MediaWiki: Not used anywhere except MediaWiki (Wikipedia); more complicated than HTML
 
 <table class="table">

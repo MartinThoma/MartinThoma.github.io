@@ -10,18 +10,18 @@ tags: Python, Google Code Jam
 featured_image: 2012/04/code-jam-logo.png
 ---
 <ul>
-<li>Problem A (<a href="https://code.google.com/codejam/contest/2434486/dashboard#s=p0">Osmos</a>):
+<li>Problem A (<a href="https://web.archive.org/web/20130507020914/http://code.google.com/codejam/contest/2434486/dashboard#s=p0">Osmos</a>):
   <ul>
     <li>Small Set: 4668/7250 users (64%)</li>
     <li>Large Set: 3537/4578 users (77%)</li>
   </ul>
-<li>Problem B (<a href="https://code.google.com/codejam/contest/2434486/dashboard#s=p1">Falling Diamonds</a>):
+<li>Problem B (<a href="https://web.archive.org/web/20130507020914/http://code.google.com/codejam/contest/2434486/dashboard#s=p1">Falling Diamonds</a>):
   <ul>
     <li>Small Set: 952/1882 users (51%)</li>
     <li>Large Set: 525/724 users (73%)</li>
   </ul>
 </li>
-<li>Problem C (<a href="https://code.google.com/codejam/contest/2434486/dashboard#s=p2">Garbled Email</a>):
+<li>Problem C (<a href="https://web.archive.org/web/20130507020914/http://code.google.com/codejam/contest/2434486/dashboard#s=p2">Garbled Email</a>):
   <ul>
     <li>Small Set: 444/896 users (50%)</li>
     <li>Large Set: 255/345 users (74%)</li>

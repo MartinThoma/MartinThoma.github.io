@@ -88,7 +88,7 @@ The CT initiative is supported by major web browsers such as Google Chrome, Mozi
 
 In summary, the Certificate Transparency initiative is a project that aims to improve the security of the public key infrastructure (PKI) by creating a publicly-available, tamper-proof log of all SSL/TLS certificates issued by publicly-trusted certificate authorities (CAs). It makes it easier for domain owners, CAs, and other stakeholders to detect and block the issuance of fraudulent or mis-issued certificates, and it’s supported by major web browsers and other companies.
 
-You can look at the certificate log [here](https://ui.ctsearch.entrust.com/ui/ctsearchui).
+You can look at the certificate log [here](https://web.archive.org/web/20230325123856/https://ui.ctsearch.entrust.com/ui/ctsearchui).
 
 ## A Developer’s Perspective
 

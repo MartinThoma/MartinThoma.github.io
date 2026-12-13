@@ -40,5 +40,4 @@ featured_image: 2013/06/paint-thumb.png
   <li><a href="https://www.youtube.com/watch?v=VyzQItUhXyw">Nations of the world</a></li>
   <li><a href="https://www.youtube.com/watch?v=f_J5rBxeTIk">Yakko's Universe Song</a></li>
   <li><a href="https://www.youtube.com/watch?v=s8eFFnJsCjs">The Planet Song</a></li>
-  <li><a href="https://www.youtube.com/watch?v=EGMBUzFyVl4">Panama Canal</a></li>
 </ul>

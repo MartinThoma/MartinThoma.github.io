@@ -27,7 +27,7 @@ are.
 >
 > In many cases, agents will seek out people who have somehow demonstrated radical views, and then coax them into plotting an act of terrorism — often providing weapons and money. Before the suspects can carry out their plans, though, they're arrested.
 
-Business Insider: [The FBI is 'manufacturing terrorism cases' on a greater scale than ever before](http://www.businessinsider.de/fbi-is-manufacturing-terrorism-cases-2016-6/?r=US&IR=T)
+Business Insider: [The FBI is 'manufacturing terrorism cases' on a greater scale than ever before](https://web.archive.org/web/20160613082020/http://www.businessinsider.de/fbi-is-manufacturing-terrorism-cases-2016-6/?r=US&IR=T)
 
 
 ### Police legally robbing people
@@ -86,7 +86,7 @@ with their vote. Namely:
 * [John Oliver: Sex Education](https://www.youtube.com/watch?v=L0jQz6jqQS0)
 * [John Oliver: Native Advertising](https://www.youtube.com/watch?v=E_F5GxCwizc) - I think we have that problem in Germany, too (Apotheken Umschau, if I recall correctly)
 * [John Oliver: Student Debt](https://www.youtube.com/watch?v=P8pjd1QEA0c)
-* [John Oliver: Texas Republicans](https://www.youtube.com/watch?v=qgoypDIHKAQ).
+* John Oliver: Texas Republicans.
   Mary Lou Bruner on the Texas State Board of Education.
 * Creationism (e.g. [Creation and evolution in public education in the United States](https://en.wikipedia.org/wiki/Creation_and_evolution_in_public_education_in_the_United_States))
 * [John Oliver: The Lottery](https://www.youtube.com/watch?v=9PK-netuhHA) -

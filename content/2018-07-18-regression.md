@@ -13,7 +13,7 @@ featured_image: logos/ml.png
 
 Regression is one of the core tasks in machine learning. In this task, you get
 some input and your target variable is a single floating point number. For
-example, predicting the price of a house, estimating the <a href="http://www.u.arizona.edu/~kuchi/Courses/MAT167/Files/LH_LEC.0710.Models.Regression.pdf">age of the universe</a> or calculating the probability that an image shows a dog. The age of the universe
+example, predicting the price of a house, estimating the <a href="https://web.archive.org/web/20190718194659/http://www.u.arizona.edu/~kuchi/Courses/MAT167/Files/LH_LEC.0710.Models.Regression.pdf">age of the universe</a> or calculating the probability that an image shows a dog. The age of the universe
 example shows that regression is not only used in machine learning and the
 dog image example shows that regression and classification can be very similar.
 A <a href="https://en.wikipedia.org/wiki/Logistic_regression">logistic regression</a>

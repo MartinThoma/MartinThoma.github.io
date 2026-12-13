@@ -70,7 +70,7 @@ macro.c:5: warning: format not a string literal and no format arguments
 
 ```
 
-Thanks to <a href="http://www.drpaulcarter.com/cs/common-c-errors.php#3.1">drpaulcarter.com</a> for this example:
+Thanks to <a href="https://web.archive.org/web/20111216195720/http://www.drpaulcarter.com/cs/common-c-errors.php#3.1">drpaulcarter.com</a> for this example:
 
 ```c
 int main()
@@ -176,6 +176,6 @@ Characters: 13
 <h2>Further reading</h2>
 <ul>
   <li><a href="http://en.wikipedia.org/wiki/C_preprocessor">C Preprocessor</a> and <a href="http://en.wikipedia.org/wiki/C_preprocessor#Macro_definition_and_expansion">macros</a></li>
-  <li><a href="http://www.drpaulcarter.com/cs/common-c-errors.php#2.8">Pointer initialisation</a></li>
+  <li><a href="https://web.archive.org/web/20111216195720/http://www.drpaulcarter.com/cs/common-c-errors.php#2.8">Pointer initialisation</a></li>
   <li><a href="http://linux.die.net/man/3/strcpy">strcpy</a>, <a href="http://linux.die.net/man/3/strlen">strlen</a></li>
 </ul>

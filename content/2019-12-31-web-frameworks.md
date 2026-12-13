@@ -220,7 +220,7 @@ Methodology:
 
 Famous users are:
 
-* Netflix ([source](https://www.youtube.com/watch?time_continue=307&v=QcNqfvMeWow), [source](http://netflix.github.io/))
+* Netflix ([source](http://netflix.github.io/))
 * Uber
 * Twitter
 * eBay

@@ -295,7 +295,7 @@ general, see [^5].
 [^1]: [Random Number Generator Overview](http://www.pcg-random.org/)
 [^2]: Melissa E. O'Neill: [PCG: A Family of Simple Fast Space-Efficient Statistically Good Algorithms for Random Number Generation](https://www.cs.hmc.edu/tr/hmc-cs-2014-0905.pdf), 2014.
 [^3]: Babu, Thomas: [Freestyle, a randomized version of ChaCha for resisting offline brute-force and dictionary attacks](https://arxiv.org/abs/1802.03201), 2018.
-[^4]: Optimizely: [How bucketing works](https://docs.developers.optimizely.com/full-stack/docs/how-bucketing-works)
+[^4]: Optimizely: [How bucketing works](https://web.archive.org/web/20191205155534/https://docs.developers.optimizely.com/full-stack/docs/how-bucketing-works)
 [^5]: Dario Gieselaar: [The Engineering Problem of A/B Testing](https://levelup.gitconnected.com/the-engineering-problem-of-a-b-testing-ac1adfd492a8), 2019. - Just a nice post about A/B Testing in general.
 [^6]: [Bit Generators](https://docs.scipy.org/doc/numpy/reference/random/bit_generators/)
 [^7]: PyPI: [randomgen](https://pypi.org/project/randomgen/)

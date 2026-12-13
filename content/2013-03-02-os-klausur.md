@@ -246,7 +246,7 @@ Anonymous memory is memory that is not backed by a file. Examples are stack and 
 </details>
 
 <h2>Material</h2>
-Material zum Üben (also <a href="http://os.ibds.kit.edu/1556.php">alte Klausuren</a>) gibt es wie immer entweder online oder bei der Fachschaft.
+Material zum Üben (also <a href="https://web.archive.org/web/20130217022038/http://os.ibds.kit.edu/1556.php">alte Klausuren</a>) gibt es wie immer entweder online oder bei der Fachschaft.
 
 Die Lösungen zu den Klausuren sind passwortgeschützt, aber wenn ihr euch einmal über VPN einloggt, stehen ganz unten auf der Seite die Zugangsdaten.
 
@@ -267,7 +267,7 @@ LPIC-1 - Vorbereitung auf die Prüfung des Linux Professional Institute. ISBN 97
 
 <h2>Termine und Klausurablauf</h2>
 <strong>Datum</strong>: 18.03.2012 um 14:00 Uhr.<br/>
-<strong>Ort</strong>: ich bin im <a href="http://kit.carstengriesheimer.de/map/1459">30.21 Gerthsen</a> (<a href="https://studium.kit.edu/sites/vab/0xC1937D6957186A468FE059ECE05D74B8/Start/homepage.aspx">Hörsaalverteilung</a>)<br/>
+<strong>Ort</strong>: ich war im 30.21 Gerthsen (<a href="https://studium.kit.edu/sites/vab/0xC1937D6957186A468FE059ECE05D74B8/Start/homepage.aspx">Hörsaalverteilung</a>)<br/>
 <strong>Dauer</strong>: 60 Minuten<br/>
 <strong>Punkte</strong>: 60<br/>
 <strong>Bonuspunkte</strong>: Abhängig von den Punkten im Übungsschein:

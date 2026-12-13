@@ -20,7 +20,7 @@ Visualization Landscape" which gives an overview of them:
     * [Pandas](http://pandas.pydata.org/): Dataframes
     * [networkx](https://networkx.github.io/): Graphs
     * [ggpy](https://github.com/yhat/ggpy): Python implementation of the grammar of graphics
-    * [`ggplot`](http://ggplot.yhathq.com/): Also based on the Grammar of Graphics
+    * [`ggplot`](https://web.archive.org/web/20161119084602/http://ggplot.yhathq.com/): Also based on the Grammar of Graphics
     * [Yellow Brick](https://github.com/DistrictDataLabs/yellowbrick)
     * [scikit-plot](https://github.com/reiinakano/scikit-plot)
 * [Datashader](https://github.com/bokeh/datashader): Turns even the largest data into images

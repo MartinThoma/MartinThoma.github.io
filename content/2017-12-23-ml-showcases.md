@@ -87,7 +87,7 @@ Output image:
     <figcaption>Applied style transfer</figcaption>
 </figure>
 
-<a href="https://deepart.io">deepart.io</a> seems to be a web service
+<a href="https://web.archive.org/web/20171224004957/https://deepart.io/">deepart.io</a> seems to be a web service
 for this kind of machine learning. I didn't try it, though.
 
 
@@ -121,7 +121,7 @@ but also more restricted. As always, you can find some... interesting... transla
 
 ### Text To Speech (TTS)
 
-<a href="https://lyrebird.ai/demo/">Lyrebird.ai</a> has the most impressive TTS
+<a href="https://web.archive.org/web/20171028144111/https://lyrebird.ai/demo/">Lyrebird.ai</a> has the most impressive TTS
 system I have seen so far (although Google's <a href="https://google.github.io/tacotron/publications/tacotron2/index.html">Tacotron 2 audio samples</a> are impressive as well).
 
 ## Other ML
@@ -134,7 +134,7 @@ Besides my small <a href="../k-nearest-neighbor-classification-interactive-examp
 ### 2D Embeddings
 
 Mapping datapoints in 2D makes it easier to find what you are looking for.
-Have a look at <a href="http://fontmap.ideo.com/">fontmap</a>:
+Have a look at <a href="https://web.archive.org/web/20171227135200/http://fontmap.ideo.com/">fontmap</a>:
 
 <figure>
     <a href="../images/2017/12/fontmap.png"><img src="../images/2017/12/fontmap.png" alt="Fontmap: Organizing fonts in 2D map" width="512" height="358" loading="lazy"></a>

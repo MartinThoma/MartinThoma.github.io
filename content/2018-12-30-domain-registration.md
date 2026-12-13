@@ -64,18 +64,18 @@ $ whois martin-thoma.com
 Here is a list of interesting domains which are just held for the purpose of
 selling them at a high price to somebody else:
 
-* <a href="http://comment.it/">comment.it</a> (<a href="http://whois.domaintools.com/comment.it">whois</a>): Registered by Valerio Morfino in 2001
+* <code>comment.it</code> (<a href="http://whois.domaintools.com/comment.it">whois</a>): Registered by Valerio Morfino in 2001
 * <a href="http://admin.ai/">admin.ai</a> (<a href="http://whois.domaintools.com/admin.ai">whois</a>): Registered by SenseiHub in 2010
 * <a href="http://face.it/">face.it</a>: Registered by Gianfranco Zanella in 2003
 * <a href="http://detect.it/">detect.it</a>: Registered by Macrosten LTD in 2011
-* <a href="https://ocr.ai/">ocr.ai</a>: Registered by DMS AI (at least in 2017)
+* <a href="https://web.archive.org/web/20180613034025/https://ocr.ai/">ocr.ai</a>: Registered by DMS AI (at least in 2017)
 * <a href="http://digitalize.it/">digitalize.it</a>: Registered by Vito Longo in 2015
-* <a href="http://scan.it/">scan.it</a>: Registered by Luca Sambucci in 1999
-* <a href="http://data.science/">data.science</a>: Registered by Alpnames Limited in 2014
+* <code>scan.it</code>: Registered by Luca Sambucci in 1999
+* <code>data.science</code>: Registered by Alpnames Limited in 2014
 
 And a couple of examples where I'm not too sure:
 
-* <a href="http://ai.data/">ai.data</a>: This is strange. I get an Apache2 default page, but I can't find a WHOIS record
+* <code>ai.data</code>: This is strange. I get an Apache2 default page, but I can't find a WHOIS record
 * <a href="http://comment.ai/">comment.ai</a> (<a href="http://whois.domaintools.com/comment.ai">whois</a>): Registered by Benjamin Milde in 2001
 
 
@@ -84,4 +84,4 @@ And a couple of examples where I'm not too sure:
 I came across some interesting examples:
 
 * <a href="http://stalk.com/">stalk.com</a>: I guess this can be used for training a model to find the geolocation just by image data?
-* <a href="http://personal.id/">personal.id</a>
+* <a href="https://web.archive.org/web/20190102143259/http://personal.id/">personal.id</a>

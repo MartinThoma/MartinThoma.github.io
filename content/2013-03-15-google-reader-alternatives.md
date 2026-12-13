@@ -86,7 +86,7 @@ But now the drawbacks:
     <figcaption>bloglovin</figcaption>
 </figure>
 
-The service seems to be free, they have an <a href="https://play.google.com/store/apps/details?id=se.yo.android.bloglovin">Android App</a> and an <a href="https://itunes.apple.com/app/bloglovin/id421818340?mt=8">iPhone App</a>, but no Google Chrome App and I can't sign in with Google.
+The service seems to be free, they have an <a href="https://web.archive.org/web/20130613032200/https://play.google.com/store/apps/details?id=se.yo.android.bloglovin">Android App</a> and an <a href="https://web.archive.org/web/20130305004337/https://itunes.apple.com/app/bloglovin/id421818340?mt=8">iPhone App</a>, but no Google Chrome App and I can't sign in with Google.
 
 Bloglovin' does not provide an export function.
 
@@ -109,7 +109,7 @@ It looks like this:
     <a href="../images/2013/03/bloglines.png"><img src="../images/2013/03/bloglines-300x184.png" alt="bloglines" width="300" height="184" loading="lazy"></a>
 </figure>
 
-It has no Chrome App and the <a href="https://play.google.com/store/apps/details?id=org.nyquil.rss2bloglines#?t=W251bGwsMSwyLDEsIm9yZy5ueXF1aWwucnNzMmJsb2dsaW5lcyJd">Android App</a> is possibly not official.
+It has no Chrome App and the <a href="https://web.archive.org/web/20121222024026/https://play.google.com/store/apps/details?id=org.nyquil.rss2bloglines#?t=W251bGwsMSwyLDEsIm9yZy5ueXF1aWwucnNzMmJsb2dsaW5lcyJd">Android App</a> is possibly not official.
 
 <h2>Host yourself</h2>
 <h3>Selfoss</h3>
@@ -125,21 +125,21 @@ It has no Chrome App and the <a href="https://play.google.com/store/apps/details
 </ul>
 
 <h3>Tiny Tiny RSS</h3>
-<a href="http://tt-rss.org/redmine/projects/tt-rss/wiki">TT-RSS</a> allows you to host a service similar to Google Reader. This could be an interesting alternative, but currently the demo page is disabled. I'm waiting for reviews of this one.
+<a href="https://web.archive.org/web/20130318103503/http://tt-rss.org/redmine/projects/tt-rss/wiki">TT-RSS</a> allows you to host a service similar to Google Reader. This could be an interesting alternative, but currently the demo page is disabled. I'm waiting for reviews of this one.
 
 <ul>
-  <li>Tiny Tiny RSS: <a href="https://github.com/gothfox/Tiny-Tiny-RSS">GitHub</a>, <a href="http://tt-rss.org/redmine/projects/tt-rss-android/issues">Issue Tracker</a>, <a href="http://tt-rss.org/redmine/projects/tt-rss/wiki#Download">Download</a>, <a href="https://www.softaculous.com/demos/Tiny_Tiny_RSS">Demo</a></li>
-  <li>Android Client: <a href="https://play.google.com/store/apps/details?id=org.fox.ttrss">Market</a></li>
+  <li>Tiny Tiny RSS: <a href="https://web.archive.org/web/20140804133043/https://github.com/gothfox/Tiny-Tiny-RSS">GitHub</a>, <a href="https://web.archive.org/web/20130522205117/http://tt-rss.org/redmine/projects/tt-rss-android/issues?">Issue Tracker</a>, <a href="https://web.archive.org/web/20130318103503/http://tt-rss.org/redmine/projects/tt-rss/wiki#Download">Download</a>, <a href="https://www.softaculous.com/demos/Tiny_Tiny_RSS">Demo</a></li>
+  <li>Android Client: <a href="https://web.archive.org/web/20130512054629/https://play.google.com/store/apps/details?id=org.fox.ttrss">Market</a></li>
 </ul>
 
 <h2>Tried, but no alternative</h2>
 <ul>
-  <li><a href="https://www.pulse.me/">Pulse</a>: Where can I add RSS-Feeds in this service?</li>
+  <li><a href="https://web.archive.org/web/20130314184324/https://www.pulse.me/">Pulse</a>: Where can I add RSS-Feeds in this service?</li>
   <li><a href="http://www.feedafever.com/#account">FeedAFever</a>: Why should I pay for this, when there are free services?</li>
   <li><a href="http://blog.feedly.com/2013/03/14/google-reader/">Feedly</a>: What is this? Is it a Web service? Is it a standalone software? Do I have to host it myself?</li>
   <li><a href="https://web.archive.org/web/20130127040443/http://hivemined.org/">Hivemined</a>: Not ready yet</li>
   <li><a href="http://www.newsblur.com/">NewsBlur</a>: I could not sign in.</li>
-  <li><a href="https://www.rolio.com/">Rolio.com</a>: No import</li>
+  <li><a href="https://web.archive.org/web/20020605172712/http://rolio.com/">Rolio.com</a>: No import</li>
 </ul>
 
 <h2>More alternatives</h2>

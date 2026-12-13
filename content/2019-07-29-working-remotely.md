@@ -109,7 +109,7 @@ of Remote Only work.
 * [Clockwise](https://www.getclockwise.com/)
 * Ticket System: Jira
 * Documentation:
-* Office: **[G-Suite](https://gsuite.google.com/intl/en/)**, [Office 365](https://www.microsoft.com/en-us/p/office-365-business/cfq7ttc0k62t?activetab=pivot:overviewtab)
+* Office: **[G-Suite](https://gsuite.google.com/intl/en/)**, Office 365
 * Cloud: [Amazon](https://en.wikipedia.org/wiki/Amazon_Web_Services), [Google](https://en.wikipedia.org/wiki/Google_Cloud_Platform), [Microsoft](https://en.wikipedia.org/wiki/Microsoft_Azure)
 
 
@@ -198,18 +198,18 @@ to have a product which is mainly on the web:
             <td><a href="https://careers.actyx.io/">Jobs</a></td>
         </tr>
         <tr>
-            <td><a href="https://backhub.co/">backhub</a></td>
+            <td><a href="https://web.archive.org/web/20190723044601/https://backhub.co/">backhub</a></td>
             <td>?</td>
             <td>Git Backups</td>
             <td>Ruby, AWS</td>
-            <td><a href="https://backhub.co/jobs/">Jobs</a></td>
+            <td><a href="https://web.archive.org/web/20190922033754/https://backhub.co/jobs/">Jobs</a></td>
         </tr>
         <tr>
             <td><a href="https://www.br.de/">Bayerischer Rundfunk</a></td>
             <td>3402</td>
             <td>News</td>
             <td>Java, J2EE, JPA, Maven/Ivy/Gradle, AWS, Docker</td>
-            <td><a href="https://www.br.de/extra/sep/stellenanzeige-senior-java-entwickler-100.html">Jobs</a></td>
+            <td><a href="https://web.archive.org/web/20190826103351/https://www.br.de/extra/sep/stellenanzeige-senior-java-entwickler-100.html">Jobs</a></td>
         </tr>
         <tr>
             <td><a href="https://bryter.io/careers/">Bryter</a></td>
@@ -237,7 +237,7 @@ to have a product which is mainly on the web:
             <td><a href="https://www.linkedin.com/company/eyeo-gmbh/">~150</a></td>
             <td><a href="https://en.wikipedia.org/wiki/Adblock_Plus">Adblock Plus</a></td>
             <td>Android (Kotlin/Java), AWS, GCP, Python, Ansible, Airflow, Kubernetes, Terraform, R</td>
-            <td><a href="https://eyeo.com/jobs/">eyeo</a></td>
+            <td><a href="https://web.archive.org/web/20190717065517/https://eyeo.com/jobs/">eyeo</a></td>
         </tr>
         <tr>
             <td><a href="https://www.gettechtalent.com/">gettechtalent</a></td>
@@ -258,7 +258,7 @@ to have a product which is mainly on the web:
             <td>?</td>
             <td>Online Dating</td>
             <td>Android / iOS</td>
-            <td><a href="http://careers.joyridedating.com/">Jobs</a></td>
+            <td><a href="https://web.archive.org/web/20200530171946/http://careers.joyridedating.com/">Jobs</a></td>
         </tr>
         <tr>
             <td><a href="https://inpsyde.com">inpsyde</a></td>
@@ -272,7 +272,7 @@ to have a product which is mainly on the web:
             <td>?</td>
             <td>Hiking Website</td>
             <td>Kotlin/Java/Scala, Python, AWS/GCP/Azure, distributed and resilient web applications, IaC, CI/CD, Pandas, Numpy, Jupyter Notebooks, scikit-learn, Pytorch, Tensorflow, Docker</td>
-            <td><a href="https://www.komoot.de/jobs">Jobs</a></td>
+            <td><a href="https://web.archive.org/web/20190705153131/https://www.komoot.de/jobs">Jobs</a></td>
         </tr>
         <tr>
             <td><a href="https://www.laterpay.net/">LaterPay</a></td>
@@ -317,7 +317,7 @@ to have a product which is mainly on the web:
             <td><a href="https://socialhub.io/de/ueber-uns/jobs/">Jobs</a></td>
         </tr>
         <tr>
-            <td><a href="https://www.socialsweethearts.de/de_DE/">socialsweethearts</a></td>
+            <td><a href="https://web.archive.org/web/20190721213138/https://www.socialsweethearts.de/de_DE/">socialsweethearts</a></td>
             <td>?</td>
             <td>Publishing</td>
             <td>?</td>
@@ -342,7 +342,7 @@ to have a product which is mainly on the web:
             <td>?</td>
             <td>Telephone Hotline</td>
             <td>?</td>
-            <td><a href="https://virtualq.io/karriere/">Jobs</a></td>
+            <td><a href="https://web.archive.org/web/20190825053526/https://virtualq.io/karriere/">Jobs</a></td>
         </tr>
         <tr>
             <td><a href="https://www.yazio.com">yazio</a></td>
@@ -374,7 +374,7 @@ Many of those are from [Daniel Bayerlein's list](https://github.com/danielbayerl
             <td>?</td>
             <td>edX</td>
             <td>Django, React, HTML+CSS+JS, MySQL/MongoDB/PostgreSQL, AWS/OpenStack, RabbitMQ/Redis/Elastic, git, iOS/Android, Ansible</td>
-            <td><a href="https://opencraft.com/jobs/open-source-developer/">Jobs</a></td>
+            <td>?</td>
         </tr>
         <tr>
             <td><a href="https://www.people-doc.com/">People Doc</a></td>
@@ -384,14 +384,14 @@ Many of those are from [Daniel Bayerlein's list](https://github.com/danielbayerl
             <td><a href="https://www.people-doc.com/company/careers">Jobs</a></td>
         </tr>
         <tr>
-            <td><a href="https://myhelpbuddy.com/">myhelpbuddy</a></td>
+            <td><a href="https://web.archive.org/web/20190822090945/https://myhelpbuddy.com/">myhelpbuddy</a></td>
             <td>?</td>
             <td>Help with German Bureaucracy</td>
             <td>Git, Gerrit, Jenkins, pytest, Pylint, JIRA</td>
-            <td><a href="https://myhelpbuddy.com/career/">Jobs</a></td>
+            <td><a href="https://web.archive.org/web/20190822085252/https://myhelpbuddy.com/career/">Jobs</a></td>
         </tr>
         <tr>
-            <td><a href="https://sprylab.com/de/python-backend-entwickler-m-w-d/">Sprylab</a></td>
+            <td><a href="https://web.archive.org/web/20200805015016/https://sprylab.com/de/python-backend-entwickler-m-w-d/">Sprylab</a></td>
             <td>?</td>
             <td>Platform Development</td>
             <td>Django/Flask, Swagger, Git, Scrum, Kanban, AWS/Azure, Docker, Kubernetes, Elasticsearch</td>
@@ -417,7 +417,7 @@ Mostly found via <a href="https://stackoverflow.com/jobs?id=393644&l=Germany&d=2
 
 ## Sources
 
-* Balsamiq: [Remote Work: What's Hard, What's Great, and How to Stay Connected](https://blog.balsamiq.com/remote-work/), 2016.
+* Balsamiq: [Remote Work: What's Hard, What's Great, and How to Stay Connected](https://web.archive.org/web/20190818134753/https://blog.balsamiq.com/remote-work/), 2016.
 * Auth0: [We Are Thankful For These Benefits of Working Remote](https://auth0.com/blog/we-are-thankful-for-these-benefits-of-working-remote/), 2018.
 * Zapier: [The Ultimate Guide to Remote Work](https://zapier.com/learn/remote-work/)
 * GitLab: [GitLab Culture - All Remote](https://about.gitlab.com/company/culture/all-remote/)

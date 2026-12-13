@@ -29,7 +29,7 @@ Auch auf Facebook gibts ein paar Informationen von den Stadtwerken
 ## Wer ist betroffen?
 
 Ich weiß es nicht. In der Oststadt auf jeden Fall, ich habe gehört, dass
-Hagsfeld und Neureuth ([Quelle](https://twitter.com/stoff_hoff_show/status/700972502793723904)) auch betroffen ist. Durlach wohl auch (danke, Bernardo).
+Hagsfeld und Neureuth auch betroffen ist. Durlach wohl auch (danke, Bernardo).
 
 edit: Laut Stadtwerke wirkt sich der Wasserrohrbruch auf die gesamte Stadt aus.
 
@@ -47,7 +47,7 @@ edit: In der nächsten halben Stunde (also um 12:00 Uhr, 20.02.2016) soll sich d
 Wasserrohrbruch in der Königsberger Straße. Warum der Wasserrohrbruch passiert
 ist wissen die Stadtwerke noch nicht.
 
-edit: Hier ein paar Informationen von der Website ([Quelle](http://www.stadtwerke-karlsruhe.de/swka-de/aktuelles/2016/02/20160220b.php)):
+edit: Hier ein paar Informationen von der Website ([Quelle](https://web.archive.org/web/20160222235704/http://www.stadtwerke-karlsruhe.de/swka-de/aktuelles/2016/02/20160220b.php)):
 
 > Am Samstag um 9:43 Uhr kam es zum Bruch einer Haupt-Trinkwasserleitung in der Karlsruher Waldstadt. Die Leitung hat einen Durchmesser von 60 cm, stammt aus dem Jahr 1962 und hat normalerweise eine Lebensdauer von rund 90 Jahren. Warum es zum Bruch kam, steht noch nicht fest. Die Leitung wurde inzwischen abgesperrt, die Aufgrabungen beginnen am Montag. Alle Haushalte sind inzwischen wieder mit Wasser versorgt, der Druck im gesamten Stadtnetz hat sich normalisiert. Haushalte, die aktuell noch Probleme mit dem Wasserdruck haben, melden sich bitte telefonisch bei der Störungsstelle unter 599-12. Oft sind die Filter der Hausinstallation verstopft und müssen gereinigt werden.
 >
@@ -56,7 +56,7 @@ edit: Hier ein paar Informationen von der Website ([Quelle](http://www.stadtwerk
 >
 > Leider kam es parallel zum Wasserrohrbruch zu einer technischen Störung der Stadtwerke-Server, so dass die Homepages der Stadtwerke und der Stadtwerke Netzservice Gesellschaft längere Zeit nicht erreichbar waren.
 
-edit: Es stellt sich heraus, dass es wohl ein Materialfehler war ([Quelle](http://www.stadtwerke-karlsruhe.de/swka-de/aktuelles/2016/02/20150225.php)).
+edit: Es stellt sich heraus, dass es wohl ein Materialfehler war.
 
 
 ## Update, 12:20
@@ -83,4 +83,4 @@ Kante durch eine Senke.
 
 ## Siehe auch
 
-* swr.de: [Rohrbruch in Karlsruhe](http://www.swr.de/landesschau-aktuell/bw/nach-wasserrohrbruch-grosse-teile-von-karlsruhe-ohne-wasser/-/id=1622/did=16989964/nid=1622/10mx6vm/), 20.02.2016
+* swr.de: [Rohrbruch in Karlsruhe](https://web.archive.org/web/20160223032527/http://www.swr.de/landesschau-aktuell/bw/nach-wasserrohrbruch-grosse-teile-von-karlsruhe-ohne-wasser/-/id=1622/did=16989964/nid=1622/10mx6vm), 20.02.2016

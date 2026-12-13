@@ -77,9 +77,9 @@ Krankheiten schützen.
 
 Kosten:
 
-* Feuerbestattung: 4260 € ([Quelle](https://www.bestattungen.de/ratgeber/bestattungskosten/kosten-feuerbestattung.html))
-* Seebestattung: 4607 € ([Quelle](https://www.bestattungen.de/ratgeber/bestattungskosten/kosten-seebestattung.html))
-* Erdbestattung: 7252 € ([Quelle](https://november.de/ratgeber/bestattungskosten/erdbestattung/), [Quelle](https://www.bestattungen.de/ratgeber/bestattungskosten/kosten-erdbestattung.html#kosten-erdbestattung))
+* Feuerbestattung: 4260 € ([Quelle](https://web.archive.org/web/20220523183633/https://www.bestattungen.de/ratgeber/bestattungskosten/kosten-feuerbestattung.html))
+* Seebestattung: 4607 € ([Quelle](https://web.archive.org/web/20220120112230/https://www.bestattungen.de/ratgeber/bestattungskosten/kosten-seebestattung.html))
+* Erdbestattung: 7252 € ([Quelle](https://november.de/ratgeber/bestattungskosten/erdbestattung/), [Quelle](https://web.archive.org/web/20211022072014/https://www.bestattungen.de/ratgeber/bestattungskosten/kosten-erdbestattung.html#kosten-erdbestattung))
 
 
 ## Soziale Gerechtigkeit
@@ -190,4 +190,4 @@ Staatsbürgerschaft hat, muss zahlen. Auch wenn man im Ausland lebt.
 [^1]: [Datenreport 2021, Kapitel 6: Private Haushalte – Einkommen und Konsum](https://www.bib.bund.de/Publikation/2021/pdf/Datenreport-2021-Ein-Sozialbericht-fuer-die-Bundesrepublik-Deutschland-Kapitel-6.pdf?__blob=publicationFile&v=3) via Bundesinstitut für Bevölkerungsforschung, 2021.
 [^2]: [Private Konsumausgaben je Einwohner in Deutschland von 1991 bis 2019](https://de.statista.com/statistik/daten/studie/440626/umfrage/private-konsumausgaben-je-einwohner-in-deutschland/) via Statista, 2022.
 [^3]: Dr. Margot Münnich: [Einnahmen und Ausgaben von Rentner- und Pensionärshaushalten](https://www.destatis.de/DE/Methoden/WISTA-Wirtschaft-und-Statistik/2007/06/einnahmen-ausgaben-rentner-062007.pdf?__blob=publicationFile) via Destatis, 2007.
-[^4]: Joachim Wulkop: [Lehrerin will helfen - und wird wegen Kinderpornografie angeklagt](https://www.swr.de/swraktuell/rheinland-pfalz/koblenz/lehrerin-kinderpornografischer-inhalte-konfisziert-deswegen-angeklagt-100.html) via SWR, 2023.
+[^4]: Joachim Wulkop: [Lehrerin will helfen - und wird wegen Kinderpornografie angeklagt](https://web.archive.org/web/20230826003455/https://www.swr.de/swraktuell/rheinland-pfalz/koblenz/lehrerin-kinderpornografischer-inhalte-konfisziert-deswegen-angeklagt-100.html) via SWR, 2023.

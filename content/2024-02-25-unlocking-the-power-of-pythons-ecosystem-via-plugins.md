@@ -46,7 +46,7 @@ for entry_point in entry_points().select(group="pytest11"):
     print(entry_point)
 ```
 
-Pytest defined the group name `pytest11`. I have no idea why they chose pytest11 instead of pytest. [I’ve asked](https://stackoverflow.com/q/77931545/562769).
+Pytest defined the group name `pytest11`. I have no idea why they chose pytest11 instead of pytest.
 
 If you run `pip install pytest-sugar` and run the code above, you will see:
 

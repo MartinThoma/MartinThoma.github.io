@@ -87,7 +87,7 @@ kümmern sowie die App zur Verwaltung der Buchungen bereitstellen.
 Von 16:27 bis 17:00 wurden zwei Themen diskutiert:
 
 1. [Tempo-30-Zone](https://de.wikipedia.org/wiki/Tempo-30-Zone) im Kapellenweg
-2. [Geschwindigkeitsbegrenzung auf 30 km/h](https://verkehrszeichen.de/VZ-274-30-Zulaessige-Hoechstgeschwindigkeit-30-km-h/10808016-FL3-RA1-004)
+2. [Geschwindigkeitsbegrenzung auf 30 km/h](https://web.archive.org/web/20251216020503/https://verkehrszeichen.de/VZ-274-30-Zulaessige-Hoechstgeschwindigkeit-30-km-h/10808016-FL3-RA1-004)
 
 Die Bewohner des Kapellenwegs haben 53 Unterschriften gesammelt, um eine Geschwindigkeitsbegrenzung zu erwirken — unabhängig davon, ob es sich um eine Tempo-30-Zone oder um eine generelle Begrenzung auf 30 km/h handeln soll.
 

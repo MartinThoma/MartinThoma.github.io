@@ -145,7 +145,7 @@ Dashlane supports secure file storage.
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.dashlane.com/hc/de/articles/202625042-Schutz-Ihres-Kontos-durch-Zwei-Faktor-Authentifizierung">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.1password.com/two-factor-authentication/">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://www.heise.de/ratgeber/Zwei-Faktor-Authentifizierung-mit-dem-Passwortmanager-KeePass-4239579.html">✓</a></td>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://keepassxc.org/project/" title="YubiKey">✓</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20191009173644/https://keepassxc.org/project/" title="YubiKey">✓</a></td>
     </tr>
     <tr>
         <th title="Is a newly entered password automatically captured?">Password Capture</th>
@@ -165,7 +165,7 @@ Dashlane supports secure file storage.
     </tr>
     <tr>
         <th title="Does the password manager send a security alert in case of a breach?">Security Alerts</th>
-        <td class="text-center" style="color: green;"><a href="https://support.logmeininc.com/lastpass/help/add-an-email-address-for-security-alerts-lp030007">✓</a></td>
+        <td class="text-center" style="color: green;"><a href="https://web.archive.org/web/20191015105439/https://support.logmeininc.com/lastpass/help/add-an-email-address-for-security-alerts-lp030007">✓</a></td>
         <td class="text-center" style="color: green;"><a href="https://support.dashlane.com/hc/de/articles/360000038180-Was-sind-Sicherheitswarnungen-und-Dark-Web-Warnungen-und-wie-soll-ich-darauf-reagieren-">✓</a></td>
         <td class="text-center" style="color: green;"><a href="https://watchtower.1password.com/">✓</a></td>
         <td class="text-center"><a href="https://keepass.info/help/kb/sec_issues.html">~</a></td>
@@ -183,13 +183,13 @@ Dashlane supports secure file storage.
         <th title="This includes weak passwords and reused passwords">Insecure Password warnings</th>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://blog.lastpass.com/2013/03/lastpass-now-warns-you-when-youre-using-a-weak-or-duplicate-password.html/">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.dashlane.com/hc/en-us/articles/202699411-How-to-use-Dashlane-to-find-out-how-secure-you-are">✓</a></td>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://discussions.agilebits.com/discussion/95438/reused-password-warning">✓</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20191014143109/https://discussions.agilebits.com/discussion/95438/reused-password-warning">✓</a></td>
         <td class="text-center" style="background-color: #ffaeae; color: red;">✗</td>
         <td class="text-center"></td>
     </tr>
     <tr>
         <th>Import</th>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.logmeininc.com/lastpass/help/import-passwords-from-other-sources-lp040003">✓</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20191007084915/https://support.logmeininc.com/lastpass/help/import-passwords-from-other-sources-lp040003">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.dashlane.com/hc/de/sections/200961042-Daten-in-Dashlane-importieren">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.1password.com/import/">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://keepass.info/help/base/importexport.html">✓</a></td>
@@ -197,7 +197,7 @@ Dashlane supports secure file storage.
     </tr>
     <tr>
         <th>Export</th>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.logmeininc.com/lastpass/help/export-your-passwords-and-secure-notes-lp040004">✓</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20191007084910/https://support.logmeininc.com/lastpass/help/export-your-passwords-and-secure-notes-lp040004">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.dashlane.com/hc/de/articles/202625252">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://support.1password.com/export/">✓</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://keepass.info/help/base/importexport.html">✓</a></td>
@@ -249,14 +249,14 @@ Dashlane supports secure file storage.
         <th>Android Application</th>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://play.google.com/store/apps/details?id=com.lastpass.lpandroid&hl=de">4.4 🟊</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://play.google.com/store/apps/details?id=com.dashlane&hl=de">4.6 🟊</a></td>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://play.google.com/store/apps/details?id=com.agilebits.onepassword&hl=de">4.1 🟊</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20191019144434/https://play.google.com/store/apps/details?id=com.agilebits.onepassword&hl=de">4.1 🟊</a></td>
         <td class="text-center"><a href="https://play.google.com/store/search?q=keepass&c=apps&hl=de">?</a></td>
         <td class="text-center"><a href="https://play.google.com/store/search?q=keepass&c=apps&hl=de">?</a></td>
     </tr>
     <tr>
         <th>iOS Application</th>
         <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://apps.apple.com/de/app/lastpass-passwort-manager/id324613447">4.4 🟊</a></td>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://apps.apple.com/de/app/dashlane/id552383089?mt=12">4.6 🟊</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20190821014043/https://apps.apple.com/de/app/dashlane/id552383089?mt=12">4.6 🟊</a></td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;" title="Confirmed by my colleague Romeo"><a href="https://apps.apple.com/de/app/1password-password-manager/id568903335">4.3 🟊</a></td>
         <td class="text-center" style="background-color: #ffaeae; color: red;">✗</td>
         <td class="text-center" style="background-color: #ffaeae; color: red;">✗</td>
@@ -279,7 +279,7 @@ Dashlane supports secure file storage.
     </tr>
     <tr>
         <th>Mac</th>
-        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://helpdesk.lastpass.com/de/mac-app/">✓</a></td>
+        <td class="text-center" style="background-color: #c0f4c0; color: green;"><a href="https://web.archive.org/web/20191016031130/https://helpdesk.lastpass.com/de/mac-app/">✓</a></td>
         <td class="text-center" >?</td>
         <td class="text-center" style="background-color: #c0f4c0; color: green;" title="Confirmed by my colleague Romeo"><a href="https://1password.com/de/downloads/mac/">✓</a></td>
         <td class="text-center" >?</td>
@@ -330,7 +330,7 @@ Dashlane supports secure file storage.
     <tr>
         <th>Employees</th>
         <td>2778</td>
-        <td><a href="https://www.dashlane.com/de/about/team">181</a></td>
+        <td><a href="https://web.archive.org/web/20191023141248/https://www.dashlane.com/de/about/team">181</a></td>
         <td><a href="https://1password.com/de/company/">155</a></td>
         <td>1</td>
         <td>6 / <a href="https://github.com/keepassxreboot/keepassxc">190</a></td>
@@ -338,7 +338,7 @@ Dashlane supports secure file storage.
     <tr>
         <th>Price</th>
         <td><a href="https://www.lastpass.com/de/pricing">2.67 EUR/month</a></td>
-        <td><a href="https://www.dashlane.com/de/plans">3.33 EUR/month</a></td>
+        <td><a href="https://web.archive.org/web/20191015045636/https://www.dashlane.com/de/plans">3.33 EUR/month</a></td>
         <td><a href="https://1password.com/de/sign-up/">2.72 EUR/month</a></td>
         <td>free</td>
         <td>free</td>
@@ -357,7 +357,7 @@ Dashlane supports secure file storage.
 
 ## TL;DR
 
-* Google Chrome's internal password manager + [Firefox Monitor](https://monitor.firefox.com/) + <a href="https://passwordsgenerator.net/">passwordsgenerator.net</a> works quite fine.
+* Google Chrome's internal password manager + [Firefox Monitor](https://monitor.firefox.com/) + <a href="https://web.archive.org/web/20191009151801/https://passwordsgenerator.net/">passwordsgenerator.net</a> works quite fine.
 * LastPass and 1Password look OK. A colleague used both on Mac and preferred 1Password.
 * KeePass is free software, but the design doesn't look good and the
   integrations might make it hard to use.

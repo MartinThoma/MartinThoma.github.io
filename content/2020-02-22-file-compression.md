@@ -474,7 +474,7 @@ Tot:                     696   1710  11921    76   529
     </thead>
     <tbody>
         <tr>
-            <td><a href="https://sevenzip.osdn.jp/chm/cmdline/">7z</a> (<a href="https://linux.die.net/man/1/7z">man</a>)</td>
+            <td><a href="https://web.archive.org/web/20200318203550/https://sevenzip.osdn.jp/chm/cmdline/">7z</a> (<a href="https://linux.die.net/man/1/7z">man</a>)</td>
             <td style="color: green;">✔</td>
             <td style="color: green;">✔</td>
             <td style="color: green;">✔</td>

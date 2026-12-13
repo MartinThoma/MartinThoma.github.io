@@ -43,7 +43,7 @@ work yet on Windows Phones or Blackberry.
 
 [TrackR bravo](https://www.indiegogo.com/projects/trackr-bravo-the-thinnest-item-tracking-device-ever/x/7191655) is just another tagging device.
 
-TrackR is compatible with Android 4.4 (see [App](https://play.google.com/store/apps/details?id=com.phonehalo.itemtracker)) and iPhone 4s & later, iPad 3rd Generation & later. It works with Bluetooth 4.0. It uses a CR1616 coin cell battery.
+TrackR is compatible with Android 4.4 (see [App](https://web.archive.org/web/20141209020125/https://play.google.com/store/apps/details?id=com.phonehalo.itemtracker)) and iPhone 4s & later, iPad 3rd Generation & later. It works with Bluetooth 4.0. It uses a CR1616 coin cell battery.
 
 It is 31mm in diameter and 3.5mm in height.
 
@@ -53,7 +53,7 @@ One TrackR costs 29 US dollars, 10 cost 99 US dollars.
 
 ### StickNFind
 
-[StickNFind](https://www.sticknfind.com/) is probably the smallest crowd GPS
+[StickNFind](https://web.archive.org/web/20150211172648/https://www.sticknfind.com/) is probably the smallest crowd GPS
 tag. It was [on Indiegogo](https://www.indiegogo.com/projects/sticknfind-bluetooth-powered-ultra-small-location-stickers/x/7191655)
 and raised 931,870 US dollars.
 

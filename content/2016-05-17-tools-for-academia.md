@@ -24,7 +24,7 @@ and [trendingarxiv](https://trendingarxiv.smerity.com/).
 
 I know that a couple of people recently liked
 [arxitics.com](http://arxitics.com/) and
-[control.kylemcdonald.net/arxiv](http://control.kylemcdonald.net/arxiv/), but
+[control.kylemcdonald.net/arxiv](https://web.archive.org/web/20160525024111/http://control.kylemcdonald.net/arxiv/), but
 I'm not using that too much.
 
 See also: [How to find new Papers](../find-papers/)
@@ -142,6 +142,6 @@ Machine Learning:
 
 * [Keras](http://keras.io/)
 * [TensorFlow](https://www.tensorflow.org/)
-* [ml-ka.de paper discussion group](https://ml-ka.de/paper-discussion-group/) and the [ML-KA Facebook Group](https://www.facebook.com/groups/961427967221226/) for news
+* The [ML-KA Facebook Group](https://www.facebook.com/groups/961427967221226/) for news
 
 What do you use?

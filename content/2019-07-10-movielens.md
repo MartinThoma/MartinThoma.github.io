@@ -247,5 +247,5 @@ if __name__ == "__main__":
 
 ## Publications
 
-* Prateek Sappadla, Yash Sadhwani, Pranit Arora: [Movie Recommender System](http://www.codeheroku.com/static/workshop/hw/movie_recommendation/MovieRecommenderSystem.pdf): They claim to have reached MSE=0.65 with matrix factorization and 0.70 with k-nearest users.
+* Prateek Sappadla, Yash Sadhwani, Pranit Arora: [Movie Recommender System](https://web.archive.org/web/20190810210439/http://www.codeheroku.com/static/workshop/hw/movie_recommendation/MovieRecommenderSystem.pdf): They claim to have reached MSE=0.65 with matrix factorization and 0.70 with k-nearest users.
 * Shuyu Luo: [Introduction to Recommender System](https://towardsdatascience.com/intro-to-recommender-system-collaborative-filtering-64a238194a26), 2018.

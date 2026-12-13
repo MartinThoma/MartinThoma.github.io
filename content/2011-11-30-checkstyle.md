@@ -90,7 +90,7 @@ Now you can set <code>File Set Configuration</code> to <code>All</code>, select 
 </ul>
 
 <h3>KIT</h3>
-If you are a student at KIT and you can download the KIT checkstyle-files from <a href="http://zvi.ipd.kit.edu/lehre_programmieren_ws11.php#Zusaetzliches_Material">zvi.ipd.kit.edu</a>. If you can't do it from home via VPN, you could use SSH.
+If you are a student at KIT and you can download the KIT checkstyle-files from <a href="https://web.archive.org/web/20111127170621/http://zvi.ipd.kit.edu/lehre_programmieren_ws11.php#Zusaetzliches_Material">zvi.ipd.kit.edu</a>. If you can't do it from home via VPN, you could use SSH.
 
 These commands work fine on Ubuntu and I guess on every Linux machine. If you use Windows, you will have to install Putty or something similar.
 

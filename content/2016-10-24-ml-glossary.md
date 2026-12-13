@@ -29,7 +29,7 @@ in full detail.
         the input is. This concept is related to <i>variance</i> and well
         described with the images <a href="https://sebastianraschka.com/blog/2016/model-evaluation-selection-part2.html">here</a>.</dd>
     <dt><dfn id="blstm">BLSTM</dfn>, <dfn id="bilstm">BiLSTM</dfn></dt>
-    <dd>Bidirectional long short-term memory (see <a href="http://www.di.ufpe.br/~fnj/RNA/bibliografia/BRNN.pdf">paper</a> and <a href="https://www.cs.toronto.edu/~graves/asru_2013_poster.pdf">poster</a>).</dd>
+    <dd>Bidirectional long short-term memory (see <a href="https://web.archive.org/web/20160311201723/http://www.di.ufpe.br/%7Efnj/RNA/bibliografia/BRNN.pdf">paper</a> and <a href="https://www.cs.toronto.edu/~graves/asru_2013_poster.pdf">poster</a>).</dd>
     <dt><dfn id="co-training">Co-Training</dfn></dt>
     <dd>A form of semi-supervised learning. Two independent classifiers are
         trained on different labeled datasets. The classifiers are applied to
@@ -218,7 +218,7 @@ in full detail.
 * [scholarpedia](http://www.scholarpedia.org/)
 * Other
     * [alumni.media.mit.edu](http://alumni.media.mit.edu/~tpminka/statlearn/glossary/)
-    * [robotics.stanford.edu](http://robotics.stanford.edu/~ronnyk/glossary.html)
+    * [robotics.stanford.edu](https://web.archive.org/web/20161212095243/http://robotics.stanford.edu/~ronnyk/glossary.html)
     * [ee.columbia.edu](http://www.ee.columbia.edu/~vittorio/Glossary.pdf)
     * [The Machine Learning Dictionary](http://www.cse.unsw.edu.au/~billw/mldict.html)
     * [37steps.com](http://37steps.com/glossary/)

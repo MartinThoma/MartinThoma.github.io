@@ -100,7 +100,7 @@ The fact that we have so many vastly different languages is not ideal. It would 
 
 <figure>
     <a href="../images/2025/10/improvements-that-we-will-never-see-8.png"><img src="../images/2025/10/improvements-that-we-will-never-see-8.png" alt="Language Families — there are a ton more languages, but those are very different. Source: Wikimedia Commons" width="800" height="383" loading="lazy"></a>
-    <figcaption>Language Families — there are a ton more languages, but those are very different. Source: <a href="https://en.wikipedia.org/wiki/Template:Distribution_of_languages_in_the_world">Wikimedia Commons</a></figcaption>
+    <figcaption>Language Families — there are a ton more languages, but those are very different. Source: <a href="https://commons.wikimedia.org/wiki/File:Languages_world_map_actual.png">Wikimedia Commons</a></figcaption>
 </figure>
 
 The other big difference is writing systems:

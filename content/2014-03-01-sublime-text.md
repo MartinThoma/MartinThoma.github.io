@@ -177,7 +177,7 @@ So you could create a new <tt>.tex</tt> document, enter <tt>article</tt>, press
 class.
 
 A tutorial on how to create a snippet for the <tt>article</tt> document class
-was written by Jonathan Page: [Creating Snippets in Sublime Text 2 for LaTeX](http://economistry.com/2013/01/creating-snippets-in-sublime-text-2-for-latex/)
+was written by Jonathan Page: [Creating Snippets in Sublime Text 2 for LaTeX](https://web.archive.org/web/20140222212947/http://economistry.com/2013/01/creating-snippets-in-sublime-text-2-for-latex/)
 
 ## Built-in Keybindings
 
@@ -227,7 +227,7 @@ Now compare it to this:
     <figcaption>Chrome Tabs</figcaption>
 </figure>
 
-Chrome tabs look much cleaner, don't they? Many others seem to think that, too ([source](http://sublimetext.userecho.com/topic/19361-move-tabs-to-the-title-bar-like-in-google-chrome/)).
+Chrome tabs look much cleaner, don't they? Many others seem to think that, too ([source](https://web.archive.org/web/20140227232830/http://sublimetext.userecho.com/topic/19361-move-tabs-to-the-title-bar-like-in-google-chrome/)).
 
 ### Line Wrapping
 Sublime Text 3 wraps periods and commas to the next line:
@@ -253,5 +253,5 @@ Source: [Sublime Text Forum: Sublime Text 3 Beta](http://www.sublimetext.com/for
 
 * [Documentation](https://www.sublimetext.com/docs/3/)
 * [colorsublime.com](http://colorsublime.com/): Lots of themes
-* [tmtheme-editor.herokuapp.com](http://tmtheme-editor.herokuapp.com/#/theme/Chrome%20DevTools): Adjust your theme online
+* [tmtheme-editor.herokuapp.com](https://web.archive.org/web/20140214135253/http://tmtheme-editor.herokuapp.com/#/theme/Chrome%20DevTools): Adjust your theme online
 * [Sublime Text 2 Video Tutorials](https://www.youtube.com/watch?v=5AV9zJH2n_Y&index=2&list=PLmJpVU-TdmVtTLooKvX3jcrOziPjlWrD4): A series of 32 video tutorials for Sublime Text 2. At least the first few are the same in ST 3.

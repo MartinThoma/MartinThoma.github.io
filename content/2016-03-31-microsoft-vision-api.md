@@ -108,4 +108,4 @@ which gives
 
 * [Cognitive Services](https://www.microsoft.com/cognitive-services/en-us/subscriptions): You have to apply there. 5,000 transactions per month, 20 per minute is for free.
 * [The 86-category concept](https://www.microsoft.com/cognitive-services/en-us/computer-vision-api/documentation/analyzeimage)
-* [Computer Vision API - v1.0](https://dev.projectoxford.ai/docs/services/56f91f2d778daf23d8ec6739/operations/56f91f2e778daf14a499e1fa)
+* [Computer Vision API - v1.0](https://web.archive.org/web/20170106050633/https://dev.projectoxford.ai/docs/services/56f91f2d778daf23d8ec6739/operations/56f91f2e778daf14a499e1fa)

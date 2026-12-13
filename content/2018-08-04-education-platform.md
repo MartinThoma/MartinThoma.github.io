@@ -181,7 +181,7 @@ is quite expensive.
 
 And there are similar, but worse ones:
 
-* Udemy: [Why Udemy is Bad](https://www.youtube.com/watch?v=X7jf70dNrUo)
+* Udemy
 
 
 ### YouTube

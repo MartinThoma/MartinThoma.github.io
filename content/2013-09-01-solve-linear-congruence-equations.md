@@ -20,7 +20,7 @@ x &\equiv 14 \mod 43
 $$
 
 you can solve it quite easily.
-Johannes Schickling has written a very nice <a href="http://schickling.github.io/algorithms/#/chinese-remainder-theorem">JavaScript Application</a> that applies the following algorithm online. I've used his source code to write the following Python code.
+Johannes Schickling has written a very nice <a href="https://github.com/schickling/algorithms/blob/master/app/scripts/services/math/chineseRemainderTheorem.js">JavaScript Application</a> that applies the following algorithm online. I've used his source code to write the following Python code.
 
 <h2>Pseudocode</h2>
 <figure>
@@ -83,6 +83,5 @@ if __name__ == "__main__":
 
 <h2>Links</h2>
 <ul>
-  <li><a href="http://schickling.github.io/algorithms/#/chinese-remainder-theorem">Try it online</a></li>
   <li><a href="https://github.com/MartinThoma/LaTeX-examples/tree/master/source-code/Pseudocode/SolveLinearCongruences">Sources</a></li>
 </ul>

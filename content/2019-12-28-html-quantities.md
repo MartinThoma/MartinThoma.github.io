@@ -20,7 +20,7 @@ It's pretty cool that we now have those semantic HTML elements and that we have
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Microdata">Microdata</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/microformats">Microformats</a> and <a href="https://en.wikipedia.org/wiki/RDFa">RDFa</a>
 which give us neat <a href="https://developers.google.com/search/docs/guides/intro-structured-data">Google Search Result previews</a>.
 
-But [I miss a standard to annotate quantities](https://stackoverflow.com/q/53097575/562769).
+But I miss a standard to annotate quantities.
 
 <div class="info">This is an article I had for quite a while as a draft. As part of my yearly cleanup, I've published it without finishing it. It might not be finished or have other problems.</div>
 

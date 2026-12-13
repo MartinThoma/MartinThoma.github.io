@@ -54,7 +54,7 @@ It would be great, if I could enter the number of the page I want to view. For e
 Auto-Disable extensions for https. Only PayPal, Amazon, Ebay, GMail and my bank accounts work with https. I don't need my addons for these sites and I would appreciate if I could auto-disable them for https.
 
 <h3>Password Reuse Visualizer</h3>
-Firefox offers a tool which helps to identify passwords, that get reused often. It is called "<a href="https://addons.mozilla.org/de/firefox/addon/password-reuse-visualizer/">Password Reuse Visualizer</a>" and looks like this:
+Firefox offers a tool which helps to identify passwords, that get reused often. It is called "<a href="https://web.archive.org/web/20120503171431/https://addons.mozilla.org/de/firefox/addon/password-reuse-visualizer/">Password Reuse Visualizer</a>" and looks like this:
 
 <figure>
     <a href="../images/2012/04/password-reuse.png"><img src="../images/2012/04/password-reuse.png" alt="Password Reuse Visualizer" width="300" height="269" loading="lazy"></a>
@@ -62,6 +62,6 @@ Firefox offers a tool which helps to identify passwords, that get reused often. 
 </figure>
 
 <h2>Material</h2>
-I've used <a href="http://www.famfamfam.com/lab/icons/silk/">famfamfam slik icons</a>. For the menus I've used Sans, 14pt, no hinting but Antialiasing.
+I've used <a href="https://web.archive.org/web/20120404201921/http://www.famfamfam.com/lab/icons/silk/">famfamfam slik icons</a>. For the menus I've used Sans, 14pt, no hinting but Antialiasing.
 
 If you just want to see if your problem has already been submitted, go to the <a href="http://code.google.com/p/chromium/issues/list">issue-list</a>.

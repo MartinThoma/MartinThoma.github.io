@@ -74,7 +74,7 @@ Zur Vorlesung gibt es das Skript "Markov-Ketten" von Frau Prof. Dr. Bäuerle.
 
 ### KIT
 
-* [Vorlesungswebsite](http://www.math.kit.edu/stoch/lehre/mk2015s/de)
+* [Vorlesungswebsite](https://web.archive.org/web/20151012070905/http://www.math.kit.edu/stoch/lehre/mk2015s/de)
 * [Ilias](https://ilias.studium.kit.edu/goto_produktiv_crs_411041.html)
 
 ### Sonstiges
@@ -110,8 +110,8 @@ Es gibt dienstags und mittwochs Tutorien.
 
 ## Termine und Klausurablauf
 
-**Datum**: Montag, der 03.08.2015 von 11:00 bis 13:00 Uhr ([Quelle](http://www.math.kit.edu/stoch/lehre/mk2015s/event/mk-klausur/))<br/>
-**Ort**: [Daimler-Hörsaal](https://www.kit.edu/campusplan/) (Geb. 10.21, [Quelle](http://www.math.kit.edu/stoch/lehre/mk2015s/event/mk-klausur/))<br/>
+**Datum**: Montag, der 03.08.2015 von 11:00 bis 13:00 Uhr ([Quelle](https://web.archive.org/web/20200809180337/https://www.math.kit.edu/stoch/lehre/mk2015s/event/mk-klausur/))<br/>
+**Ort**: [Daimler-Hörsaal](https://www.kit.edu/campusplan/) (Geb. 10.21)<br/>
 **Punkte**: 60<br/>
 **Punkteverteilung**: 6 Aufgaben mit 9-13 Punkten<br/>
 **Bestehensgrenze**: ?<br/>

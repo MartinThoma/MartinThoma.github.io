@@ -68,7 +68,7 @@ A **distinguished engineer** is recognized by their company as being extremely c
 
 **Fellow Engineers** take it up a notch. They are typically worldwide famous. Those are people who have Wikipedia pages and are recognized for their public contributions. Examples are:
 
-* Jeff Dean ([Wikipedia](https://en.wikipedia.org/wiki/Jeff_Dean), [Google Fellow](https://research.google/people/jeff/)): Leads Google AI, played an important role in [MapReduce](https://en.wikipedia.org/wiki/MapReduce), was part of designing and implementing [BigTable](https://en.wikipedia.org/wiki/Bigtable) and [LevelDB](https://en.wikipedia.org/wiki/LevelDB).
+* Jeff Dean ([Wikipedia](https://en.wikipedia.org/wiki/Jeff_Dean), [Google Fellow](https://web.archive.org/web/20211129044717/https://research.google/people/jeff/)): Leads Google AI, played an important role in [MapReduce](https://en.wikipedia.org/wiki/MapReduce), was part of designing and implementing [BigTable](https://en.wikipedia.org/wiki/Bigtable) and [LevelDB](https://en.wikipedia.org/wiki/LevelDB).
 * Jim Gray ([Wikipedia](https://en.wikipedia.org/wiki/Jim_Gray_%28computer_scientist%29), [Microsoft Fellow](https://www.microsoft.com/en-us/research/people/gray/)): Manager of the Bay Area Research Center, defined the transaction properties that became known as [ACID](https://en.wikipedia.org/wiki/ACID), received the Turing Award in 1998 for contributions to database and transaction processing
 * Don Norman ([Wikipedia](https://en.wikipedia.org/wiki/Don_Norman), Apple Fellow): Director of The Design Lab, author of [The Design of Everyday Things](https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things), Professor Emeritus of Cognitive Science at the University of California
 

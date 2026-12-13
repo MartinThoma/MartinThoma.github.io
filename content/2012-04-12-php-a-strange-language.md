@@ -1,8 +1,8 @@
 ---
 layout: post
-lang: en
 title: PHP: A strange language
 slug: php-a-strange-language
+lang: en
 author: Martin Thoma
 date: 2012-04-12 16:24:32.000000000 +02:00
 category: Code
@@ -254,5 +254,5 @@ Add `?=PHPE9568F34-D428-11d2-A769-00AA001ACF42` to any PHP script and take a loo
 <ul>
   <li><a href="http://phpsadness.com/">phpsadness.com</a></li>
   <li><a href="http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/">PHP: a fractal of bad design</a> (thanks to <a href="http://www.knallisworld.de/blog/2012/04/11/herrlicher-php-rant/">knallisworld.de</a>)</li>
-  <li><a href="http://www.phpwtf.org/">phpwtf.org</a></li>
+  <li><a href="https://web.archive.org/web/20120414020701/http://www.phpwtf.org/">phpwtf.org</a></li>
 </ul>

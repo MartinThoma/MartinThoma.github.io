@@ -10,13 +10,12 @@ tags: AI, NLP
 featured_image: logos/ai.png
 summary: Why Jordan Peterson is wrong about ChatGPT
 medium_url: https://medium.com/@martinthoma/7-ways-chatgpt-falls-short-in-question-answering-f7cf809e9d12
-status: draft
 ---
 <figure class="ai-generated">
     <a href="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-1.jpg"><img src="../images/2022/12/7-ways-chatgpt-falls-short-in-question-answering-1.jpg" alt="A robot sitting at a table next to a layered cake, with the overlay text “ChatGPT Failures”" width="800" height="800"></a>
 </figure>
 
-I’ve just watched a clip of [Jordan Peterson talking about ChatGPT](https://www.youtube.com/watch?v=V-hB-4fnqtM). While [I’m very impressed by ChatGPT](../chatgpt-the-new-ai-tool-everybody-is-talking-about/) as well, I’m certain he is completely wrong with his assessment of the current and future capabilities of ChatGPT.
+I’ve just watched a clip of Jordan Peterson talking about ChatGPT. While [I’m very impressed by ChatGPT](../chatgpt-the-new-ai-tool-everybody-is-talking-about/) as well, I’m certain he is completely wrong with his assessment of the current and future capabilities of ChatGPT.
 
 It’s hard to estimate what we will be able to do in the future, but let me show you some things that ChatGPT **cannot** do right now.
 

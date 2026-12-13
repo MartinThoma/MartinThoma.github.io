@@ -100,16 +100,16 @@ case?
         * [log4J](http://en.wikipedia.org/wiki/Log4j) and [log4J 2](http://logging.apache.org/log4j/2.x/) for logging,
         * [Apache JMeter](https://en.wikipedia.org/wiki/Apache_JMeter) for load
           testing
-        * [Jersey](https://jersey.java.net/) for RESTful Web services,
+        * [Jersey](https://web.archive.org/web/20150630162623/https://jersey.java.net/) for RESTful Web services,
         * [Apache Tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat) / [WildFly](https://en.wikipedia.org/wiki/WildFly) (former JBoss): application server / web server / servlet container
-        * [Grizzly](https://grizzly.java.net/) / [Jetty](https://en.wikipedia.org/wiki/Jetty_(web_server)): Web server
+        * [Grizzly](https://web.archive.org/web/20150515223413/https://grizzly.java.net/) / [Jetty](https://en.wikipedia.org/wiki/Jetty_(web_server)): Web server
         * [FindBugs](http://findbugs.sourceforge.net/),
           [SonarQube](https://en.wikipedia.org/wiki/SonarQube) for code quality
           / static code analysis
         * [Hibernate](https://en.wikipedia.org/wiki/Hibernate_(Java)) for ORM,
         * [OSGi](https://en.wikipedia.org/wiki/OSGi#Architecture):
           [Apache Felix](https://en.wikipedia.org/wiki/Apache_Felix) /
-          [Equinox](https://en.wikipedia.org/wiki/Equinox_(OSGi)) - see [10min clip](https://www.youtube.com/watch?v=3Ut_3u4aVZQ) for a high-level explanation of OSGi,
+          [Equinox](https://en.wikipedia.org/wiki/Equinox_(OSGi))
         * Frameworks like [Spring](https://en.wikipedia.org/wiki/Spring_Framework),
           [JSF](https://en.wikipedia.org/wiki/JavaServer_Faces),
           [JSP](http://en.wikipedia.org/wiki/JavaServer_Pages),
@@ -127,7 +127,7 @@ That was what we have on the positive side. What is not so good about Java?
   the code a mess.
 * Tools are hard to get to work.
 * Unnecessary super-abstract constructs used for eventually never happening
-  future extensions (see [Geek-and-poke.com](http://geek-and-poke.com/geekandpoke/2014/1/2/games-for-the-real-geeks-part-2)).
+  future extensions (see [Geek-and-poke.com](https://web.archive.org/web/20150625213743/http://geek-and-poke.com/geekandpoke/2014/1/2/games-for-the-real-geeks-part-2)).
 * A bit more secure than C/C++ as you cannot access out-of-bound arrays, you
   don't have pointers. So buffer overflows are almost impossible in Java (see [SO](http://stackoverflow.com/a/479738/562769) for more details). However, you buy this security with much
   less easy syntax and you don't get as much security as would be possible with
@@ -174,8 +174,8 @@ What is still to say?
 * Node is FAST and scalable! (see [Performance Comparison Between Node.js and Java EE](http://java.dzone.com/articles/performance-comparison-between))
 * JavaScript is very insecure. Even simple syntax errors will only get revealed
   when they are actually executed. So unit testing is very important.
-* Node.js is used by LinkedIn, Yahoo!, Uber, PayPal ([source](https://nodejs.org/industry/))
-* There are quite a few people moving from Node.js to Go ([1](http://thenewstack.io/from-node-js-to-go-why-one-startup-made-the-switch/), [2](http://bowery.io/posts/Nodejs-to-Golang-Bowery/), [3](http://zef.me/blog/6191/the-march-towards-go), [4](https://medium.com/code-adventures/farewell-node-js-4ba9e7f3e52b))
+* Node.js is used by LinkedIn, Yahoo!, Uber, PayPal ([source](https://web.archive.org/web/20150510171240/https://nodejs.org/industry/))
+* There are quite a few people moving from Node.js to Go ([1](http://thenewstack.io/from-node-js-to-go-why-one-startup-made-the-switch/), [2](https://web.archive.org/web/20150709211426/http://bowery.io/posts/Nodejs-to-Golang-Bowery/), [3](https://web.archive.org/web/20150514101927/http://zef.me/blog/6191/the-march-towards-go), [4](https://medium.com/code-adventures/farewell-node-js-4ba9e7f3e52b))
 
 See also:
 
@@ -203,7 +203,7 @@ statically-typed, compiled language developed by Google. It first appeared in
 
 See also:
 
-* [Gin Gonic May Be 40x Faster Than Martini, But It Is Not Better](https://www.dougcodes.com/go-lang/gin-gonic-may-be-40x-faster-than-martini-but-it-is-not-better)
+* [Gin Gonic May Be 40x Faster Than Martini, But It Is Not Better](https://web.archive.org/web/20190923132340/https://www.dougcodes.com/go-lang/gin-gonic-may-be-40x-faster-than-martini-but-it-is-not-better)
 * [Go vs Node.js for servers](https://www.reddit.com/r/golang/comments/1ye3z6/go_vs_nodejs_for_servers/)
 
 
@@ -271,7 +271,7 @@ that in mind.
 * Some Python people switch to Go ([1](https://lincolnloop.com/blog/djangonaut-building-webapp-go-gorilla/), [2](http://blog.disqus.com/post/51155103801/trying-out-this-go-thing))
 * Many tutorials and often very good documentation:
     * [Flask](http://flask.pocoo.org/)
-    * [djangobook.com](http://www.djangobook.com/en/2.0/index.html) and [docs.djangoproject.com](https://docs.djangoproject.com/en/dev/intro/tutorial01/)
+    * [djangobook.com](https://web.archive.org/web/20150801073623/http://www.djangobook.com/en/2.0/index.html) and [docs.djangoproject.com](https://docs.djangoproject.com/en/dev/intro/tutorial01/)
     * [fullstackpython.com](http://www.fullstackpython.com/)
 * Flask and Django work with PyPy ([source](http://pypy.org/compat.html)). That
   might make them much faster.
@@ -296,7 +296,7 @@ which first appeared in 1995. It is dynamically typed.
   are really bad with PHP - see also
   [PHP: a fractal of bad design](http://eev.ee/blog/2012/04/09/php-a-fractal-of-bad-design/)
 * The ecosystem is ok:
-    * [PHPCI](https://www.phptesting.org/) for continuous integration.
+    * [PHPCI](https://web.archive.org/web/20150511071557/https://www.phptesting.org/) for continuous integration.
     * [Zend Framework](https://en.wikipedia.org/wiki/Zend_Framework) / [Symfony](https://en.wikipedia.org/wiki/Symfony)
     * Smaller frameworks like [CakePHP](http://cakephp.org/) and [Code Igniter](http://www.codeigniter.com/)
     * [Drupal](https://en.wikipedia.org/wiki/Drupal) / [Joomla](https://en.wikipedia.org/wiki/Joomla) / [TYPO3](https://en.wikipedia.org/wiki/TYPO3) / [WordPress](https://en.wikipedia.org/wiki/WordPress)
@@ -323,7 +323,7 @@ differences to PHP are:
 
 * Function arguments and return values can be annotated with types.
 * Hack does not support some language features which are supported by PHP
-  ([source](http://docs.hhvm.com/manual/en/hack.unsupported.php)). Which is
+  ([source](https://web.archive.org/web/20150512204523/http://docs.hhvm.com/manual/en/hack.unsupported.php)). Which is
   good. For example, goto, variable variables, string incrementing, ...
 
 
@@ -352,7 +352,7 @@ Source: [news.ycombinator.com](https://news.ycombinator.com/item?id=7809791)
 See:
 
 * [arewewebyet.com](http://arewewebyet.com/)
-* [Rust Web Frameworks](http://stackoverflow.com/a/23577767/562769)
+* [Rust Web Frameworks](https://web.archive.org/web/20151109113124/http://stackoverflow.com/questions/17696798/rust-web-frameworks#23577767)
 
 
 ## Others

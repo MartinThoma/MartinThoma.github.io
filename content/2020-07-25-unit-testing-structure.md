@@ -61,7 +61,7 @@ You will see the name of this function when the test fails. Which name will help
 
 <figure>
     <a href="../images/2020/07/geek-and-poke-tdd.jpg"><img src="../images/2020/07/geek-and-poke-tdd.jpg" alt="Comic by Oliver Widder on geek-and-poke.com" width="512" height="742"></a>
-    <figcaption>Comic by Oliver Widder on <a href="http://geek-and-poke.com/geekandpoke/2013/7/28/tdd">geek-and-poke.com</a></figcaption>
+    <figcaption>Comic by Oliver Widder on <a href="https://web.archive.org/web/20200225195628/http://geek-and-poke.com/geekandpoke/2013/7/28/tdd">geek-and-poke.com</a></figcaption>
 </figure>
 
 
@@ -199,7 +199,7 @@ If you want real examples, have a look at my tutorial [how to test Flask Applica
 
 <figure>
     <a href="../images/2020/07/geek-and-poke-good-coders.jpg"><img src="../images/2020/07/geek-and-poke-good-coders.jpg" alt="Comic by Oliver Widder from geek-and-poke.com" width="512" height="724" loading="lazy"></a>
-    <figcaption>Comic by Oliver Widder from <a href="http://geek-and-poke.com/geekandpoke/2011/7/24/good-coders.html">geek-and-poke.com</a></figcaption>
+    <figcaption>Comic by Oliver Widder from <a href="https://web.archive.org/web/20191112125845/http://geek-and-poke.com/geekandpoke/2011/7/24/good-coders.html">geek-and-poke.com</a></figcaption>
 </figure>
 
 ## Parametrizing test functions

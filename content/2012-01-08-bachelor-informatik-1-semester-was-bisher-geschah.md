@@ -142,7 +142,7 @@ Nur Grundlagen in Java:
 <ul>
   <li><a href="http://de.wikipedia.org/wiki/Objekt_(Programmierung)">Objekt</a></li>
   <li><a href="http://de.wikipedia.org/wiki/Klasse_(Programmierung)">Klasse</a></li>
-  <li><a href="http://de.wikipedia.org/wiki/Instanz_(Informatik)">Instanz</a></li>
+  <li><a href="https://de.wikipedia.org/wiki/Objekt_(Programmierung)#Objektorientierte_Programmierung">Instanz</a></li>
   <li><a href="http://de.wikipedia.org/wiki/Methode_(Programmierung)">Methode</a></li>
   <li><a href="http://de.wikipedia.org/wiki/Zugriffsfunktion">Getter und Setter</a></li>
   <li><a href="http://de.wikipedia.org/wiki/Rekursion">Rekursion</a></li>

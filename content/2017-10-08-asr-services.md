@@ -299,7 +299,7 @@ Starting at the [start page](https://azure.microsoft.com/de-de/services/cognitiv
 I first had to [create an Azure account](https://portal.azure.com). You
 will need a credit card (pre-paid credit cards are not accepted).
 
-Microsoft knows the following 10 languages for conversation mode ([source](https://docs.microsoft.com/en-us/azure/cognitive-services/speech/api-reference-rest/bingvoicerecognition)):
+Microsoft knows the following 10 languages for conversation mode:
 
 <table class="table">
 <thead>
@@ -494,7 +494,7 @@ r.recognize_google_cloud(
 ### IBM
 
 IBM has a speech recognition service, see [starting page](https://www.ibm.com/watson/services/speech-to-text/).
-But looking at [this page](https://speech-to-text-demo.mybluemix.net), it seems
+But looking at [this page](https://web.archive.org/web/20170916012040/https://speech-to-text-demo.mybluemix.net/), it seems
 as if it only supports
 
 * Arabic

@@ -57,7 +57,7 @@ Java is used in the economy for <strong>simple, but huge tasks</strong>. It is <
 
 Here are some examples for programs written in Java:
 <ul>
-	<li>Mars Rovers (<a href="http://java.sys-con.com/node/39220">source</a>)</li>
+	<li>Mars Rovers (<a href="https://web.archive.org/web/20121126182252/http://java.sys-con.com/node/39220">source</a>)</li>
 	<li>BitTorrent client <a href="http://en.wikipedia.org/wiki/Vuze">Vuze</a></li>
 	<li>Sites that have URLs like "*.do", "*.jsp" and "...servlet..." are most likely written in Java.</li>
 	<li>Games:
@@ -72,25 +72,25 @@ C++ is easy to write and blazing-fast. See <a href="../matrix-multiplication-pyt
 
 Some projects done in C++ are:
 <ul>
-	<li>NASA flight software: 300k LOC (<a href="http://trs-new.jpl.nasa.gov/dspace/bitstream/2014/37499/1/05-0539.pdf">source</a>)</li>
+	<li>NASA flight software: 300k LOC (<a href="https://web.archive.org/web/20100528134755/http://trs-new.jpl.nasa.gov/dspace/bitstream/2014/37499/1/05-0539.pdf">source</a>)</li>
 	<li><a href="http://en.wikipedia.org/wiki/Google_Chrome">Chrome</a>, <a href="http://en.wikipedia.org/wiki/Firefox">Firefox</a></li>
 	<li>Games:
 <ul>
 	<li><a href="http://en.wikipedia.org/wiki/Cube_2:_Sauerbraten">Cube 2: Sauerbraten</a></li>
 	<li><a href="http://en.wikipedia.org/wiki/UFO:_Alien_Invasion">UFO: Alien Invasion</a></li>
 	<li><a href="http://en.wikipedia.org/wiki/The_Battle_for_Wesnoth">The Battle for Wesnoth</a></li>
-	<li><a href="http://www.openclonk.org/">OpenClonk</a> (<a href="http://hg.openclonk.org/openclonk/">Repository</a>)</li>
+	<li><a href="http://www.openclonk.org/">OpenClonk</a> (<a href="https://web.archive.org/web/20121027061345/http://hg.openclonk.org/openclonk/">Repository</a>)</li>
 	<li><a href="http://www.openlierox.net/">OpenLierox</a> (<a href="https://github.com/albertz/openlierox">Repository</a>)</li>
 	<li><a href="http://secretmaryo.org/">Secret Maryo Chronicles</a> (<a href="https://github.com/FluXy/SMC">Repository</a>)</li>
 </ul>
 </li>
 </ul>
 <h2>C</h2>
-See <a href="http://programmers.stackexchange.com/questions/103897/is-the-c-programming-language-still-used">Is C still used?</a> and a <a href="http://thread.gmane.org/gmane.comp.version-control.git/57643/focus=57918">comment from Linus Torvalds</a>.
+See <a href="http://programmers.stackexchange.com/questions/103897/is-the-c-programming-language-still-used">Is C still used?</a> and a <a href="https://lore.kernel.org/git/alpine.LFD.0.999.0709061839510.5626@evo.linux-foundation.org/">comment from Linus Torvalds</a>.
 
 Programs done with C:
 <ul>
-	<li><a href="http://jonls.dk/freeserf/">Freeserf</a> (<a href="https://github.com/jonls/freeserf">Repository</a>)</li>
+	<li><a href="https://web.archive.org/web/20121026074002/http://jonls.dk/freeserf/">Freeserf</a> (<a href="https://github.com/jonls/freeserf">Repository</a>)</li>
 </ul>
 <h2>See also</h2>
 <ul>

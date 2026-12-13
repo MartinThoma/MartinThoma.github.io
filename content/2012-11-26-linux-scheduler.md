@@ -25,7 +25,7 @@ Wie in der Vorlesung vermutet wurde, kann man den Scheduler natürlich konfiguri
 
 schreiben. Die Änderungen werden instantan wirksam. (Und spätestens zum nächsten Reboot wieder zurückgesetzt, man kann also nicht viel kaputt machen.)  Permanente Änderungen kann man in <code>/etc/sysctl.conf</code> schreiben. (Habe ich noch nicht probiert.)
 
-Ich habe ein kleines Programm geschrieben, das sehr viele Subprozesse erzeugt, die alle sinnlose Rechnungen auf der CPU ausführen und zwischendurch in regelmäßigen Intervallen eine (eigentlich zwei) Zellen auf dem Terminal umfärben.  Man kann anhand dessen, wie sich das Muster ändert, schön sehen, wie oft ein einzelner Prozess an die Reihe kommt, und wie lange er es bleibt, wenn er es einmal ist.  Das Programm kann von <a href="http://klammler.eu/data/computer-science/kit/os/blink-1.0.tar.gz">meiner Website</a> heruntergeladen werden.  In dem Archiv ist auch ein kleines Shell-Skript, <code>sched-tune.sh</code>, mit dem man die wichtigsten Parameter ändern kann.  Die README Datei in dem Archiv erklärt genauer, wie man das Programm benutzen kann.
+Ich habe ein kleines Programm geschrieben, das sehr viele Subprozesse erzeugt, die alle sinnlose Rechnungen auf der CPU ausführen und zwischendurch in regelmäßigen Intervallen eine (eigentlich zwei) Zellen auf dem Terminal umfärben.  Man kann anhand dessen, wie sich das Muster ändert, schön sehen, wie oft ein einzelner Prozess an die Reihe kommt, und wie lange er es bleibt, wenn er es einmal ist.  Das Programm kann von <a href="https://web.archive.org/web/20201230084340/http://klammler.eu/data/computer-science/kit/os/blink-1.0.tar.gz">meiner Website</a> heruntergeladen werden.  In dem Archiv ist auch ein kleines Shell-Skript, <code>sched-tune.sh</code>, mit dem man die wichtigsten Parameter ändern kann.  Die README Datei in dem Archiv erklärt genauer, wie man das Programm benutzen kann.
 
 Da der Bildschirm beim Ausführen des Programms (gewollt) stark flackert, muss ich Epileptikern und anderen empfindlichen Personen unter Umständen leider davon abraten.
 
@@ -44,5 +44,5 @@ Ich habe mal ein Video von Moritz' Programm gemacht:
 
 [^1]: &bdquo;[O(1) Scheduler](http://en.wikipedia.org/wiki/O%281%29_scheduler)&ldquo; in: Wikipedia, the free encyclopedia.  Abgerufen am 13.&nbsp;November 2012.
 [^2]: &bdquo;[Completely Fair Scheduler](http://en.wikipedia.org/wiki/Completely_Fair_Scheduler)&ldquo; in: Wikipedia, the free encyclopedia. Abgerufen am 13. November 2012.
-[^3]: Ingo Moln&aacute;r, &bdquo;[This is the CFS scheduler](http://people.redhat.com/mingo/cfs-scheduler/sched-design-CFS.txt)&ldquo;.  Abgerufen am 13. November 2012.
-[^4]: Daniel P. Bovet und Marco Cesati, &bdquo;[Understanding the Linux Kernel](http://oreilly.com/catalog/linuxkernel/chapter/ch10.html)&ldquo;. O'Reilly, 2000, abgerufen am 13. November 2012.
+[^3]: Ingo Moln&aacute;r, &bdquo;[This is the CFS scheduler](https://web.archive.org/web/20121014235257/http://people.redhat.com/mingo/cfs-scheduler/sched-design-CFS.txt)&ldquo;.  Abgerufen am 13. November 2012.
+[^4]: Daniel P. Bovet und Marco Cesati, &bdquo;[Understanding the Linux Kernel](https://web.archive.org/web/20121031121405/http://oreilly.com/catalog/linuxkernel/chapter/ch10.html)&ldquo;. O'Reilly, 2000, abgerufen am 13. November 2012.

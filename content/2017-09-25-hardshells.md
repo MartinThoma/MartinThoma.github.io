@@ -175,7 +175,7 @@ TODO: image
     </thead>
     <tbody>
     <tr>
-        <td>Haglöfs <a href="https://www.bergfreunde.de/hagloefs-spitz-jacket-hardshelljacke/">Spitz Jacket</a></td>
+        <td>Haglöfs <a href="https://web.archive.org/web/20190919081751/https://www.bergfreunde.de/hagloefs-spitz-jacket-hardshelljacke/">Spitz Jacket</a></td>
         <td>467 EUR</td>
         <td>3</td>
         <td>28&#8239;000&nbsp;mm</td>
@@ -188,7 +188,7 @@ TODO: image
         <td>40D</td>
     </tr>
     <tr>
-        <td>Haglöfs <a href="https://www.bergfreunde.de/hagloefs-astral-jacket-hardshelljacke/">Astral Jacket</a></td>
+        <td>Haglöfs <a href="https://web.archive.org/web/20191121155324/https://www.bergfreunde.de/hagloefs-astral-jacket-hardshelljacke/">Astral Jacket</a></td>
         <td>290 EUR</td>
         <td>2</td>
         <td>28&#8239;000&nbsp;mm</td>
@@ -214,7 +214,7 @@ TODO: image
         <td>40D ripstop; 114 g/m²/141g/m²; introduced in 2016</td>
     </tr>
     <tr>
-        <td>Haglöfs <a href="https://www.bergfreunde.de/hagloefs-eco-proof-jacket-hardshelljacke/">Eco Proof Jacket</a></td>
+        <td>Haglöfs <a href="https://web.archive.org/web/20190916061636/https://www.bergfreunde.de/hagloefs-eco-proof-jacket-hardshelljacke/">Eco Proof Jacket</a></td>
         <td>300 EUR</td>
         <td>?</td>
         <td>?</td>
@@ -378,12 +378,12 @@ More:
 
 Haglöfs:
 
-* [HAGLÖFS - L.I.M](https://www.bergfreunde.de/hagloefs-lim-jacket-hardshelljacke/): 225 EUR; <span style="color:red;">20D</span>; RET < 4 ([long review](https://www.bergreif.de/2016/02/22/outdoorjacken-test-hagloefs-lim-iii-gore-tex-paclite/))
-* [SCHÖFFEL - Easy M II](https://www.bergfreunde.de/schoeffel-easy-m-ii-hardshelljacke/): 108 EUR;  10&thinsp;000 mm; 550g
+* [HAGLÖFS - L.I.M](https://web.archive.org/web/20190915221120/https://www.bergfreunde.de/hagloefs-lim-jacket-hardshelljacke/): 225 EUR; <span style="color:red;">20D</span>; RET < 4 ([long review](https://www.bergreif.de/2016/02/22/outdoorjacken-test-hagloefs-lim-iii-gore-tex-paclite/))
+* SCHÖFFEL - Easy M II: 108 EUR;  10&thinsp;000 mm; 550g
 
 Fjällräven: The Keb-collection seems to be older; Bergtagen is the new collection.
 
-* [Bergtagen Eco-Shell Jacket](https://www.bergfreunde.de/fjaellraeven-bergtagen-eco-shell-jacket-hardshelljacke/): 463 EUR; 550g; 3 layers; 30&thinsp;000 mm; 26&thinsp;000 g/m²/24h
+* Bergtagen Eco-Shell Jacket: 463 EUR; 550g; 3 layers; 30&thinsp;000 mm; 26&thinsp;000 g/m²/24h
 
 I finally bought the Keb Eco Shell Jacket on 2018-12-18.
 
@@ -396,8 +396,8 @@ I finally bought the Keb Eco Shell Jacket on 2018-12-18.
 ## See also
 
 * Stiftung Warentest: [Imprägnier­mittel für Textil und Leder](https://www.test.de/Impraegniermittel-fuer-Textil-und-Leder-Jedes-zweite-ist-gut-4899882-0/)
-* [What Does 2, 2.5 And 3 Layer Construction In A Rain Jacket Mean?](https://coolhikinggear.com/what-does-2-2-5-and-3-layer-construction-in-a-rain-jacket-mean)
-* [Wetterschutz für unterwegs: Hardshell-Test 2017](http://www.outdoor-magazin.com/test/jacken/preiswerte-hardshelljacken-2017.1684440.3.htm)
+* [What Does 2, 2.5 And 3 Layer Construction In A Rain Jacket Mean?](https://web.archive.org/web/20160524010610/http://coolhikinggear.com/what-does-2-2-5-and-3-layer-construction-in-a-rain-jacket-mean)
+* [Wetterschutz für unterwegs: Hardshell-Test 2017](https://web.archive.org/web/20171005035102/http://www.outdoor-magazin.com/test/jacken/preiswerte-hardshelljacken-2017.1684440.3.htm)
 * [How to Choose the Best Hardshell Jacket](https://www.outdoorgearlab.com/topics/clothing-mens/best-hardshell-jacket/buying-advice)
 * [GORE-TEX Wash Tutorial](https://www.youtube.com/watch?v=I4N6ZuKTZ_c): Wash it often!
 * [Regenjacke & Regenhose waschen](http://www.scandics.de/regenjacke-tipps-beratung/regenjacke-waschen/)

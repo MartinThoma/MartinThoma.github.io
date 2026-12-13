@@ -113,7 +113,7 @@ a couple of times:
         <td>17</td>
         <td><a href="https://www.reddit.com/r/dataisbeautiful/comments/9qjr5p/oc_we_just_broke_up_after_1_year_and_it_hurts_our/">1 year WhatsApp history</a></td>
         <td>* Word cloud</td>
-        <td><a href="https://anteateranalytics.com/whatsapp">Website</a></td>
+        <td><a href="https://web.archive.org/web/20201109043115/https://www.anteateranalytics.com/whatsapp">Website</a></td>
     </tr>
     <tr>
         <td>43</td>

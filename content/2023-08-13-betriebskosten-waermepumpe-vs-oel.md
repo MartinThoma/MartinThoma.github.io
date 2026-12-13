@@ -50,7 +50,7 @@ Das sind dann 1270,2 kWh/Jahr. Bei Heizöl sind das 130L/Jahr.
 ## Betriebskosten Ölheizung
 
 Heizöl liefert ca. 9,8 kWh/L. Nehmen wir mal eine optimale [Öl-Brennwertheizung](https://de.wikipedia.org/wiki/Brennwertkessel)
-mit 100% Effizienz an ([ein paar Zahlen](https://www.energie-fachberater.de/expertenrat/expertenrat-wirkungsgrad-oelheizung-1414418105.php)).
+mit 100% Effizienz an ([ein paar Zahlen](https://web.archive.org/web/20230608082603/https://www.energie-fachberater.de/expertenrat/expertenrat-wirkungsgrad-oelheizung-1414418105.php)).
 
 Preis pro kWh Wärme = Preis Heizöl / 9,8
 
@@ -63,7 +63,7 @@ Zahlen sind also sehr zugunsten der Ölheizung.
 Nehmen wir auch an, dass wir eine Wärmepumpe mit einem <abbr title="Seasonal
 Coefficient of Performance">SCOP</abbr> von 4 haben. Das bedeutet, für jede kWh
 an Strom, die wir in die Heizung stecken, erhalten wir im Jahresschnitt 4&nbsp;kWh
-Wärme. Davon stammen 3&nbsp;kWh aus der Umgebung. Lambda-Wärmepumpen haben einen SCOP von 5,7 ([Quelle](https://lambda-wp.at/luft/)).
+Wärme. Davon stammen 3&nbsp;kWh aus der Umgebung. Lambda-Wärmepumpen haben einen SCOP von 5,7 ([Quelle](https://web.archive.org/web/20230603152550/https://lambda-wp.at/luft/)).
 
 Das bedeutet, die Betriebskosten sind:
 

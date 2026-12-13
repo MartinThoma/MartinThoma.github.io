@@ -42,7 +42,7 @@ choice of cluster centers.
   </tr>
 </table>
 
-Code is <a href="https://github.com/MartinThoma/algorithms/tree/master/k-nearest-neighbor">on GitHub</a>.
+Code is <a href="https://github.com/MartinThoma/algorithms/tree/master/clustering">on GitHub</a>.
 You may use it for free, but you should add a link to this article.
 
 <h2>See also</h2>
@@ -61,5 +61,4 @@ You may use it for free, but you should add a link to this article.
   <li><a href="http://en.wikipedia.org/wiki/Voronoi_diagram">Voronoi diagram</a></li>
   <li><a href="http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm">K-nearest neighbor</a></li>
   <li><a href="http://en.wikipedia.org/wiki/K-means_clustering">k-means clustering</a></li>
-  <li>Udacity: Introduction to A.I: <a href="https://www.youtube.com/watch?v=zaKjh2N8jN4">k-means</a></li>
 </ul>

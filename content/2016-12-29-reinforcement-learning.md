@@ -76,7 +76,7 @@ Other resources you might want to have a look at:
 
 * [Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/)
     * [Pong example](https://gist.github.com/karpathy/a4166c7fe253700972fcbc77e4ea32c5)
-* [Guest Post (Part I): Demystifying Deep Reinforcement Learning](https://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
+* [Guest Post (Part I): Demystifying Deep Reinforcement Learning](https://web.archive.org/web/20170117175004/https://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
 * [Human-level control through deep reinforcement learning](http://www.nature.com/nature/journal/v518/n7540/pdf/nature14236.pdf) by V. Mnih et al.
     * [Playing Atari with Deep Reinforcement Learning](http://arxiv.org/abs/1312.5602) on arXiv
 * [Deterministic Policy Gradient Algorithms](https://proceedings.mlr.press/v32/silver14.pdf)

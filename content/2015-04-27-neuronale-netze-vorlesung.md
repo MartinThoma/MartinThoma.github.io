@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, Machine Learning, Neural Networks, Reinforcement Learning, University, AI, KIT
 featured_image: logos/klausur.png
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Neuronale Netze&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="http://isl.anthropomatik.kit.edu/english/21_74.php">Herrn Prof. Dr. Alexander Waibel</a> im Sommersemester 2015 gehört.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Neuronale Netze&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://web.archive.org/web/20150404000229/http://isl.anthropomatik.kit.edu/english/21_74.php">Herrn Prof. Dr. Alexander Waibel</a> im Sommersemester 2015 gehört.</div>
 
 ## Behandelter Stoff
 
@@ -489,7 +489,7 @@ Fragen:
 
 Siehe auch:
 
-* [Demystifying Deep Reinforcement Learning](http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
+* [Demystifying Deep Reinforcement Learning](https://web.archive.org/web/20151227023823/http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
 
 
 ### V10: SOM
@@ -596,7 +596,7 @@ Slide name: `V11_2015-05-27_RBMs`
           <figcaption>Figure 4: Draft of an RBM. The learned parameters are red.</figcaption>
       </figure>
 
-      Es werden keine Verbindungen zwischen den Hidden Units erlaubt (daher das "restricted" - Quelle: <a href="https://youtu.be/IcOMKXAw5VA?t=5m42s">Hinton, 2015</a>).<br/>
+      Es werden keine Verbindungen zwischen den Hidden Units erlaubt (daher das "restricted" - Quelle: Hinton, 2015).<br/>
       <br/>
       Siehe <a href="https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf">A Practical Guide to Training Restricted Boltzmann Machines</a> von Hinton, 2010
       sowie <a href="https://www.youtube.com/watch?v=lekCh_i32iE">Inference in RBMs</a>.</dd>
@@ -809,7 +809,7 @@ Slide name: `V14_2015-06-10_DNN_CV .pdf`
     <dt><a href="https://en.wikipedia.org/wiki/Scale-invariant_feature_transform"><dfn>SIFT</dfn></a> (<dfn>Scale-invariant feature transform</dfn>)</dt>
     <dd>Unter SIFT versteht man bestimmte Features in der Bildverarbeitung,
         welche invariant unter Skalierung sind.</dd>
-    <dt><a href="https://en.wikipedia.org/wiki/Texton"><dfn>Texton</dfn></a> (siehe <a href="http://vcla.stat.ucla.edu/old/Chengen_Research/texton.htm">UCLA</a>)</dt>
+    <dt><a href="https://en.wikipedia.org/wiki/Texton"><dfn>Texton</dfn></a> (siehe <a href="https://web.archive.org/web/20150608015715/http://vcla.stat.ucla.edu/old/Chengen_Research/texton.htm">UCLA</a>)</dt>
     <dd>Unter einem Texton versteht man grundlegende, kleine Features eines
         Bildes. Diese bilden die kleinsten als unterschiedlich wahrnehmbaren
         Einheiten.</dd>
@@ -998,7 +998,7 @@ See also:
 **Genetic Approaches**
 
 * [NEAT](https://www.cs.ucf.edu/~kstanley/neat.html)
-* [HyperNEAT](http://eplex.cs.ucf.edu/hyperNEATpage/)
+* [HyperNEAT](https://web.archive.org/web/20150428225232/http://eplex.cs.ucf.edu/hyperNEATpage/)
 
 See also:
 
@@ -1075,7 +1075,7 @@ Neuronale Netze kann man durch folgende Kriterien miteinander vergleichen:
         <td style="text-align: center;">Yes</td>
         <td>Feed-Forward</td>
         <td>Unsupervised (competitive learning)</td>
-        <td>Visualisierung / Dimensionalitätsreduktion: Mapping of high-dimensional data on 2D; <abbr title="Content-Based Image Retrieval">CBIR</abbr>; <a href="https://www.youtube.com/watch?v=8tnxgfE6glI">TSP</a></td>
+        <td>Visualisierung / Dimensionalitätsreduktion: Mapping of high-dimensional data on 2D; <abbr title="Content-Based Image Retrieval">CBIR</abbr>; TSP</td>
     </tr>
     <tr>
         <th>Hopfield networks</th>
@@ -1125,7 +1125,7 @@ There are a couple of publications which deal with LR scheduling:
 
 * [Note on Learning Rate Schedules for Stochastic Optimization ](https://proceedings.neurips.cc/paper_files/paper/1990/hash/18d8042386b79e2c279fd162df0205c8-Abstract.html)
 * [No More Pesky Learning Rates](https://arxiv.org/pdf/1206.1106.pdf)
-* [Optimizing Gradient Descent](http://sebastianruder.com/optimizing-gradient-descent/)
+* [Optimizing Gradient Descent](https://web.archive.org/web/20160123013532/http://sebastianruder.com/optimizing-gradient-descent/)
 
 I'm not too sure, but I think <a href="#momentum">momentum</a> is not a
 learning rate scheduling algorithm.
@@ -1215,7 +1215,6 @@ Meiosis, Cascade Correlation, Optimal Brain Damage / Surgeon (vgl. <a href="http
 
 ## Material und Links
 
-* [NNPraktikum](https://github.com/thanhleha/NNPraktikum): Toolkit für die Übungsblätter
 * StackExchange
   * ✓ [What is the difference in Bayesian estimate and maximum likelihood estimate?](http://stats.stackexchange.com/q/74082/25741)
   * ✓ [Can k-means clustering get shells as clusters?](http://datascience.stackexchange.com/q/9172/8820)
@@ -1228,8 +1227,7 @@ Meiosis, Cascade Correlation, Optimal Brain Damage / Surgeon (vgl. <a href="http
   * [The cross-entropy error function in neural networks](http://datascience.stackexchange.com/q/9302/8820)
   * [What is the “dying ReLU” problem in neural networks?](http://datascience.stackexchange.com/q/5706/8820) and [How does rectilinear activation function solve the vanishing gradient problem in neural networks?](http://stats.stackexchange.com/q/176794/25741)
 * [Visualizing Optimization Algos](http://imgur.com/a/Hqolp) [2](http://imgur.com/s25RsOr) on imgur.com by [Alec Radford](https://www.reddit.com/r/MachineLearning/comments/2gopfa/visualizing_gradient_optimization_techniques/cklhott)
-* [Neural Network demo](http://phiresky.github.io/kogsys-demos/neural-network/)
-* [Skript von Marvin Ritter](https://github.com/Marvin182/NeuralNets)
+* [Skript von Marvin Ritter](https://web.archive.org/web/20180611145301/https://github.com/Marvin182/NeuralNets)
 * [Machine Learning 1](../machine-learning-1-course/) und [Machine Learning 2](../machine-learning-2-course/) am KIT
 * Coursera: [Neural Networks for Machine Learning](https://class.coursera.org/neuralnets-2012-001/lecture) by Geoffrey Hinton
 
@@ -1243,9 +1241,9 @@ Meiosis, Cascade Correlation, Optimal Brain Damage / Surgeon (vgl. <a href="http
 * [<a href="#ref-kri05-anchor" name="ref-kri05">Kri05</a>] D. Kriesel.
   [Neuronale Netze](http://www.dkriesel.com/_media/science/neuronalenetze-de-zeta2-2col-dkrieselcom.pdf). 2005.
 * [<a href="#ref-bod93-anchor" name="ref-bod93">Bod93</a>] U. Bodenhausen und A. Waibel.
-  [Tuning by doing: Flexibility through automatic structure optimization](http://isl.anthropomatik.kit.edu/cmu-kit/downloads/tuning_by_Doing_Flexibility_through_automatic_structure_optimization(1).pdf) in Third European Conference on Speech Communication and Technology, 1993.
+  [Tuning by doing: Flexibility through automatic structure optimization](https://web.archive.org/web/20190810210602/http://isl.anthropomatik.kit.edu/cmu-kit/downloads/tuning_by_Doing_Flexibility_through_automatic_structure_optimization(1).pdf) in Third European Conference on Speech Communication and Technology, 1993.
 * [<a href="#ref-haf92-anchor" name="ref-haf92">Haf92</a>] P. Haffner und A. Waibel.
-  [Multi-state time delay networks for continuous speech recognition](http://isl.anthropomatik.kit.edu/downloads/0135_Kopie_.pdf) in Advances in neural information processing systems, 1992.
+  [Multi-state time delay networks for continuous speech recognition](https://web.archive.org/web/20190810210612/http://isl.anthropomatik.kit.edu/downloads/0135_Kopie_.pdf) in Advances in neural information processing systems, 1992.
 * [<a href="#ref-ham90-anchor" name="ref-ham90">Ham90</a>] J. Hampshire and A. Waibel.
   A Novel Objective Function for Improved Phoneme Recognition Using Time Delay Neural Networks. IEEE Transactions on Neural Networks, 1990.
 

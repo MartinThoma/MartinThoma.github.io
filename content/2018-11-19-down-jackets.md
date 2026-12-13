@@ -89,7 +89,7 @@ self-pocketed into the arms.
         <td>Coreloft; goose down</td>
     </tr>
     <tr>
-        <td><a href="https://www.bergfreunde.de/hagloefs-essens-down-hood-daunenjacke/">Haglöfs Essens Down Hood</a></td>
+        <td><a href="https://web.archive.org/web/20191016141316/https://www.bergfreunde.de/hagloefs-essens-down-hood-daunenjacke/">Haglöfs Essens Down Hood</a></td>
         <td>203 EUR</td>
         <td>-</td>
         <td>-</td>
@@ -98,7 +98,7 @@ self-pocketed into the arms.
         <td>90/10 Down; 20D; 36 g/m²</td>
     </tr>
     <tr>
-        <td><a href="https://www.bergfreunde.de/montane-quattro-fusion-jacket-daunenjacke/">Montane - Quattro Fusion</a></td>
+        <td><a href="https://web.archive.org/web/20191023161108/https://www.bergfreunde.de/montane-quattro-fusion-jacket-daunenjacke/">Montane - Quattro Fusion</a></td>
         <td>270 EUR</td>
         <td>-</td>
         <td>-</td>
@@ -125,7 +125,7 @@ self-pocketed into the arms.
         <td>Down</td>
     </tr>
     <tr style="background-color: #c9f8c9;">
-        <td><a href="https://www.bergfreunde.de/mountain-hardwear-ghost-whisperer-down-jacket/">Mountain Hardwear - Ghost Whisperer</a></td>
+        <td><a href="https://web.archive.org/web/20160331182641/http://www.bergfreunde.de/mountain-hardwear-ghost-whisperer-down-jacket/">Mountain Hardwear - Ghost Whisperer</a></td>
         <td>300 EUR</td>
         <td>-</td>
         <td>-</td>
@@ -161,7 +161,7 @@ self-pocketed into the arms.
         <td>goose down; <a href="https://www.trailspace.com/gear/rab/neutrino-endurance-jacket/">Good review for cold</a></td>
     </tr>
     <tr>
-        <td><a href="https://www.bergfreunde.de/black-yak-bakosi-jacket-daunenjacke/">Black Yak - Bakosi Jacket</a></td>
+        <td><a href="https://web.archive.org/web/20190916224444/https://www.bergfreunde.de/black-yak-bakosi-jacket-daunenjacke/">Black Yak - Bakosi Jacket</a></td>
         <td>500 EUR</td>
         <td>-</td>
         <td>-</td>
@@ -170,7 +170,7 @@ self-pocketed into the arms.
         <td>Primaloft Gold, Goose Down; waterproof</td>
     </tr>
     <tr>
-        <td><a href="https://www.bergfreunde.de/black-diamond-forge-hoody-daunenjacke/">Black Diamond - Forge Hoody</a></td>
+        <td><a href="https://web.archive.org/web/20191117142801/https://www.bergfreunde.de/black-diamond-forge-hoody-daunenjacke/">Black Diamond - Forge Hoody</a></td>
         <td>180 EUR</td>
         <td>-</td>
         <td>-</td>
@@ -179,7 +179,7 @@ self-pocketed into the arms.
         <td>Down</td>
     </tr>
     <tr>
-        <td><a href="https://www.bergfreunde.de/jack-wolfskin-zenon-storm-daunenjacke/">Jack Wolfskin - Zenon Storm</a></td>
+        <td><a href="https://web.archive.org/web/20191117144958/https://www.bergfreunde.de/jack-wolfskin-zenon-storm-daunenjacke/">Jack Wolfskin - Zenon Storm</a></td>
         <td>160 EUR</td>
         <td>-</td>
         <td>-</td>
@@ -253,7 +253,7 @@ self-pocketed into the arms.
         <th>Filling</th>
     </tr>
     <tr>
-        <td>Haglöfs <a href="https://www.trekkinn.com/outdoor-mountain/haglofs-essens-mimic-hood/136143725/p"> Essens Mimic Hood</a> (<a href="https://www.bergfreunde.de/hagloefs-essens-mimic-hood-kunstfaserjacke/">2</a>)</td>
+        <td>Haglöfs <a href="https://www.trekkinn.com/outdoor-mountain/haglofs-essens-mimic-hood/136143725/p"> Essens Mimic Hood</a> (<a href="https://web.archive.org/web/20210123203802/https://www.bergfreunde.de/hagloefs-essens-mimic-hood-kunstfaserjacke/">2</a>)</td>
         <td>141 EUR</td>
         <td>285g (L)</td>
         <td>48 g/m²; 30D</td>
@@ -286,7 +286,7 @@ Notes for Arc'teryx:
 * AR is for All-Round
 * SV is for Severe Conditions
 * Fission SV
-* [ZETA AR](https://arcteryx.com/us/en/shop/mens/zeta-ar-jacket)
+* [ZETA AR](https://web.archive.org/web/20190314072042/https://arcteryx.com/us/en/shop/mens/zeta-ar-jacket)
 
 
 Notes for FJÄLLRÄVEN:
@@ -301,7 +301,7 @@ Comments ([source](https://www.reddit.com/r/Ultralight/comments/7tknq2/atom_lt_v
 
 ## See also
 
-* See [what down is suggested for](https://foxtrail.fjallraven.com/2017/11/03/down-vs-synthetic/)
+* See [what down is suggested for](https://web.archive.org/web/20181119105022/http://foxtrail.fjallraven.com/2017/11/03/down-vs-synthetic/)
 * [packliste-reise.de/…/beste-daunenjacke](https://www.packliste-reise.de/reise-equipment-test/beste-daunenjacke/)
-* [outdoor-magazin.com/…/daunenjacken-kunstfaserjack…](https://www.outdoor-magazin.com/test/jacken/daunenjacken-kunstfaserjacken-test-2017.1640170.3.htm)
+* [outdoor-magazin.com/…/daunenjacken-kunstfaserjack…](https://web.archive.org/web/20171027025828/http://www.outdoor-magazin.com/test/jacken/daunenjacken-kunstfaserjacken-test-2017.1640170.3.htm)
 * [bergfreunde.de/…/test-patagonia-micro-puff](https://www.bergfreunde.de/basislager/test-patagonia-micro-puff/)

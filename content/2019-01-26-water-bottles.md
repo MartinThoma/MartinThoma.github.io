@@ -87,6 +87,6 @@ Hence, I want a bottle with the following characteristics:
         <td>Metal</td>
         <td>1 L</td>
         <td>145 g</td>
-        <td><a href="https://www.youtube.com/watch?v=xHXdEj55BF4">rather not</a></td>
+        <td>rather not</td>
     </tr>
 </table>

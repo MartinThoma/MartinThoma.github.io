@@ -9,7 +9,7 @@ category: German posts
 tags: KIT, Java, Version Control, SWT I, Eclipse, University
 featured_image: 2012/04/eclipse-logo.png
 ---
-<div class="info">SWT I ist das Modul Softwaretechnik I am <a href="http://de.wikipedia.org/wiki/Karlsruher_Institut_f%C3%BCr_Technologie">KIT</a>. Dieser Blogpost richtet sich also vor allem an Studenten des KIT von Herrn <a href="http://www.ipd.uka.de/Tichy/people.php?id=15">Prof. Dr. Tichy</a>. Ich arbeite außerdem mit Ubuntu Linux. Die momentan aktuellste Version nennt sich Oneiric Ocelot und kann bei <a href="http://wiki.ubuntuusers.de/Downloads/Oneiric_Ocelot">UbuntuUsers</a> heruntergeladen werden. Das System könnte z.B. in <a href="http://wiki.ubuntuusers.de/VirtualBox">VirtualBox</a> installiert werden.</div>
+<div class="info">SWT I ist das Modul Softwaretechnik I am <a href="http://de.wikipedia.org/wiki/Karlsruher_Institut_f%C3%BCr_Technologie">KIT</a>. Dieser Blogpost richtet sich also vor allem an Studenten des KIT von Herrn <a href="https://web.archive.org/web/20120226014246/http://www.ipd.uka.de/Tichy/people.php?id=15">Prof. Dr. Tichy</a>. Ich arbeite außerdem mit Ubuntu Linux. Die momentan aktuellste Version nennt sich Oneiric Ocelot und kann bei <a href="https://web.archive.org/web/20120427234514/http://wiki.ubuntuusers.de/Downloads/Oneiric_Ocelot">UbuntuUsers</a> heruntergeladen werden. Das System könnte z.B. in <a href="http://wiki.ubuntuusers.de/VirtualBox">VirtualBox</a> installiert werden.</div>
 <a id="more"></a><a id="more-22911"></a>
 
 <h2>Installation</h2>
@@ -25,7 +25,7 @@ Dann werden etwa 276 MB an Archiven heruntergeladen und 662 MB an zusätzlichen 
 Siehe eclipse-cs.sourceforge.net mit <a href="http://eclipse-cs.sourceforge.net/downloads.html">detaillierten Installationsanweisungen</a>.
 
 <h2>Subversive</h2>
-Siehe eclipse.org: <a href="http://www.eclipse.org/subversive/downloads.php#indigo_stable">Download Subversive</a>.
+Siehe eclipse.org: <a href="https://web.archive.org/web/20120426224649/http://www.eclipse.org/subversive/downloads.php#indigo_stable">Download Subversive</a>.
 Diese Erklärung ist aber nicht so toll.
 
 Nach der Installation und dem Neustart von Eclipse muss man das "Subversive Connector Kit" auswählen. Kurz in der Konsole
@@ -64,7 +64,7 @@ Als erstes sollte man mal auf "Window" -> "Open Perspective" -> "Java" klicken.
 <ul>
   <li><a href="http://wiki.ubuntuusers.de/Downloads">Ubuntu Downloads</a></li>
   <li><a href="http://wiki.ubuntuusers.de/Java/Installation/Oracle_Java">Oracle Java - Manuelle Installation unter Ubuntu</a>.</li>
-  <li>Weitere UbuntuUsers Artikel: <a href="http://wiki.ubuntuusers.de/Eclipse">Eclipse</a>, <a href="http://wiki.ubuntuusers.de/Subversion">Subversion</a></li>
+  <li>Weitere UbuntuUsers Artikel: <a href="http://wiki.ubuntuusers.de/Eclipse">Eclipse</a>, <a href="https://web.archive.org/web/20120504011007/http://wiki.ubuntuusers.de/Subversion?">Subversion</a></li>
   <li><a href="../software-versioning-cheat-sheet/" title="Software Versioning Cheat Sheet">Software Versioning Cheat Sheet (Subversion / GIT)</a></li>
   <li>Wikipedia: <a href="http://de.wikipedia.org/wiki/Eclipse_(IDE)">Eclipse</a>, <a href="http://de.wikipedia.org/wiki/Apache_Subversion">Subversion</a></li>
   <li>Wiki Books: <a href="http://de.wikibooks.org/wiki/Java_Standard:_Erste_Schritte">Java Standard: Erste Schritte</a> (habe ich NICHT gelesen! Aber für unsere Physiker ist das eventuell hilfreich.)</li>

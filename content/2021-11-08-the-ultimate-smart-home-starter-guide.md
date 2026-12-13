@@ -247,7 +247,7 @@ Typically, the devices you can add are rather device categories. So you might se
     <figcaption>The Smart Life App has three big sections: (1) Home (2) Smart (3) Me. You can add devices under “Home”, add automations under “Smart”, and lookup / configure general settings under “Me”. Screenshots were taken by Martin Thoma.</figcaption>
 </figure>
 
-The [Lepro LampUX](https://play.google.com/store/apps/details?id=com.lampux.ledbrighter&hl=de&gl=US) App looks just like the Smart Life App — except that it has a tab for advertisement.
+The [Lepro LampUX](https://web.archive.org/web/20250723072532/https://play.google.com/store/apps/details?id=com.lampux.ledbrighter&hl=de&gl=US) App looks just like the Smart Life App — except that it has a tab for advertisement.
 
 [**Lidl Home**](https://play.google.com/store/apps/details?id=com.lidlhome.smart&hl=de&gl=US) is the app to control your Silvercrest devices. They have smart lights, motion and contact sensors, and a thermostat. In the app, I see 4 devices in the “Plug and Socket” category, 18 devices in the “Lighting” category, 2 Sensors, 1 Gateway, and 8 others.
 

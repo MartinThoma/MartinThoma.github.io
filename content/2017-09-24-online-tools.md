@@ -21,11 +21,11 @@ My colleagues at Netlight and Johannes helped me with some of them (thank you
 
 
 <dl>
-    <dt><a href="https://charcounter.com/en/">Charcounter</a> <span class="label label-default">Text</span></dt>
+    <dt><a href="https://web.archive.org/web/20171022071729/https://charcounter.com/en/">Charcounter</a> <span class="label label-default">Text</span></dt>
     <dd>Count how many characters a text has.</dd>
     <dt><a href="https://jsfiddle.net">JSfiddle</a> <span class="label label-default">JavaScript</span></dt>
     <dd>Make short examples of HTML+CSS+JS easy to share / execute</dd>
-    <dt><a href="https://www.regexpal.com">RegEx Pal</a></dt>
+    <dt><a href="https://web.archive.org/web/20171012111536/https://www.regexpal.com/">RegEx Pal</a></dt>
     <dd>Test regular expressions (I miss a possibility to store and share them).<br/>
         Alternatives: <a href="https://regex101.com/">regex101.com</a></dd>
     <dt><a href="https://gist.github.com/">Gist</a> <span class="label label-default">Sharing</span></dt>
@@ -33,7 +33,7 @@ My colleagues at Netlight and Johannes helped me with some of them (thank you
         Alternatives: <a href="https://pastebin.com">Pastebin</a></dd>
     <dt><a href="https://requestb.in/">requestb.in</a></dt>
     <dd>Test / inspect if your service sends the right requests.<br/>
-        Alternatives: <a href="http://httpbin.org/">httpbin.org</a>, <a href="https://hookbin.com">hookbin.com</a>, <a href="http://mockbin.org">mockbin.org</a><br/>
+        Alternatives: <a href="http://httpbin.org/">httpbin.org</a>, <a href="https://hookbin.com">hookbin.com</a>, <a href="https://web.archive.org/web/20170923134022/http://mockbin.org/">mockbin.org</a><br/>
         Reference: <a href="https://en.wikipedia.org/wiki/List_of_HTTP_status_codes">List of HTTP status codes</a></dd>
     <dt><a href="https://stackedit.io/">StackEdit.io</a></dt>
     <dd>Write Markdown (+ LaTeX).<br/>

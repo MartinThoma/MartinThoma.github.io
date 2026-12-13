@@ -15,6 +15,10 @@ medium_url: https://medium.com/@martinthoma/how-well-can-chatgpt-play-code-names
     <a href="../images/2023/08/how-well-can-chatgpt-play-code-names-1.jpg"><img src="../images/2023/08/how-well-can-chatgpt-play-code-names-1.jpg" alt="The Codenames board with 25 word cards, colored in red, blue, neutral and one black card (BOIL)" width="800" height="521"></a>
 </figure>
 
+---
+
+Prompt for the spymaster:
+
 You are playing the association game “Code Names”. The words are:
 
 * Blue: ski, star, fish, blind, tip, file, cotton, scarecrow
@@ -23,6 +27,20 @@ You are playing the association game “Code Names”. The words are:
 * neutral: angel, captain, bass, casino, day, goldilocks, field
 
 You are the red spy master. It’s your turn. Give a single word hint for your team.
+
+---
+
+Prompt for the team:
+
+You are playing the association game “Code Names”. The words are:
+
+angel, ski, captain, bass, bond, sound, park, boil, penny, bee, tokyo, walrus, casino, star, fish, blind, day, hospital, tip, goldilocks, field, scuba diver, file, cotton, scarecrow
+
+Your spymaster has given the hint: ...
+
+What is your first guess?
+
+---
 
 Red Spy master:
 

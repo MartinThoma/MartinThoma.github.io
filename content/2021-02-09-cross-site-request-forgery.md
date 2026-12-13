@@ -22,11 +22,11 @@ Similar to SQL Injections, you can defend perfectly against CSRFs if you know th
 
 * CSRF was #8 in OWASP Top-10 2013 and #5 in 2010.
 * 2008: Netflix was vulnerable to CSRF attacks ([source](https://seclists.org/fulldisclosure/2006/Oct/316))
-* 2016: AVM FritzBox was vulnerable to CSRF attacks ([source](https://www.zdnet.de/88256320/avms-fritzbox-router-mit-aelterer-firmware-von-sicherheitsluecke-betroffen/))
+* 2016: AVM FritzBox was vulnerable to CSRF attacks ([source](https://web.archive.org/web/20201128025644/https://www.zdnet.de/88256320/avms-fritzbox-router-mit-aelterer-firmware-von-sicherheitsluecke-betroffen/))
 * 2019: [www.cert-bund.de](http://www.cert-bund.de) was vulnerable to CSRF attacks ([source](https://www.golem.de/news/websicherheit-cert-bund-war-anfaellig-fuer-csrf-angriff-1910-144699.html), [source 2](https://www.cert-bund.de/freetextmessage/CB-I19-0001)). This is an organization of the German government which is related to IT security.
 * 2019: SupportAssist by Dell was vulnerable to CSRF attacks ([source](https://threatpost.com/dell-flaws-security-support-tool/144295/))
 * 2020: Austrian mobile internet providers (Drei, Yesss) were vulnerable to CSRF attacks ([source](https://www.heise.de/news/rC3-Massive-Schwachstellen-in-Apps-von-Mobilfunkanbietern-4986008.html))
-* 2020: Meetup.com was vulnerable to CSRF ([source](https://www.dev-insider.de/gefahr-im-gruppen-chat-von-meetup-a-957264/))
+* 2020: Meetup.com was vulnerable to CSRF ([source](https://web.archive.org/web/20210304154733/https://www.dev-insider.de/gefahr-im-gruppen-chat-von-meetup-a-957264/))
 
 ## How it works
 

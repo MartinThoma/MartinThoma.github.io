@@ -13,7 +13,7 @@ You can list all fonts that are known to ImageMagick by <code>identify -list fon
 
 <ul>
   <li><code>sudo updatedb</code></li>
-  <li>Download <a href="http://www.imagemagick.org/Usage/scripts/imagick_type_gen">imagick_type_gen</a></li>
+  <li>Download <a href="https://web.archive.org/web/20130303103006/http://www.imagemagick.org/Usage/scripts/imagick_type_gen">imagick_type_gen</a></li>
   <li>Execute it: <code>perl imagick_type_gen > types.xml</code></li>
   <li>Copy the result to the folder where it should be
   <ul>

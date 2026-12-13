@@ -160,7 +160,7 @@ Output:
 <ul>
 <li>ABC
 <ul>
-  <li><a href="http://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/abc/abc.pdf">ABC-environment Documentation</a></li>
+  <li><a href="https://web.archive.org/web/20110612032250/http://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/abc/abc.pdf">ABC-environment Documentation</a></li>
 </ul>
 </li>
 <li>LilyPond
@@ -173,5 +173,5 @@ Output:
 </ul>
 </li>
 <li><a href="http://tex.stackexchange.com/questions/19813/creating-a-custom-songbook-with-the-songs-package">Creating a custom songbook with the songs package</a></li>
-<li><a href="http://homepage2.nifty.com/tonomu/score/musixtex/musixtexe.html">MusiXTeX</a></li>
+<li><a href="https://ctan.org/pkg/musixtex">MusiXTeX</a></li>
 </ul>

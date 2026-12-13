@@ -200,14 +200,14 @@ Here are super short explanations of what the important terms mean:
 
 ## Nginx SSL options
 
-You can find options for nginx at [cipherli.st](https://cipherli.st/),
+You can find options for nginx at [cipherli.st](https://web.archive.org/web/20190625142142/https://cipherli.st/),
 [mozilla.github.io](https://mozilla.github.io/server-side-tls/ssl-config-generator/) as well as in [certbot](https://raw.githubusercontent.com/certbot/certbot/main/certbot/src/certbot/_internal/plugins/nginx/tls_configs/options-ssl-nginx.conf).
 
 <table>
     <tr>
         <th>Config</th>
         <th><a href="https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https">Miguel Grinberg</a></th>
-        <th><a href="https://cipherli.st/">cipherli.st</a></th>
+        <th><a href="https://web.archive.org/web/20190625142142/https://cipherli.st/">cipherli.st</a></th>
         <th><a href="https://raw.githubusercontent.com/certbot/certbot/main/certbot/src/certbot/_internal/plugins/nginx/tls_configs/options-ssl-nginx.conf">certbot</a></th>
         <th>Explanation</th>
     </tr>

@@ -22,21 +22,21 @@ problem, but using URL shorteners would be better.
 I'll describe some services in the following article.<a id="more"></a><a id="more-22501"></a>
 
 <h2>bitly</h2>
-Long URL: <a href="https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung">https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung</a> (66 characters)
-Short URL: <a href="http://bit.ly/HKEKD0">http://bit.ly/HKEKD0</a> (20 characters)
-Custom URL: <a href="http://bit.ly/SWT-List">http://bit.ly/SWT-List</a> (22 characters, but you need to sign up for free)
+Long URL: <a href="https://web.archive.org/web/20190917022129/https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung">https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung</a> (66 characters)
+Short URL: <code>http://bit.ly/HKEKD0</code> (20 characters)
+Custom URL: <code>http://bit.ly/SWT-List</code> (22 characters, but you need to sign up for free)
 
 Bitly does not re-use old links (<a href="https://bitly.com/pages/help#i_1_4">source</a>).
-You get additional information by adding a + sign at the end: <a href="http://bit.ly/HKEKD0+">http://bit.ly/HKEKD0+</a>, <a href="http://bit.ly/SWT-List+">http://bit.ly/SWT-List+</a>
+You get additional information by adding a + sign at the end: <code>http://bit.ly/HKEKD0+</code>, <a href="http://bit.ly/SWT-List+">http://bit.ly/SWT-List+</a>
 
 <h2>TinyURL</h2>
-Long URL: <a href="https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung">https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung</a> (66 characters)
-Short URL: <a href="http://tinyurl.com/87oscxb">http://tinyurl.com/87oscxb</a> (26 characters)
-Custom URL: <a href="http://tinyurl.com/SWT-List">http://tinyurl.com/SWT-List</a> (27 characters)
+Long URL: <a href="https://web.archive.org/web/20190917022129/https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung">https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung</a> (66 characters)
+Short URL: <code>http://tinyurl.com/87oscxb</code> (26 characters)
+Custom URL: <code>http://tinyurl.com/SWT-List</code> (27 characters)
 
 <h2>Goo.gl</h2>
-Long URL: <a href="https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung">https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung</a> (66 characters)
-Short URL: <a href="http://goo.gl/z5cp0">http://goo.gl/z5cp0</a> (19 characters)
+Long URL: <a href="https://web.archive.org/web/20190917022129/https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung">https://lists.ira.uni-karlsruhe.de/mailman/listinfo/swt1-vorlesung</a> (66 characters)
+Short URL: <code>http://goo.gl/z5cp0</code> (19 characters)
 Custom URL: Not possible
 
 This service is owned by Google.
@@ -91,6 +91,6 @@ Short URLs should live forever and never change.
     * <a href="http://en.wikipedia.org/wiki/Bitly">bitly</a>
     * <a href="http://en.wikipedia.org/wiki/TinyURL">TinyURL</a>
     * [URL shortening](https://en.wikipedia.org/wiki/URL_shortening)
-* [phlasch](https://github.com/bbmokhtari/phlasch): A Python implementation of a URL shortener. Note that this is only the backend + API, not the frontend. I haven't used it so far, but it looks ok
+* [phlasch](https://web.archive.org/web/20201020143233/https://github.com/bbmokhtari/phlasch): A Python implementation of a URL shortener. Note that this is only the backend + API, not the frontend. I haven't used it so far, but it looks ok
 
 Did I miss quality measures?

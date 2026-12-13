@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, University, Security, KIT, Cryptography
 featured_image: 2012/02/klausur-test-thumbnail.jpg
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Sicherheit&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei Herrn <a href="http://www.iks.kit.edu/index.php?id=hofheinz">Jun.-Prof. Hofheinz</a> im Sommersemester 2013 gehört.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Sicherheit&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei Herrn <a href="https://web.archive.org/web/20130907220613/http://www.iks.kit.edu/index.php?id=hofheinz">Jun.-Prof. Hofheinz</a> im Sommersemester 2013 gehört.</div>
 
 An diesem Artikel wird natürlich noch gearbeitet.
 
@@ -21,7 +21,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Caesar, Vigenère, One-Time-Pad</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL01.pdf">VL 01</a></td>
+<td style="border-bottom:1px solid black;">VL 01</td>
 </tr>
 
 <tr>
@@ -66,7 +66,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 </td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL02.pdf">VL 02</a></td>
+<td style="border-bottom:1px solid black;">VL 02</td>
 </tr>
 
 <tr>
@@ -74,7 +74,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Lineare Kryptoanalyse, Differentielle Kryptoanalyse, <a href="../semantische-sicherheit/" title="Semantische Sicherheit">Semantische Sicherheit</a>, <a href="#fragen">IND-CPA</a>, Feistel-Schema</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL03.pdf">VL 03</a></td>
+<td style="border-bottom:1px solid black;">VL 03</td>
 </tr>
 
 <tr>
@@ -82,7 +82,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;"><span class="hint" title="128 Bit, 160 Bit und 256 Bit hashes sind üblich">Hashfunktionen</span>, <a href="../kollisionsresistente-hashfunktionen-und-einwegfunktionen/">Kollisionsresistenz $\Rightarrow$ Einwegeigenschaft</a>, <span class="hint" title="Beeinflusste MD5, SHA-1, SHA-2. SHA-3 benutzt MD nicht.">Merkle-Damgard-Konstruktion</span> und Length-Extension-Problematik, Birthday Attack, Meet-in-the-Middle-Angriff</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL04.pdf">VL 04</a></td>
+<td style="border-bottom:1px solid black;">VL 04</td>
 </tr>
 
 <tr>
@@ -90,7 +90,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Public-Key-Verschlüsselung (Idee, RSA); Meet-in-the-Middle-Angriff für Hashfunktionen</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL05.pdf">VL 05</a></td>
+<td style="border-bottom:1px solid black;">VL 05</td>
 </tr>
 
 <tr>
@@ -98,7 +98,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Rest Public-Key-Verschlüsselung (ElGamal, Vergleich RSA/ElGamal), Symmetrische Authentifikation von Nachrichten (Sicherheitsmodell, Hash-then-Sign, <abbr title="Pseudorandom functions">PRFs</abbr>, <abbr title="Hash-based message authentication code">HMAC</abbr>), <a href="http://de.wikipedia.org/wiki/Message_Authentication_Code">MAC</a></td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL06.pdf">VL 06</a></td>
+<td style="border-bottom:1px solid black;">VL 06</td>
 </tr>
 
 <tr>
@@ -106,7 +106,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Asymmetrische Authentifikation von Nachrichten (RSA-PSS, ElGamal, DSA)</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL07.pdf">VL 07</a></td>
+<td style="border-bottom:1px solid black;">VL 07</td>
 </tr>
 
 <tr>
@@ -114,7 +114,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Schlüsselaustausch (<span class="hint" title="Kommunikation über Key Center. Wichtig ist vor allem ein Zeitstempel.">Kerberos</span>, TLS, Angriffe)</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL08.pdf">VL 08</a></td>
+<td style="border-bottom:1px solid black;">VL 08</td>
 </tr>
 
 <tr>
@@ -122,7 +122,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Schlüsselaustausch (TLS-Angriffe, weitere Verfahren), Identifikationsprotokolle</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL09.pdf">VL 09</a></td>
+<td style="border-bottom:1px solid black;">VL 09</td>
 </tr>
 
 <tr>
@@ -130,7 +130,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Identifikationsprotokolle (Sicherheitsanalyse), Zero-Knowledge-Protokolle, Commitment &rarr; Hiding</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL10.pdf">VL 10</a></td>
+<td style="border-bottom:1px solid black;">VL 10</td>
 </tr>
 
 <tr>
@@ -138,7 +138,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Zero-Knowledge-Protokolle, Nutzerauthentifikation</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL11.pdf">VL 11</a></td>
+<td style="border-bottom:1px solid black;">VL 11</td>
 </tr>
 
 <tr>
@@ -146,7 +146,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Nutzerauthentifikation (Wörterbuchangriffe, interaktive Authentifikation, positionsbasierte Kryptographie); Rainbow Tables; LM-Hashes</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL12.pdf">VL 12</a></td>
+<td style="border-bottom:1px solid black;">VL 12</td>
 </tr>
 
 
@@ -155,7 +155,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Nutzerauthentifikation (positionsbasierte Kryptographie), Zugriffskontrolle (Bell-LaPadula)</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL13.pdf">VL 13</a></td>
+<td style="border-bottom:1px solid black;">VL 13</td>
 </tr>
 
 <tr>
@@ -163,7 +163,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Zugriffskontrolle (Bell-LaPadula, Chinese Wall), Analyse größerer Systeme</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL14.pdf">VL 14</a></td>
+<td style="border-bottom:1px solid black;">VL 14</td>
 </tr>
 
 <tr>
@@ -171,7 +171,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Analyse größerer Systeme, häufige Sicherheitsprobleme</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL15.pdf">VL 15</a></td>
+<td style="border-bottom:1px solid black;">VL 15</td>
 </tr>
 
 <tr>
@@ -179,7 +179,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Häufige Sicherheitsprobleme</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_VL16.pdf">VL 16</a></td>
+<td style="border-bottom:1px solid black;">VL 16</td>
 </tr>
 </table>
 
@@ -385,9 +385,7 @@ Ein Angriff auf verschlüsselte Verbindungen:
 
 <h2>Material</h2>
 <ul>
-  <li><a href="http://www.iks.kit.edu/index.php?id=sic-sose13">Vorlesungswebsite</a></li>
   <li>Mein <a href="../anki/Sicherheit.apkg">Anki-Deck</a></li>
-  <li><a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_vorlaeufiges_Skript.pdf">Skript</a></li>
   <li>StackExchange:
     <ul>
       <li><a href="http://crypto.stackexchange.com/q/5646/7248">What are the differences between a digital signature, a MAC and a hash?</a></li>
@@ -421,7 +419,7 @@ Es gibt Übungsblätter auf der Vorlesungswebsite, aber keinen Übungsschein, ke
 
 <h2>Termine und Klausurablauf</h2>
 <strong>Datum</strong>: Freitag, den 26. Juli 2013 von 14:00 bis 15:00 Uhr (Klausur dauerte eine Stunde)<br/>
-<strong>Ort</strong>: seit 24.07.2013 auf der <a href="http://www.iks.kit.edu/sic-sose13">Vorlesungswebsite</a> (ich bin im HSaF)<br/>
+<strong>Ort</strong>: seit 24.07.2013 auf der Vorlesungswebsite (ich bin im HSaF)<br/>
 <strong>Punkte</strong>: 60<br/>
 <strong>Bestehensgrenze</strong>: 20<br/>
 <strong>Übungsschein</strong>: Nein<br/>
@@ -436,7 +434,7 @@ Es gibt Übungsblätter auf der Vorlesungswebsite, aber keinen Übungsschein, ke
 <h2>Ergebnisse</h2>
 Sind noch nicht draußen (Stand: 30.07.2013)
 
-Sind nun draußen (Stand: 09.08.2013): <a href="http://www.iks.kit.edu/fileadmin/User/Lectures/Sicherheit/SoSe13/Sicherheit_HK-Ergebnis.pdf">Vorläufige Ergebnisse als PDF</a>
+Sind nun draußen (Stand: 09.08.2013).
 
 <figure>
     <a href="../images/2013/04/ergebnis-sicherheit-300x227.png"><img src="../images/2013/04/ergebnis-sicherheit-300x227.png" alt="Ergebnis der Sicherheitsklausur" width="300" height="227" loading="lazy"></a>

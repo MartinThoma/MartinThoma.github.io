@@ -57,7 +57,7 @@ that this is not a "plain vanilla" zsh.
 * Install "<a href="https://github.com/robbyrussell/oh-my-zsh">Oh-my-ZSH</a>"
 * Install "<a href="https://github.com/Lokaltog/powerline-fonts">powerline fonts</a>" and change your Terminal font to one of them
 * Change your Terminal theme to "agnoster" by setting <code>ZSH_THEME="agnoster"</code> in **~/.zshrc**
-* Set your terminal theme to "Solarized Dark" (<a href="http://www.mintmate.org/?p=13">description</a>)
+* Set your terminal theme to "Solarized Dark" (<a href="https://web.archive.org/web/20130216113941/http://www.mintmate.org/?p=13">description</a>)
 * Make ZSH your default Shell in MATE Terminal (<a href="http://askubuntu.com/a/342342/10425">description</a>) and eventually <code>sudo chsh -s /usr/bin/zsh username</code>
 
 

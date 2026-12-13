@@ -260,7 +260,7 @@ use new packages for that. Also, `\multirow`, `\toprule`, `\midrule`,
 **Table separator**: It is unfortunate that the table cell separator(s) `\\`
 and `&` have problems with matrices. I think one environment should get closed
 before the other one can continue parsing, so I don't quite understand where the
-problem is. But there certainly is a problem (see [this question](http://stackoverflow.com/q/25971178/562769)).
+problem is. But there certainly is a problem.
 
 **Tools**: I don't know any tools that can export LaTeX tables and merge cells.
 Such tools should be able to import and export LaTeX tables.

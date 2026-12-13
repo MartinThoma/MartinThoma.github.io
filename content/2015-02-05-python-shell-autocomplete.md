@@ -10,7 +10,7 @@ tags: Python, Shell, Software Engineering
 featured_image: logos/python.png
 ---
 One feature I really miss in Python's interactive shell is tab autocompletion.
-Thanks to [blog.e-shell.org](http://blog.e-shell.org/221) I know how to get it:
+Thanks to [blog.e-shell.org](https://web.archive.org/web/20150214062042/http://blog.e-shell.org/221) I know how to get it:
 
 ```python-repl
 >>> import rlcompleter, readline
@@ -58,4 +58,4 @@ to `~/.zshrc`.
 
 I have also seen that there is another, "more powerful", Python shell called
 ipython. However, I don't understand how this shell supports autocompletion
-(see [How does ipython3 import autocomplete work?](http://stackoverflow.com/q/28329269/562769)).
+(see [How does ipython3 import autocomplete work?](https://web.archive.org/web/20150316201144/http://stackoverflow.com/questions/28329269/how-does-ipython3-import-autocomplete-work)).

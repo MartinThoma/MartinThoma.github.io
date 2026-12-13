@@ -45,7 +45,7 @@ There are many things you can document, but try to keep it short. A README shoul
 
 If you are wondering how to structure it, have a look at readme.so:
 
-[**readme.so - Easiest Way to Create A README** *Use readme.so's markdown editor and ready made templates to easily create a simple README for your repositories*readme.so](https://readme.so/en)
+[**readme.so - Easiest Way to Create A README** *Use readme.so's markdown editor and ready made templates to easily create a simple README for your repositories*readme.so](https://web.archive.org/web/20210919135357/https://readme.so/en)
 
 ## 4. Talk About Design Principles
 

@@ -134,9 +134,9 @@ There is a `passenger_wsgi.py`
 
 See also:
 
-* [help.krystal.uk/…/creating-a-python-app-using-the…](https://help.krystal.uk/python/creating-a-python-app-using-the-django-framework)
+* [help.krystal.uk/…/creating-a-python-app-using-the…](https://web.archive.org/web/20200806221148/https://help.krystal.uk/python/creating-a-python-app-using-the-django-framework)
 * [internetivo.com/…/Start-your-Python-Django-app-on…](https://www.internetivo.com/clients/knowledgebase/99/Start-your-Python-Django-app-on-cPanel.html)
-* [help.dreamhost.com/…/215769548-Passenger-and-Pyth…](https://help.dreamhost.com/hc/en-us/articles/215769548-Passenger-and-Python-WSGI)
+* [help.dreamhost.com/…/215769548-Passenger-and-Pyth…](https://web.archive.org/web/20200927131227/https://help.dreamhost.com/hc/en-us/articles/215769548-Passenger-and-Python-WSGI)
 * [docs.cpanel.net/…/how-to-install-a-python-wsgi-ap…](https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-python-wsgi-application/)
 * [phusionpassenger.com/library/…/start/python.html](https://www.phusionpassenger.com/library/walkthroughs/start/python.html)
 * [phusionpassenger.com/docs/…/quickstart/python](https://www.phusionpassenger.com/docs/tutorials/quickstart/python/)

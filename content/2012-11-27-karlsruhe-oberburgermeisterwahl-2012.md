@@ -22,7 +22,7 @@ gewählt werden.
 </figure>
 
 <h2>Die Kandidaten</h2>
-Der UStA hat den 7 Kandidaten einige Fragen gestellt und kurze Informationen bereitgestellt (<a href="http://www.usta.de/wiki/buergermeisterwahl2012">Link</a> - Vielen Dank dafür!).
+Der UStA hat den 7 Kandidaten einige Fragen gestellt und kurze Informationen bereitgestellt (<a href="https://web.archive.org/web/20121129052123/http://www.usta.de/wiki/buergermeisterwahl2012">Link</a> - Vielen Dank dafür!).
 
 Hier mal das Interessanteste:
 
@@ -137,7 +137,7 @@ Herabsenkung des Wahlalters auf 16 Jahre.
   <li>02,39%: Oehme</li>
   <li>00,68%: Kruscht</li>
 </ul>
-Quelle: <a href="http://ka-news.wahlfieber.de/de_du/markt/D-2012-KA-BM1--oberburgermeisterwahlen-in-karlsruhe-2012/">kanews.wahlfieber.de</a>
+Quelle: <a href="https://web.archive.org/web/20121109035621/http://ka-news.wahlfieber.de/de_du/markt/D-2012-KA-BM1--oberburgermeisterwahlen-in-karlsruhe-2012">kanews.wahlfieber.de</a>
 
 ## Einzelnachweise
 

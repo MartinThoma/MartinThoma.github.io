@@ -545,7 +545,7 @@ Folgende Fragen sollte man für die Klausur schnell beantworten können:
 ## Material ##
 * [Skript](http://formal.iti.kit.edu/teaching/FormSysWS1415/skriptum.pdf)
 * [Vorlesungswebsite](http://formal.iti.kit.edu/teaching/FormSysWS1415/)
-* [Altklausuren](https://www.fsmi.uni-karlsruhe.de/Pruefungen/Schriftlich.html)
+* [Altklausuren](https://web.archive.org/web/20150726134933/http://www.fsmi.uni-karlsruhe.de/Pruefungen/Schriftlich.html)
 
 StackExchange:
 
@@ -572,7 +572,7 @@ Siehe [Klausurtermine-Seite](http://www.informatik.kit.edu/klausuren.php) für
 zukünftige Termine.
 
 **Datum**: Freitag, den 6. März 2015 von 11:00 bis 12:00 Uhr ([Quelle](http://formal.iti.kit.edu/teaching/FormSysWS1415)).<br/>
-**Ort**: Gerthsen ([30.21](https://www.kit.edu/campusplan/)) und HSaF ([50.35](https://www.kit.edu/campusplan/)) - vgl. [Anmeldeliste](http://formal.iti.kit.edu/teaching/FormSysWS1415/klausur1.html)<br/>
+**Ort**: Gerthsen ([30.21](https://www.kit.edu/campusplan/)) und HSaF ([50.35](https://www.kit.edu/campusplan/))<br/>
 **Punkte**: 60<br/>
 **Punkteverteilung**: ? (Stand: 06.03.2015)<br/>
 **Bestehensgrenze**: ? (Stand: 06.03.2015)<br/>

@@ -38,7 +38,7 @@ However, I miss easy to use examples. So here you are.
 
 ## Code
 
-The following code is taken from [Keras](https://github.com/fchollet/keras/blob/master/keras/applications/resnet50.py) / [François Chollet](https://github.com/fchollet/deep-learning-models). Full credit to him for doing the difficult work.
+The following code is taken from [Keras](https://github.com/keras-team/keras/blob/2.0.2/keras/applications/resnet50.py) / [François Chollet](https://github.com/fchollet/deep-learning-models). Full credit to him for doing the difficult work.
 
 The code defines one of the state of the art
 models, a so called ResNet. See [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) for details. Then it downloads the weights, stores them for

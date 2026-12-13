@@ -1144,7 +1144,7 @@ Let's see how famous projects do it ([code on GitHub](https://github.com/MartinT
         <td><a href="https://github.com/numpy/numpy">numpy</a></td>
         <td>75</td>
         <td>80</td>
-        <td><a href="https://github.com/numpy/numpy/blob/master/numpy/core/tests/test_multiarray.py#L3568">589</a></td>
+        <td>589</td>
     </tr>
     <tr>
         <td><a href="https://github.com/scipy/scipy">scipy</a></td>
@@ -1174,7 +1174,7 @@ Let's see how famous projects do it ([code on GitHub](https://github.com/MartinT
         <td><a href="https://github.com/requests/requests">requests</a></td>
         <td>77</td>
         <td>92</td>
-        <td><a href="https://github.com/requests/requests/blob/master/requests/api.py#L22">172</a></td>
+        <td>172</td>
     </tr>
     <tr>
         <td><a href="https://github.com/python/cpython">cpython</a></td>

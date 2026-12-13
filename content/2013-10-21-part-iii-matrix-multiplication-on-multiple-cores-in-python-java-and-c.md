@@ -23,7 +23,7 @@ I will not use any advanced algorithm in this article. I will make the outer mos
 More about parallel matrix multiplication:
 <ul>
   <li><a href="http://www.mcs.anl.gov/~itf/dbpp/text/node45.html">Case Study: Matrix Multiplication</a></li>
-  <li><a href="http://berrendorf.inf.fh-bonn-rhein-sieg.de/Parallel/index.html">berrendorf</a></li>
+  <li><a href="https://web.archive.org/web/20131029072023/http://berrendorf.inf.fh-bonn-rhein-sieg.de/Parallel/index.html">berrendorf</a></li>
   <li><a href="http://en.wikipedia.org/wiki/Matrix_multiplication#Algorithms_for_efficient_matrix_multiplication">Algorithms for efficient matrix multiplication</a></li>
   <li><a href="http://en.wikipedia.org/wiki/Coppersmith%E2%80%93Winograd_algorithm">Coppersmith-Winograd algorithm</a></li>
 </ul>
@@ -471,7 +471,7 @@ We got from 40.571s down to 0m30.188s!
 <h3>Information for parallelism</h3>
 <ul>
 <li><a href="http://docs.oracle.com/javase/tutorial/essential/concurrency/pools.html">Thread pools</a></li>
-<li><a href="http://www.ibm.com/developerworks/library/j-jtp0730/index.html">Java theory and practice: Thread pools and work queues</a></li>
+<li><a href="https://web.archive.org/web/20140108065615/http://www.ibm.com/developerworks/library/j-jtp0730/index.html">Java theory and practice: Thread pools and work queues</a></li>
 <li><a href="http://stackoverflow.com/questions/tagged/java+parallel-processing">StackOverflow</a></li>
 </ul>
 

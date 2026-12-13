@@ -124,7 +124,7 @@ See also <a href="http://jeetworks.org/node/90">jeetworks.org</a> for some other
 
 ### Image diffs
 
-Aki Koskinen posted a nice article on how to make [image diffs with git](http://www.akikoskinen.info/image-diffs-with-git/). I only changed the diff program to [StanAngeloff's simple-imagediff.py
+Aki Koskinen posted a nice article on how to make [image diffs with git](https://web.archive.org/web/20130302042050/http://www.akikoskinen.info/image-diffs-with-git/). I only changed the diff program to [StanAngeloff's simple-imagediff.py
 ](https://gist.github.com/StanAngeloff/1716699) The most important steps are:
 
 Tell git what images are:

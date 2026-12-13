@@ -32,7 +32,7 @@ Most importantly, there is [global warming](https://en.wikipedia.org/wiki/Global
 
 ## Effects of Climate Change
 
-See [IPCC-2018-SPM](https://report.ipcc.ch/sr15/pdf/sr15_spm_final.pdf) for many
+See [IPCC-2018-SPM](https://web.archive.org/web/20200102104613/https://report.ipcc.ch/sr15/pdf/sr15_spm_final.pdf) for many
 details and [36C3 - Science for future?](https://www.youtube.com/watch?v=tGyLCl757OM)
 for a nice talk.
 
@@ -473,7 +473,7 @@ help us in other places:
 
 ## References
 
-[^1]: Kristin Kielon: [Die Top 5 Der CO2-Verursacher Deutschlands nach Sektoren](https://www.mdr.de/wissen/deutschland-top-fuenf-klima-emissionen-100.html) in mdr Wissen, 14.10.2019.
+[^1]: Kristin Kielon: [Die Top 5 Der CO2-Verursacher Deutschlands nach Sektoren](https://web.archive.org/web/20191114133343/https://www.mdr.de/wissen/deutschland-top-fuenf-klima-emissionen-100.html) in mdr Wissen, 14.10.2019.
 [^2]: Klima-Orakel: [Wie viele Bäume sind nötig, um eine Tonne CO2 zu binden?](https://www.handelsblatt.com/technik/energie-umwelt/klima-orakel-wie-viele-baeume-sind-noetig-um-eine-tonne-co2-zu-binden/3201340.html?ticket=ST-49446575-LaQQCdi7nLOQkHUvh9oE-ap5), 18.06.2009.
 [^3]: [Was kostet ein Baum?](http://www.oekoplant.com/was-kostet-ein-baum)
 [^4]: Tanya Lewis: [The top 10 foods with the biggest environmental footprint](https://www.businessinsider.com/the-top-10-foods-with-the-biggest-environmental-footprint-2015-9?r=DE&IR=T), 19.09.2019.
@@ -481,7 +481,7 @@ help us in other places:
 [^6]: Spritmonitor.de: [Benzinverbrauch: Volkswagen - Golf (Benzin)](https://www.spritmonitor.de/de/uebersicht/50-Volkswagen/452-Golf.html?fueltype=2&fuelsort=6&vehicletype=1&constyear_s=2018&gearing=1)
 [^7]: [Verbrauch: Opel - Astra (Diesel)](https://www.spritmonitor.de/de/uebersicht/35-Opel/322-Astra.html?fueltype=1&fuelsort=1&vehicletype=1&constyear_s=2018&gearing=1)
 [^8]: [Verbrauch: Opel - Astra (Benzin)](https://www.spritmonitor.de/de/uebersicht/35-Opel/322-Astra.html?fueltype=2&fuelsort=6&vehicletype=1&constyear_s=2018&gearing=1)
-[^9]: Horst Schwarz: [Info: CO2-Ausstoss von Flugzeugen im Vergleich zum Auto](https://www.lokalkompass.de/castrop-rauxel/c-natur-garten/info-co2-ausstoss-von-flugzeugen-im-vergleich-zum-auto_a792872), 23.09.2017.
+[^9]: Horst Schwarz: [Info: CO2-Ausstoss von Flugzeugen im Vergleich zum Auto](https://web.archive.org/web/20190921054912/https://www.lokalkompass.de/castrop-rauxel/c-natur-garten/info-co2-ausstoss-von-flugzeugen-im-vergleich-zum-auto_a792872), 23.09.2017.
 [^10]: [Entwicklung des CO2-Emissionsfaktors für den Strommix in Deutschland in den Jahren 1990 bis 2018](https://de.statista.com/statistik/daten/studie/38897/umfrage/co2-emissionsfaktor-fuer-den-strommix-in-deutschland-seit-1990/)
 [^11]: Marc Röhling: [Raus mit dem alten Kühlschrank?](https://www.tagesspiegel.de/themen/strom/stromverbrauch-raus-mit-dem-alten-kuehlschrank/8482366.html), 2017.
 [^12]: [Die zehn größten CO2-emittierenden Länder nach Anteil an den weltweiten CO2-Emissionen im Jahr 2018](https://de.statista.com/statistik/daten/studie/179260/umfrage/die-zehn-groessten-c02-emittenten-weltweit/) on Statista, 2019.

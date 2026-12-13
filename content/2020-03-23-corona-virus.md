@@ -54,7 +54,7 @@ The following summarizes what Harald Lesch discussed ([video](https://www.youtub
 
 * 5% of people who get COVID-19 need intensive care at hospital ([source](https://jamanetwork.com/journals/jama/fullarticle/2762130))
 * A hospitalized case stays there for 11 days on average ([source](https://www.npr.org/sections/goatsandsoda/2020/03/20/815408287/how-the-novel-coronavirus-and-the-flu-are-alike-and-different))
-* Germany has 28,000 intensive care beds in hospitals ([source](https://www.mdr.de/wissen/kliniken-krankenhaeuser-deutschland-kapazitaet-corona-100.html)). However, there are still other diseases. So we can't use all of them just for COVID-19 cases.
+* Germany has 28,000 intensive care beds in hospitals ([source](https://web.archive.org/web/20200319195931/https://www.mdr.de/wissen/kliniken-krankenhaeuser-deutschland-kapazitaet-corona-100.html)). However, there are still other diseases. So we can't use all of them just for COVID-19 cases.
 
 This means once we have more than 28000/0.05 = 560k new infections per day, we
 have a problem.
@@ -621,14 +621,14 @@ Day 2020-03-30: 172,598 (+32,115) predicted vs 162,126 in reality
     * Personally, I've been searching for rice, flour and oil for a week. Also
       pasta got rare. It's still available once in a while, but not well-stocked.
     * [Condoms](https://www.theguardian.com/world/2020/mar/27/global-condom-shortage-coronavirus-shuts-down-production)
-* Many local stores close ([Elbschlosskeller](https://twitter.com/UUlrichson1/status/1239991614099148801))
+* Many local stores close ([Elbschlosskeller](https://web.archive.org/web/20200317220029/https://twitter.com/UUlrichson1/status/1239991614099148801))
 * Organized Crime starts to help
     * [Ransomware Ethics](https://www.bleepingcomputer.com/news/security/ransomware-gangs-to-stop-attacking-health-orgs-during-pandemic/)
-    * [Gangs in Rio de Janeiro](https://twitter.com/AndrewCesare/status/1242174265547468803)
+    * [Gangs in Rio de Janeiro](https://web.archive.org/web/20200324000847/https://twitter.com/andrewcesare/status/1242174265547468803)
 * Events get cancelled:
     * 2020-03-12: [Leipziger Buchmesse](https://www.tagesschau.de/inland/corona-deutschland-103.html) - 100,000 visitors expected
     * [Wimbledon](https://us.cnn.com/2020/03/30/tennis/wimbledon-tennis-coronavirus-spt-int/index.html)
-    * [Bayreuther Festspiele](https://www.bayreuther-tagblatt.de/bayreuther-festspiele-wegen-coronavirus-abgesagt/)
+    * Bayreuther Festspiele
 * Various websites scale down, to reduce network traffic:
     * Sony: [Playstation](https://www.heise.de/newsticker/meldung/Playstation-Network-Sony-verringert-Download-Geschwindigkeit-4689896.html)
     * [Akamai](https://blogs.akamai.com/2020/03/working-together-to-manage-global-internet-traffic-increases.html)
@@ -667,7 +667,6 @@ Day 2020-03-30: 172,598 (+32,115) predicted vs 162,126 in reality
 * Social Distancing
     * [Vox](https://www.youtube.com/watch?v=h9d86ocFlxE)
     * [The math behind why we need social distancing, starting right now](https://www.vox.com/2020/3/15/21180342/coronavirus-covid-19-us-social-distancing)
-    * [Australian Government Department of Health](https://www.youtube.com/watch?v=2WCtGFNENYU)
     * 🇩🇪 Harald Lesch: [Coronavirus – unnötiger Alarm bei COVID-19?](https://www.youtube.com/watch?v=Fx11Y4xjDwA) (German)
     * 3Blue1Brown: [Exponential Growth and Epidemics](https://www.youtube.com/watch?v=Kas0tIxDvrg), 2020-03-08 on YouTube.
 * [Stack Exchange](https://medicalsciences.stackexchange.com/questions/tagged/covid-19?tab=Votes): I'm not sure how good this is
@@ -687,7 +686,7 @@ Day 2020-03-30: 172,598 (+32,115) predicted vs 162,126 in reality
 [^2]: van Doremalen N, Bushmaker T, Morris DH, Holbrook MG, Gamble A, Williamson BN, et al. (March 2020). "[Aerosol and Surface Stability of SARS-CoV-2 as Compared with SARS-CoV-1](https://www.nejm.org/doi/10.1056/NEJMc2004973)". The New England Journal of Medicine. Massachusetts Medical Society.
 [^3]: [Report of the WHO-China Joint Mission on Coronavirus Disease 2019 (COVID-19)](https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf). World Health Organization (WHO). February 2020.
 [^4]: [Q&A on coronaviruses (COVID-19)](https://www.who.int/news-room/q-a-detail/q-a-coronaviruses), World Health Organization (WHO). March 2020.
-[^5]: [New South Wales](https://en.wikipedia.org/wiki/New_South_Wales) Government: [COVID-19 - Frequently asked questions](https://www.health.nsw.gov.au/Infectious/alerts/Pages/coronavirus-faqs.aspx), March 2020.
+[^5]: [New South Wales](https://en.wikipedia.org/wiki/New_South_Wales) Government: [COVID-19 - Frequently asked questions](https://web.archive.org/web/20200323182105/https://www.health.nsw.gov.au/Infectious/alerts/Pages/coronavirus-faqs.aspx), March 2020.
 [^6]: Danielle Renwick: [Have I already had coronavirus? How would I know and what should I do?](https://www.theguardian.com/us-news/2020/mar/23/have-i-already-had-covid19-coronavirus). 2020-03-24.
 [^7]: 🇩🇪 Mai Thi Nguyen-Kim: [Corona geht gerade erst los](https://www.youtube.com/watch?v=3z0gnXgK8Do), 2020-04-01. On YouTube.
 [^8]: 🇩🇪 Deutsche Gesellschaft für Epidemiologie: [Stellungnahme der Deutschen Gesellschaft für Epidemiologie (DGEpi) zur Verbreitung des neuen

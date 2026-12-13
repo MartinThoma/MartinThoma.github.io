@@ -81,7 +81,7 @@ Ich muss mal nach einem Beispiel suchen, aber ich glaube es ist möglich, dass m
 
 <h2>Beispiele</h2>
 Die folgende Aufgabe ist vom Übungsblatt 7 (WS 2012/2013). Herr Terlemez hat mir freundlicherweise erlaubt, sie hier verwenden zu dürfen.
-(Die <a href="http://ti.ira.uka.de/TI-1/Uebungen/Uebungen.php">offiziellen Aufgaben und Lösungen</a> sind passwortgeschützt.)
+(Die <a href="https://web.archive.org/web/20130119062323/http://ti.ira.uka.de/TI-1/Uebungen/Uebungen.php">offiziellen Aufgaben und Lösungen</a> sind passwortgeschützt.)
 
 <strong>Aufgabe</strong>:
 Gegeben sei die Schaltfunktion
@@ -106,4 +106,4 @@ $g(d,c,b,a) := dc \bar b a \lor d \bar c ba \lor d \bar c \bar b a \lor \bar d c
 </figure>
 
 <h2>Quellen</h2>
-Ich habe diesen Artikel mit meinem Wissen aus den Folien (DT-VL12), der <a href="//www.youtube.com/watch?v=K1NAj4ecPDw&list=PL025B377F9094FCB9&index=13">Vorlesung</a> und dem Tutorium erstellt.
+Ich habe diesen Artikel mit meinem Wissen aus den Folien (DT-VL12), der Vorlesung und dem Tutorium erstellt.

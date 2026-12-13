@@ -115,10 +115,10 @@ der Nutzung von Erdwärmekörben Löcher in den Boden gebohrt und mit einem
 geschlossenen Rohrsystem ausgefüllt. Die Länge und Anzahl der Körbe hängen von
 der benötigten Heizleistung ab. Im Allgemeinen sind Erdwärmekörbe in der Regel
 tiefer als Erdwärmekollektoren (bei ca. 2m-4m Tiefe,
-[Quelle](https://www.noventec.de/produkte/erdwaerme/erdwaermekorb/)), da die
+[Quelle](https://web.archive.org/web/20230203002123/https://www.noventec.de/produkte/erdwaerme/erdwaermekorb/)), da die
 Temperatur unter der [Frostgrenze](https://de.wikipedia.org/wiki/Frostgrenze)
 des Bodens geringeren Schwankungen unterliegt
-([Quelle](https://www.noventec.de/produkte/erdwaerme/erdwaermekorb/#1535458531759-c8b3f453-4289)).
+([Quelle](https://web.archive.org/web/20230203002123/https://www.noventec.de/produkte/erdwaerme/erdwaermekorb/#1535458531759-c8b3f453-4289)).
 Erdwärmekörbe sind in der Regel für die Bodenklassen 1-4 nach VOB/DIN 18300
 geeignet und werden idealerweise in wasserspeichernde Untergründe verbaut.
 
@@ -273,7 +273,7 @@ Vorlauftemperatur von 55°C.
     <tr>
         <td>Ölheizung</td>
         <td>4090 € (Wolf ComfortLine COB-2)<br/>+4000€ Öltank<br/>+2000 € Brennwerttechnik / Schornstein</td>
-        <td>20 Jahre (<a href="https://praxistipps.focus.de/lebensdauer-einer-heizung-informationen-zu-verschleiss-und-haltbarkeit_98439">Quelle</a>)</td>
+        <td>20 Jahre (<a href="https://web.archive.org/web/20230330081719/https://praxistipps.focus.de/lebensdauer-einer-heizung-informationen-zu-verschleiss-und-haltbarkeit_98439">Quelle</a>)</td>
         <td>1500 €</td>
         <td>160€/Jahr für die Heizung (<a href="https://www.heizspiegel.de/heizkosten-senken/heizungswartung/">Quelle</a>)<br/>+ 110€/Jahr für den Schornsteinfeger</td>
         <td>9.8 kWh/L; 1.15 €/L ⇒ 1800€/Jahr</td>
@@ -283,7 +283,7 @@ Vorlauftemperatur von 55°C.
     <tr>
         <td>Luft-Luft-Wärmepumpe</td>
         <td>5250€ (<a href="https://www.energieheld.de/heizung/waermepumpe/kosten">Quelle</a>):<br/>
-            5x LG S09 (2.5 kW, Schlafzimmer/Büro/Kinderzimmer/Bad/Küche) à 790€ oder Samsung AR35 à 590€ oder Panasonic CS-PZ25-VKE à 890 € oder Daikin Siesta ATXF25D à 1100€ oder <a href="https://www.klimaprofis.com/klimageraete/split-klimageraete/wandklimageraete/mitsubishi-electric-msz-ap42vgk-wifi-r32-kompakt-wandklimageraete-set-4-5-kw">Mitsubishi MSZ AP42VG</a> à 1600€<br/>
+            5x LG S09 (2.5 kW, Schlafzimmer/Büro/Kinderzimmer/Bad/Küche) à 790€ oder Samsung AR35 à 590€ oder Panasonic CS-PZ25-VKE à 890 € oder Daikin Siesta ATXF25D à 1100€ oder <a href="https://web.archive.org/web/20230610180521/https://www.klimaprofis.com/klimageraete/split-klimageraete/wandklimageraete/mitsubishi-electric-msz-ap42vgk-wifi-r32-kompakt-wandklimageraete-set-4-5-kw">Mitsubishi MSZ AP42VG</a> à 1600€<br/>
             + 1x LG S18 (5.0 kW, Wohnzimmer) oder Mitsubishi MSZ-HR50VF R32 à 1300€</td>
         <td>15 Jahre (<a href="https://m-tec.at/blog/10-mythen-zum-thema-waermepumpen/">Quelle</a>)</td>
         <td>15.000€ (<a href="https://www.energieheld.de/heizung/waermepumpe/kosten">Quelle</a>)</td>
@@ -325,10 +325,10 @@ Vorlauftemperatur von 55°C.
     <tr>
         <td>Grundwasserwärmepumpe</td>
         <td>10.000€ (<a href="https://www.heizungsfinder.de/waermepumpe/kosten-preise/wasser-wasser">Quelle</a>)</td>
-        <td>25 Jahre (<a href="https://www.steininger.st/heizung/waermepumpe/grundwasser-waermepumpe">Quelle</a>)</td>
+        <td>25 Jahre (<a href="https://web.archive.org/web/20230128160804/https://www.steininger.st/heizung/waermepumpe/grundwasser-waermepumpe">Quelle</a>)</td>
         <td>12.000€ (<a href="https://www.heizungsfinder.de/waermepumpe/kosten-preise/wasser-wasser">Quelle</a>, <a href="https://www.energie-fachberater.de/heizung-lueftung/heizung/waermepumpe/grundwasserwaermepumpe-alles-zu-funktion-bedingungen-und-kosten.php">Quelle</a>)</td>
         <td>100€/Jahr (<a href="https://www.energie-fachberater.de/heizung-lueftung/heizung/waermepumpe/grundwasserwaermepumpe-alles-zu-funktion-bedingungen-und-kosten.php">Quelle</a>)</td>
-        <td>SCOP=4.15 (<a href="https://www.mtec-systems.com/wp-content/uploads/sites/19/wplk-2021-finale_DoppelseiteWEB.pdf">Quelle</a>), 0.33€/kWh ⇒ 1200€</td>
+        <td>SCOP=4.15 (<a href="https://web.archive.org/web/20230604041818/https://www.mtec-systems.com/wp-content/uploads/sites/19/wplk-2021-finale_DoppelseiteWEB.pdf">Quelle</a>), 0.33€/kWh ⇒ 1200€</td>
         <td>66k €</td>
         <td></td>
     </tr>
@@ -419,7 +419,7 @@ Strom bekommt. Ein SCOP=4 bedeutet also, dass man im Mittel für 1kWh Strom ganz
 4kWh Wärme bekommt.
 
 Luft-Luft-Wärmepumpen haben einen SCOP von 4 bis 5,5. Die [Daikin Perfera
-25R](https://www.daikin.at/content/dam/DACE-AT/document-library/einzelblatter/ac/split/Daikin_Split_Perfera_FTXM-R.pdf)
+25R](https://web.archive.org/web/20211103085057/https://www.daikin.at/content/dam/DACE-AT/document-library/einzelblatter/ac/split/Daikin_Split_Perfera_FTXM-R.pdf)
 hat einen SCOP von 5,2.
 
 Die Jahresarbeitszahl bezieht sich dann auf ein konkretes Haus. Das ist der wohl

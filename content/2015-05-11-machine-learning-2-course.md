@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, Machine Learning, Clustering, Reinforcement Learning, University, AI, KIT
 featured_image: logos/klausur.png
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Machine Learning 2&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="http://tks.anthropomatik.kit.edu/21_52.php">Herrn Prof. Dr. Marius Zöllner</a> im Sommersemester&nbsp;2015 gehört. <br/>Es gibt auch einen Artikel zu <a href="../machine-learning-1-course/">Machine Learning 1</a>.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Machine Learning 2&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://web.archive.org/web/20150507101345/http://tks.anthropomatik.kit.edu/21_52.php">Herrn Prof. Dr. Marius Zöllner</a> im Sommersemester&nbsp;2015 gehört. <br/>Es gibt auch einen Artikel zu <a href="../machine-learning-1-course/">Machine Learning 1</a>.</div>
 
 ## Behandelter Stoff
 
@@ -180,9 +180,8 @@ Siehe auch:
 * [Reinforcement Learning](../reinforcement-learning/)
 * [Neuronale Netze](../neuronale-netze-vorlesung/#v09-reinforcement-learning)
 * [Machine Learning 1](../machine-learning-1-course/#reinforcement-learning)
-* [Cat vs. Mouse code](https://github.com/MartinThoma/cat-vs-mouse)
 * Berkeley
-    * CS188 Intro to AI: [Project 3: Reinforcement Learning](http://ai.berkeley.edu/reinforcement.html)
+    * CS188 Intro to AI: [Project 3: Reinforcement Learning](https://web.archive.org/web/20150507214802/http://ai.berkeley.edu/reinforcement.html)
     * Dan Klein, Pieter Abbeel: [Lecture 10: Reinforcement Learning](https://www.youtube.com/watch?v=w33Lplx49_A) on YouTube. University of California, Berkeley. This explains TD-learning.
 
 <dl>
@@ -431,8 +430,8 @@ Siehe auch:
 * C. Howard and M. Stumptner and others. Model Construction
   Algorithms for Object-Oriented Probabilistic Relational Models. FLAIRS
   Conference, 2006.
-* C. Howard and M. Stumptner. [Situation assessments using object oriented
-  probabilistic relational models](http://ieeexplore.ieee.org/xpl/login.jsp?arnumber=1592031),
+* C. Howard and M. Stumptner. Situation assessments using object oriented
+  probabilistic relational models,
   in 8th International Conference on Information Fusion, 2005, vol.2. doi:
   10.1109/ICIF.2005.1592031
 
@@ -466,7 +465,7 @@ starting to read the slides.
 See also:
 
 * [Function Approximation](../function-approximation/)
-* The Talking Machines: [OpenAI and Gaussian Processes](http://www.thetalkingmachines.com/blog/2016/1/28/openai-and-gaussian-processes)
+* The Talking Machines: [OpenAI and Gaussian Processes](https://web.archive.org/web/20160131063202/http://www.thetalkingmachines.com/blog/2016/1/28/openai-and-gaussian-processes)
 
 <dl>
   <dt><a href="https://de.wikipedia.org/wiki/Lineare_Regression"><dfn>Lineare Regression</dfn></a></dt>
@@ -527,7 +526,7 @@ Siehe auch:
   <dd>Siehe <a href="../neuronale-netze-vorlesung/#rbm">Neuronale Netze</a></dd>
   <dt><dfn>Contrastive Divergence</dfn> (<dfn>CD</dfn>, <dfn>CD-$k$</dfn>)</dt>
   <dd>Siehe <a href="../neuronale-netze-vorlesung/#contrastive-divergence">Neuronale Netze</a></dd>
-  <dt><dfn>Contrastive Wake-Sleep Algorithm</dfn> (siehe <a href="https://www.youtube.com/watch?v=znQfKBOGnJ8">The wake-sleep algorithm</a> von Hinton - Lecture 13d aus "<a href="https://www.coursera.org/course/neuralnets">Neural Networks for Machine Learning</a>")</dt>
+  <dt><dfn>Contrastive Wake-Sleep Algorithm</dfn> (siehe The wake-sleep algorithm von Hinton - Lecture 13d aus "<a href="https://web.archive.org/web/20150316021347/https://www.coursera.org/course/neuralnets">Neural Networks for Machine Learning</a>")</dt>
   <dd>Der Wake-Sleep Algorithmus ist ein Trainingsalgorithmus für gerichtete
       graphische Modelle wie Sigmoid Belief Networks. Er ist nicht für RBMs.
 
@@ -566,8 +565,6 @@ Siehe auch:
 
 * [MNIST Demo](http://www.cs.toronto.edu/~hinton/adi/index.htm) (Flash):
   Neuronales Netz, welches Ziffern generiert
-* Geoffrey Hinton: [Deep Learning](https://www.youtube.com/watch?v=IcOMKXAw5VA)
-  on YouTube, 2015. 43&nbsp;minutes. (Topics: RBMs)
 
 
 ### Convolutional Neural Networks
@@ -828,7 +825,7 @@ Belief.
 
 ## Material und Links
 
-* [Vorlesungswebsite](http://tks.anthropomatik.kit.edu/28_176.php)
+* [Vorlesungswebsite](https://web.archive.org/web/20151012063451/http://tks.anthropomatik.kit.edu/28_176.php)
 * [Ilias](https://ilias.studium.kit.edu/goto_produktiv_crs_429082.html): Ist passwortgeschützt
 * [Zusammenfassung der Vorlesung ML 1](../machine-learning-1-course/)
 
@@ -838,7 +835,7 @@ Belief.
 * [<a href="#ref-schu15-anchor" name="ref-schu15">Schu15</a>] J. Schulz.
   Erkennung von Interaktionen zwischen Verkehrsteilnehmern zur
   Verhaltensprädiktion. Masterarbeit am FZI. Karlsruhe, 2015. Man kann
-  <a href="https://www.fzi.de/wir-ueber-uns/organisation/mitarbeiter/address/kuhnt/">Florian Kuhnt</a>
+  <a href="https://web.archive.org/web/20170224080508/http://www.fzi.de/wir-ueber-uns/organisation/mitarbeiter/address/kuhnt/">Florian Kuhnt</a>
   um Zugang dazu fragen.
 * [<a href="#ref-die00-anchor" name="ref-die00">Die00</a>] T. Dietterich.
   <a href="https://doi.org/10.1613/jair.639">Hierarchical

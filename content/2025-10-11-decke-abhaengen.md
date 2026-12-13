@@ -158,7 +158,7 @@ ohne optische Anforderungen ausreichend, z.B. wenn später gefliest wird.
 
 **Material**:
 
-* [Uniflott Spachtelmasse](https://www.globus-baumarkt.de/p/knauf-uniflott-fertigspachtel-20-kg-0779250675/): ca. 40,99 € für 25 kg Pulver
+* Uniflott Spachtelmasse: ca. 40,99 € für 25 kg Pulver
 * [Papier-Fugendeckstreifen](https://www.globus-baumarkt.de/p/decotric-papier-fugendeckstreifen-ole-75-m-x-53-mm-0779251377/): 6,29 € für 75 m x 53 mm
 
 **Werkzeuge**: Spachtelkelle (18-25 cm), Japanspachtel (8-10 cm), Eimer, Schwamm/Pinsel für Anfeuchten

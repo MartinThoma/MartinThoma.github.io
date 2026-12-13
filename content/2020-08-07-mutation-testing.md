@@ -244,7 +244,7 @@ for. Instead of generating all possible mutants, one could sample from the
 mutants in a way to first take the most promising ones; the ones that are most
 likely not perceived as a false positive.
 
-Other work was more focused on making machine learning systems more robust ([DeepMutation](https://arxiv.org/pdf/1805.05206.pdf), [DeepGauge](https://arxiv.org/pdf/1803.07519.pdf), an [Evaluation](https://www.pre-crime.eu/techreps/TR-Precrime-2019-03.pdf)). I don’t know this stream of work well enough to write about it. But it sounds similar to techniques I know:
+Other work was more focused on making machine learning systems more robust ([DeepMutation](https://arxiv.org/pdf/1805.05206.pdf), [DeepGauge](https://arxiv.org/pdf/1803.07519.pdf), an [Evaluation](https://web.archive.org/web/20201229182637/https://www.pre-crime.eu/techreps/TR-Precrime-2019-03.pdf)). I don’t know this stream of work well enough to write about it. But it sounds similar to techniques I know:
 
 * To overcome scarcity in training data, various **data augmentation
   techniques** such as rotations, flips, or color adjustments are applied. You

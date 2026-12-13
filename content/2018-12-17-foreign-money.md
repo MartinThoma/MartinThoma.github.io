@@ -22,7 +22,7 @@ have Euro.
 ## Electronically
 
 There are two ways to get foreign currencies if you are working with digital
-money: With credit cards or [TransferWise](https://transferwise.com/u/martint472).
+money: With credit cards or TransferWise.
 
 For credit cards, [I recommend N26](https://n26.com/r/martint3954) (see
 [online banking](../online-banking/)). I've just been to
@@ -30,7 +30,7 @@ Budapest and it worked like a charm. They sometimes had the price in EUR on the
 bill as well. Usually, it was something like 35 EUR on the bill, but the rate of
 N26 was so good that I only paid about 30 EUR.
 
-If it is about transferring money, I've only used [TransferWise](https://transferwise.com/u/martint472)
+If it is about transferring money, I've only used TransferWise
 so far. It was about transferring money to Nepal. My girlfriend also uses it to
 transfer money to Indonesia. So you can see that it is an option for rather
 exotic things. The website is super transparent and the fees seem reasonable.
@@ -64,7 +64,7 @@ Deutsche Bank seems to allow it as well, but only via phone?!? ([source](https:/
         <td>57.67</td>
     </tr>
     <tr>
-        <td><a href="https://www.vr-bank.de/privatkunden/girokonto-kreditkarten/service/waehrung/waehrung-bestellen.html">VR-Bank</a> -&gt; Reisebank</td>
+        <td><a href="https://web.archive.org/web/20201019154302/https://www.vr-bank.de/privatkunden/girokonto-kreditkarten/service/waehrung/waehrung-bestellen.html">VR-Bank</a> -&gt; Reisebank</td>
         <td>-</td>
         <td>-</td>
         <td></td>

@@ -10,18 +10,18 @@ tags: Python, Google Code Jam, NumPy, itertools
 featured_image: 2012/04/code-jam-logo.png
 ---
 <ul>
-<li>Problem A (<a href="https://code.google.com/codejam/contest/2418487/dashboard#s=p0">Bullseye</a>):
+<li>Problem A (<a href="https://web.archive.org/web/20130430220345/http://code.google.com/codejam/contest/2418487/dashboard#s=p0">Bullseye</a>):
   <ul>
     <li>Small Set: 5856/6195 users (95%)</li>
     <li>Large Set: 1806/4795 users (38%)</li>
   </ul>
-<li>Problem B (<a href="https://code.google.com/codejam/contest/2418487/dashboard#s=p1">Manage your Energy</a>):
+<li>Problem B (<a href="https://web.archive.org/web/20130430220345/http://code.google.com/codejam/contest/2418487/dashboard#s=p1">Manage your Energy</a>):
   <ul>
     <li>Small Set: 2323/3789 users (61%)</li>
     <li>Large Set: 456/1133 users (40%)</li>
   </ul>
 </li>
-<li>Problem C (<a href="https://code.google.com/codejam/contest/2418487/dashboard#s=p2">Good Luck</a>):
+<li>Problem C (<a href="https://web.archive.org/web/20130430220345/http://code.google.com/codejam/contest/2418487/dashboard#s=p2">Good Luck</a>):
   <ul>
     <li>Small Set: 1366/1774 users (77%)</li>
     <li>Large Set: 31/605 users (5%)</li>

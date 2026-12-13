@@ -14,14 +14,14 @@ Run &rarr; Run Configurations ... &rarr; Arguments
 
 <h2>args4j</h2>
 <blockquote>args4j is a small Java class library that makes it easy to parse command line options/arguments in your CUI application.</blockquote>
-Source: <a href="http://args4j.kohsuke.org/">args4j.kohsuke.org</a>
+Source: <a href="https://web.archive.org/web/20120616041515/http://args4j.kohsuke.org/">args4j.kohsuke.org</a>
 
 Lets see how easy it really is.
 
 <h3>Requirements</h3>
 First, you have to get the package. It is not in my Ubuntu-Version, but <a href="http://packages.ubuntu.com/quantal/libargs4j-java">Ubuntu Quantal will have args4j</a>. The package is called <code>libargs4j-java</code>.
 
-If you can't install it this way, you have to <a href="http://maven.jenkins-ci.org/content/repositories/releases/args4j/">download args4j</a>. Currently, it is <a href="http://maven.jenkins-ci.org/content/repositories/releases/args4j/args4j/2.0.21/args4j-2.0.21.jar">args4j-2.0.21.jar</a>.
+If you can't install it this way, you have to <a href="https://web.archive.org/web/20120617024023/http://maven.jenkins-ci.org/content/repositories/releases/args4j/">download args4j</a>. Currently, it is <a href="https://web.archive.org/web/20130901045709/http://maven.jenkins-ci.org/content/repositories/releases/args4j/args4j/2.0.21/args4j-2.0.21.jar">args4j-2.0.21.jar</a>.
 
 You can add this as an external jar to Eclipse:
 <ol>
@@ -165,7 +165,7 @@ I have not found a single, complete and working usage example.
 <h2>See also</h2>
 <ul>
   <li><a href="http://stackoverflow.com/q/367706/562769">Is there a good command line argument parser for Java?</a> - A lot of other command line parsers are mentioned for Java.</li>
-  <li><a href="http://args4j.kohsuke.org/args4j/apidocs/">args4j JavaDoc</a></li>
+  <li><a href="https://web.archive.org/web/20120617111908/http://args4j.kohsuke.org/args4j/apidocs/">args4j JavaDoc</a></li>
   <li><a href="https://commons.apache.org/proper/commons-cli/apidocs/index.html">Apache CLI JavaDoc</a></li>
   <li><a href="../how-to-parse-command-line-arguments-in-python/">How to parse command line arguments in Python</a></li>
 </ul>

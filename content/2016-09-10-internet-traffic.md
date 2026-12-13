@@ -104,4 +104,4 @@ Watching the German 20 o'clock news (15 minutes on tagesschau.de) is about
 
 ### Publishing Blog articles
 
-For [ml-ka.de](https://ml-ka.de/) it is less than 10&thinsp;KiB.
+For [ml-ka.de](https://web.archive.org/web/20170529043448/http://ml-ka.de/) it is less than 10&thinsp;KiB.

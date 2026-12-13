@@ -353,7 +353,7 @@ Das will die Bank auch wissen, wenn sie die Finanzierung prüft.
 
 ## Einzelnachweise
 
-[^1]: [Ausstattungsstandard](https://www.immobilienbewertung-info.de/themen/fachbegriffe/ausstattungsstandard/) via immobilienbewertung-info.de, abgerufen am 09.11.2024.
+[^1]: [Ausstattungsstandard](https://web.archive.org/web/20241005122753/https://www.immobilienbewertung-info.de/themen/fachbegriffe/ausstattungsstandard/) via immobilienbewertung-info.de, abgerufen am 09.11.2024.
 [^2]: [Wohnung und Haus – was zählt alles zu einer gehobenen Ausstattung?](https://www.edle-bauelemente.de/wohnung-und-haus-was-zaehlt-alles-zu-einer-gehobenen-ausstattung/) via Edle Bauelemente, 11.10.2016.
 [^3]: [Was ist eigentlich eine gehobene Gebäudeausstattung aus Sicht der Gebäudeversicherung?](https://versicherungsmakler-guetersloh.de/was-ist-eigentlich-eine-gehobene-gebaeudeausstattung-aus-sicht-der-gebaeudeversicherung/) via versicherungsmakler-guetersloh.de, abgerufen am 09.11.2024.
 [^4]: [Ausstattungsmerkmale und Lage beim Hausverkauf](https://www.praxiswissen-immobilien.de/ausstattung-lage-immobilie/) via praxiswissen-immobilien.de, abgerufen am 09.11.2024.

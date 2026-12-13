@@ -23,7 +23,7 @@ following articles:
 I've tried to create an [MWE for biblatex](https://github.com/MartinThoma/LaTeX-examples/tree/master/documents/biblatex-mwe), but as I don't really know much about BibTeX it's probably not
 the best resource to start with.
 
-A longer [working example of BibTeX](https://github.com/MartinThoma/write-math/tree/master/bachelor-arbeit)
+A longer [working example of BibTeX](https://github.com/MartinThoma/write-math/tree/071e270ffdb1306a5b2141d149ef9eefe5a1848a/bachelor-arbeit)
 is my bachelor's thesis (work is still in (slow) progress).
 
 ## What is JabRef?

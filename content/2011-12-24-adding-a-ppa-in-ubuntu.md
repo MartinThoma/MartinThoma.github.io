@@ -35,6 +35,6 @@ sudo apt-get install clipgrab
 
 <h2>Further Reading</h2>
 <ul>
-  <li><a href="https://help.ubuntu.com/community/Repositories/CommandLine">Repositories and the CommandLine</a></li>
+  <li><a href="https://web.archive.org/web/20111021045339/https://help.ubuntu.com/community/Repositories/CommandLine">Repositories and the CommandLine</a></li>
   <li><a href="http://wiki.ubuntuusers.de/Clipgrab">Clipgrab</a> (German)</li>
 </ul>

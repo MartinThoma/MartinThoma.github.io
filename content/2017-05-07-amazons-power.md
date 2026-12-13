@@ -117,4 +117,4 @@ another topic.
 
 ## More
 
-* [Archäologie der Arbeit: Berufe, die es nicht mehr gibt](http://karrierenews.diepresse.com/home/karrieretrends/676855/Archaeologie-der-Arbeit_Berufe-die-es-nicht-mehr-gibt) (German)
+* [Archäologie der Arbeit: Berufe, die es nicht mehr gibt](https://web.archive.org/web/20170421123038/http://karrierenews.diepresse.com/home/karrieretrends/676855/Archaeologie-der-Arbeit_Berufe-die-es-nicht-mehr-gibt) (German)

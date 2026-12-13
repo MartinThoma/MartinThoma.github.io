@@ -132,7 +132,7 @@ und [Spanien](https://de.wikipedia.org/wiki/Verm%C3%B6gensteuer#Spanien) trägt 
 Deutschland hatte bis 1996 eine Vermögenssteuer, die jedoch ausgesetzt wurde,
 nachdem das Bundesverfassungsgericht sie wegen der ungleichen Bewertung von
 Immobilien und anderen Vermögensarten für verfassungswidrig erklärte
-([Quelle](https://www.zdf.de/nachrichten/wirtschaft/vermoegen-steuer-deutschland-100.html)).
+([Quelle](https://web.archive.org/web/20250109113146/https://www.zdf.de/nachrichten/wirtschaft/vermoegen-steuer-deutschland-100.html)).
 Anstatt die Steuer zu reformieren, setzte die Regierung Kohl sie damals aus.
 
 Wie viel könnte eine Vermögenssteuer einbringen? Hier einige Schätzungen:
@@ -150,7 +150,7 @@ Wie viel könnte eine Vermögenssteuer einbringen? Hier einige Schätzungen:
 
 Steuerbetrug und unvorhergesehene Steuervermeidung belasten die Staatskasse erheblich.
 Beispiele wie [Cum-Ex und Cum-Cum](https://de.wikipedia.org/wiki/Dividendenstripping), die
-[Güterstandsschaukel](https://www.schafeld-partner.de/die-gueterstandsschaukel-ein-geeignetes-instrument-zur-steuerfreien-vermoegensuebertragung/),
+[Güterstandsschaukel](https://web.archive.org/web/20241210170452/https://www.schafeld-partner.de/die-gueterstandsschaukel-ein-geeignetes-instrument-zur-steuerfreien-vermoegensuebertragung/),
 und [Share Deals](https://de.wikipedia.org/wiki/Anteilskauf#Immobilienwesen) zeigen, dass die bestehenden Regelungen gezielt umgangen werden. Hinzu kommen Probleme mit Geldwäsche, wie die Enthüllungen der
  [Panama Papers](https://de.wikipedia.org/wiki/Panama_Papers#Deutschland) und
 der [Paradise Papers](https://de.wikipedia.org/wiki/Paradise_Papers) eindrucksvoll darlegen.
@@ -182,7 +182,7 @@ Mitarbeitern. Davor zittern selbst große internationale Firmen. Wir haben
 das [Bundeszentralamt für
 Steuern](https://de.wikipedia.org/wiki/Finanzverwaltung_(Deutschland)) mit etwa
 2000 Mitarbeitern und [530 Finanzämter](https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Video-Textfassungen/Finanzisch/textfassung-finanzisch-fuer-anfaenger-finanzamt-oder-amt.html)
-mit insgesamt etwa [97.603 Mitarbeitern in den Finanzämtern](https://www.sulzinger.info/wie-viele-menschen-arbeiten-beim-finanzamt/).
+mit insgesamt etwa [97.603 Mitarbeitern in den Finanzämtern](https://web.archive.org/web/20250118040914/https://www.sulzinger.info/wie-viele-menschen-arbeiten-beim-finanzamt/).
 
 
 ## Mythen
@@ -333,7 +333,7 @@ Deutschland](https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Erwerbstaetig
 lag 2023 bei 77,2% und damit höher als je zuvor. Dennoch ist der Unterschied
 zwischen Frauen (73,6%) und Männern (80,8%) immer noch groß. Einer der
 wichtigsten Faktoren ist Care-Arbeit: Kinderbetreuung und Pflege.
-Allein [in Bayern fehlen 70.100 Kita-Plätze](https://www.br.de/nachrichten/bayern/studie-in-bayern-fehlen-rund-70-000-kita-plaetze,TwsXEm6).
+Allein [in Bayern fehlen 70.100 Kita-Plätze](https://web.archive.org/web/20241220131603/https://www.br.de/nachrichten/bayern/studie-in-bayern-fehlen-rund-70-000-kita-plaetze,TwsXEm6).
 
 27% der Frauen in Teilzeit haben wegen Kinderbetreuung die Arbeit reduziert ([Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/04/PD24_N017_13.html)).
 
@@ -387,7 +387,7 @@ Wenn es um nicht-akademische Berufe geht, sehe ich hier Handlungsbedarf:
 Es kann nicht sein, dass Investitionen monatelang blockiert werden, weil
 Genehmigungsverfahren zu lange dauern. Exemplarisch sollte man hier den Bau
 von Windkraftanlagen nennen: 2024 hat man es beschleunigt, und dennoch dauert
-das Genehmigungsverfahren im besten Fall 7 Monate in Bayern ([Quelle](https://www.br.de/nachrichten/bayern/bayern-kommt-bei-genehmigungen-fuer-windraeder-nicht-hinterher,UOGUEKW)). In
+das Genehmigungsverfahren im besten Fall 7 Monate in Bayern ([Quelle](https://web.archive.org/web/20250116113736/https://www.br.de/nachrichten/bayern/bayern-kommt-bei-genehmigungen-fuer-windraeder-nicht-hinterher,UOGUEKW)). In
 Mecklenburg-Vorpommern dauert es 33 Monate im Schnitt ([Quelle](https://www.agrarheute.com/management/recht/windkraft-unternehmen-verklagen-behoerden-7-monate-zeit-dauert-33-612991)) und damit am längsten ([Quelle](https://www.zeit.de/news/2024-04/25/studie-windrad-genehmigungen-dauern-in-mv-am-laengsten)).
 
 Leider kenne ich mich hier nicht gut aus. Ich würde vermuten, dass Prozesse

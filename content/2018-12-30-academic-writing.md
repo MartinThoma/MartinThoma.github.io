@@ -36,7 +36,7 @@ like to share with you.
 ## Miscellaneous
 
 * [Is “data” treated as singular or plural in formal contexts?](https://english.stackexchange.com/a/6913/9880)
-* [‘Less’ or ‘fewer’?](https://en.oxforddictionaries.com/usage/less-or-fewer)
+* [‘Less’ or ‘fewer’?](https://web.archive.org/web/20181118232035/https://en.oxforddictionaries.com/usage/less-or-fewer)
 * Look for "make"
 * "I", "we" or "the author"?
 

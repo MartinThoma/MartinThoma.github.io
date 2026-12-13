@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, Clustering, SVM, University, Machine Learning, AI, KIT
 featured_image: logos/klausur.png
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Analysetechniken für große Datenbestände&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://dbis.ipd.kit.edu/english/336.php">Herrn Prof. Dr.-Ing. Klemens Böhm</a> im Wintersemester 2015/2016 gehört.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Analysetechniken für große Datenbestände&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://web.archive.org/web/20160922182405/http://dbis.ipd.kit.edu/english/336.php">Herrn Prof. Dr.-Ing. Klemens Böhm</a> im Wintersemester 2015/2016 gehört.</div>
 
 In der Vorlesung 'Analysetechniken für große Datenbestände' werden vor allem
 Association Rule Mining und Clustering-Techniken besprochen. Zum Association
@@ -547,7 +547,7 @@ Anwendungen von Association Rules denkbar:
 * Online-Konfiguratoren: Welche Konfigurationen sollte man "bündeln", z.B. bei
   Autos in eine "Sport-Variante"?
 * Last.fm: Music Recommendations
-* Medicine: [Implementation of Apriori Algorithm in Health Care Sector: A Survey](http://static.ijcsce.org/wp-content/uploads/2013/12/IJCSCE110513.pdf)
+* Medicine: [Implementation of Apriori Algorithm in Health Care Sector: A Survey](https://web.archive.org/web/20160418003853/http://static.ijcsce.org/wp-content/uploads/2013/12/IJCSCE110513.pdf)
 
 <dl>
     <dt><dfn id="frequent-itemset">Frequent Itemset</dfn></dt>
@@ -646,7 +646,7 @@ Anwendungen von Association Rules denkbar:
             $i$ die Frequent-Itemsets zu finden.</li>
     </ol>
 
-    Siehe auch: <a href="https://www.cs.sfu.ca/~jpei/publications/sigmod00.pdf">Mining Frequent Patterns without Candidate Generation</a> und <a href="http://www.singularities.com/blog/2015/08/apriori-vs-fpgrowth-for-frequent-item-set-mining">ein sehr guter Blog post</a>
+    Siehe auch: <a href="https://www.cs.sfu.ca/~jpei/publications/sigmod00.pdf">Mining Frequent Patterns without Candidate Generation</a> und <a href="https://web.archive.org/web/20160419082052/http://www.singularities.com/blog/2015/08/apriori-vs-fpgrowth-for-frequent-item-set-mining">ein sehr guter Blog post</a>
     </dd>
     <dt><dfn id="sampling">Sampling</dfn></dt>
     <dd>Berechnung auf einer Stichprobe durchführen</dd>
@@ -662,7 +662,7 @@ Anwendungen von Association Rules denkbar:
 
 Siehe auch:
 
-* [Market Basket Analysis with R](http://www.salemmarafi.com/code/market-basket-analysis-with-r/comment-page-1/)
+* [Market Basket Analysis with R](https://web.archive.org/web/20160412134410/http://www.salemmarafi.com/code/market-basket-analysis-with-r/comment-page-1/)
 * [Market Basket Analysis and Recommendation Engines](https://www.knime.org/knime-applications/market-basket-analysis-and-recommendation-engines)
 
 ### Constraints
@@ -766,7 +766,7 @@ Slides: `9-Clustering-1.pdf` und `9-Clustering-2.pdf`
         Medoid-Menge weiter. Bringt eine vorgegebene Anzahl zufälliger Tausche
         keine Verbesserung, hat man ein lokales Optimum gefunden.<br/>
         <br/>
-        Siehe auch: <a href="http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=1033770&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel5%2F69%2F22199%2F01033770.pdf%3Farnumber%3D1033770">CLARANS: a method for clustering objects for spatial data mining</a>
+        Siehe auch: CLARANS: a method for clustering objects for spatial data mining
         </dd>
     <dt><dfn>CF-Tree</dfn> (<dfn>Clustering Feature Tree</dfn>)</dt>
     <dd>Ein CF-Tree ist ein höhenbalancierter Baum. Jeder Knoten des Baums
@@ -794,7 +794,6 @@ Slides: `9-Clustering-1.pdf` und `9-Clustering-2.pdf`
         </ul>
         Siehe auch:
         <ul>
-            <li><a href="https://www.youtube.com/watch?v=FAVETO6EK9E">YouTube</a> (7:24min)</li>
             <li><a href="http://dl.acm.org/citation.cfm?id=233324">BIRCH: an efficient data clustering method for very large databases</a></li>
         </ul>
     </dd>
@@ -1658,9 +1657,9 @@ machen.
 ## Material und Links
 
 Die Vorlesung wurde gestreamt und ist unter
-[mml-streamdb01.ira.uka.de](http://mml-streamdb01.ira.uka.de/) verfügbar.
+[mml-streamdb01.ira.uka.de](https://web.archive.org/web/20160501035404/http://mml-streamdb01.ira.uka.de/) verfügbar.
 
-* [Vorlesungswebsite](https://dbis.ipd.kit.edu/2261.php)
+* [Vorlesungswebsite](https://web.archive.org/web/20160422060028/http://dbis.ipd.kit.edu/2261.php)
 * [Ilias](https://ilias.studium.kit.edu/goto_produktiv_crs_477914.html)
 
 Literatur:

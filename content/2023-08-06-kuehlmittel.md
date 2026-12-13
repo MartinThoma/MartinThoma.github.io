@@ -27,7 +27,7 @@ Ein Kernattribut ist das Kühlmittel.
 * **R-134a** hat einen GWP von 1430.
 * **R-22** wurde durch R32 abgelöst, da der GWP von R22 1810 beträgt.
 * **R410A** wurde durch R32 abgelöst, da das Treibhauspotenzial von R410A mit 2088 zu hoch ist.
-* **R290** (Propan) hat GWP=3 und einen Siedepunkt von −42,1 °C. Die Luft-Wasser-Wärmepumpe von [LAMBDA](https://lambda-wp.at/luft/) verwendet 1,2kg R290.
+* **R290** (Propan) hat GWP=3 und einen Siedepunkt von −42,1 °C. Die Luft-Wasser-Wärmepumpe von [LAMBDA](https://web.archive.org/web/20230603152550/https://lambda-wp.at/luft/) verwendet 1,2kg R290.
 * **R-600**
 
 

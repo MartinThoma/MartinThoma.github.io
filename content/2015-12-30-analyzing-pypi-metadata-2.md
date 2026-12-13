@@ -223,7 +223,7 @@ However, my friend Nilan, who knows a lot about graphs, sent me a link to
 StackOverflow: [Visualizing Undirected Graph That's Too Large for GraphViz?](http://stackoverflow.com/q/238724/562769)
 
 This led me to [Gephi](http://gephi.org/) and the
-[OpenOrd](https://marketplace.gephi.org/plugin/openord-layout/) layout plugin.
+[OpenOrd](https://web.archive.org/web/20150923004152/https://marketplace.gephi.org/plugin/openord-layout/) layout plugin.
 It didn't work for the complete graph (see
 [issues/1207](https://github.com/gephi/gephi/issues/1207)), but it worked after I
 removed the single nodes without edges.

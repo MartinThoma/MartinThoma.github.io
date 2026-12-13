@@ -131,7 +131,7 @@ main.py:35: error: Argument 1 to "assert_never" has incompatible type "Literal[H
 
 You can make Enums JSON-serializable, but you have to give it a little bit of thought:
 
-[**Convert a Python Enum to JSON** *A trivial way to make a Python Enum which is based on string tokens JSON-serializable is to inherit both str and Enum…*py.watch](https://py.watch/convert-a-python-enum-to-json-5eb5e94ecc9)
+[**Convert a Python Enum to JSON** *A trivial way to make a Python Enum which is based on string tokens JSON-serializable is to inherit both str and Enum…*py.watch](https://web.archive.org/web/20220202235150/https://py.watch/convert-a-python-enum-to-json-5eb5e94ecc9)
 
 ## № 2: Plain class attributes
 

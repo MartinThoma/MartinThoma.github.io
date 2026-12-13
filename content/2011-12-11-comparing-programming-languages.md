@@ -18,7 +18,7 @@ If you want to compare programming languages, I can recommend the following link
 <ul>
 	<li><a href="http://en.literateprograms.org/">literateprograms.org</a>, </li>
 	<li><a href="http://rosettacode.org/wiki/Rosetta_Code">Rosetta Code</a>, </li>
-	<li><a href="http://www.99-bottles-of-beer.net/abc.html">99-bottles-of-beer.net</a>,</li>
+	<li><a href="https://web.archive.org/web/20111207224439/http://www.99-bottles-of-beer.net/abc.html">99-bottles-of-beer.net</a>,</li>
 	<li><a href="http://en.wikipedia.org/wiki/Comparison_of_programming_languages_(basic_instructions)">Comparison of programming languages (basic instructions)</a>, </li>
 	<li><a href="http://en.wikipedia.org/wiki/Comparison_of_programming_languages">Comparison of programming languages</a></li>
 </ul>

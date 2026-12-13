@@ -153,7 +153,7 @@ I tried to find the most popular ones and categorize them.
             <a href="https://www.xbox.com/de-DE/games/store/it-takes-two-digitale-version/9NXVC0482QS5/0010">It Takes Two</a> (12€ - 40€),
             <a href="https://www.xbox.com/de-DE/games/store/a-way-out/BWVBNCMF22ZK/0001">A Way Out</a> (5€ - 30€),
             <a href="https://www.xbox.com/de-DE/games/store/dont-starve-together-console-edition/BQ7NMRJT1NQ4/0001">Don't Starve Together</a> (15€),
-            <a href="https://www.xbox.com/de-DE/games/store/ark-survival-evolved/BNBLC4ZGFNKB">Ark Survival Evolved</a> (3€ - 15€, <a href="https://www.youtube.com/watch?v=-MufVi31FHI">Gameplay</a>),
+            <a href="https://www.xbox.com/de-DE/games/store/ark-survival-evolved/BNBLC4ZGFNKB">Ark Survival Evolved</a> (3€ - 15€),
             <a href="https://www.xbox.com/de-DE/games/store/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles/9NVH4XG38T95/0010">Demon Slayer</a> (24€ - 90€, <a href="https://www.youtube.com/watch?v=2heOdvLH7wo">Gameplay</a>),
             <a href="https://www.xbox.com/de-DE/games/store/divinity-original-sin-2-definitive-edition/BW8PVL4CJ2Q6/0001">Divinity Original Sin 2</a>,
             <a href="https://www.xbox.com/de-DE/games/store/tiny-tinas-wonderlands-chaotic-great-edition/9N61FL5WCCF6/0010">Tiny Tina's Wonderlands</a> (23€ - 90€, <a href="https://www.youtube.com/watch?v=RxzWmzFoI6c">Gameplay</a>)

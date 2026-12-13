@@ -228,7 +228,7 @@ were just good?
 
 ## Everdigi and Hanmir
 
-I bought [Everdigi](https://www.amazon.de/gp/product/B073TZ1DY7?psc=1) for 8.59 EUR and [Hanmir](https://www.amazon.de/gp/product/B0793R9D7F?psc=1) for 12.99 EUR. I returned both of them.
+I bought Everdigi for 8.59 EUR and [Hanmir](https://www.amazon.de/gp/product/B0793R9D7F?psc=1) for 12.99 EUR. I returned both of them.
 I don't remember the reason. I think they might have been super uncomfortable.
 
 

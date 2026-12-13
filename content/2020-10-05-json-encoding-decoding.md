@@ -251,7 +251,7 @@ One indicator of how easy it might be to resolve problems is to ask questions an
 
 * [SimpleJSON](https://github.com/simplejson/simplejson/issues/267): I got a response the next day. The response was clear, easy to follow, and friendly. Bob Ippolito answered me — the guy who originally developed it and who also is mentioned in the Python docs for the JSON module!
 * [uJSON](https://github.com/ultrajson/ultrajson/issues/428): I got a clear, friendly, easy-to-follow answer within 30 minutes (by @hugovk).
-* [ORJSON](https://github.com/ijl/orjson/issues/127): No answer after 8 days.
+* [ORJSON](https://web.archive.org/web/20201208082748/https://github.com/ijl/orjson/issues/127): No answer after 8 days.
 * [PySIMDJSON](https://github.com/TkTech/pysimdjson/issues/54): No answer after 8 days.
 * [Python-RapidJSON](https://github.com/python-rapidjson/python-rapidjson/issues/140): I got a clear, friendly, easy-to-follow answer within 30 minutes. A [simple PR](https://github.com/python-rapidjson/python-rapidjson/pull/143) wasn’t merged after two days.
 

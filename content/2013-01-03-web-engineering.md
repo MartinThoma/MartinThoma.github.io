@@ -24,7 +24,7 @@ Herr Dr. Nussbaumer hält die Vorlesung sehr interaktiv. Er stellt viele Fragen,
 Die Struktur unter &bdquo;Vorbereitung&ldquo; richtet sich nach dem Aufbau der Folien.
 
 <h2>Vorbereitung</h2>
-Prüfungsprotokolle sind bei der <a href="http://www.fsmi.uni-karlsruhe.de/Studium/Pruefungsprotokolle/">Fachschaft Informatik</a> zu erhalten. <a href="../images/2013/01/muendlich-we-2013-martin-thoma.pdf">Mein Prüfungsprotokoll</a> ist hier und die <a href="https://github.com/MartinThoma/LaTeX-examples/tree/master/documents/kit-muendlich-info">TeX-Quelldateien</a> bekommt ihr natürlich auch.
+Prüfungsprotokolle sind bei der <a href="https://web.archive.org/web/20130105073901/http://www.fsmi.uni-karlsruhe.de/Studium/Pruefungsprotokolle/">Fachschaft Informatik</a> zu erhalten. <a href="../images/2013/01/muendlich-we-2013-martin-thoma.pdf">Mein Prüfungsprotokoll</a> ist hier und die <a href="https://github.com/MartinThoma/LaTeX-examples/tree/master/documents/kit-muendlich-info">TeX-Quelldateien</a> bekommt ihr natürlich auch.
 
 Im Folgenden sind einige Stichpunkte aufgelistet, die jedem etwas sagen sollten.
 
@@ -141,7 +141,7 @@ Im Folgenden sind einige Stichpunkte aufgelistet, die jedem etwas sagen sollten.
         <ul>
           <li>Rollen: Scrum Master, Product Owner, Development Team</li>
           <li>Iterations, Sprints, User Stories</li>
-          <li><a href="http://if-blog.de/scrum-plakat">Scrum Plakat</a></li>
+          <li><a href="https://web.archive.org/web/20120903014529/http://if-blog.de/scrum-plakat/">Scrum Plakat</a></li>
           <li><a href="https://www.youtube.com/watch?v=r6brn76hDec">Video: What is Scrum?</a>, <a href="https://www.youtube.com/watch?v=XU0llRltyFM#t=32s">Scrum in 8 minutes</a>, <a href="http://refcardz.dzone.com/refcardz/scrum">Scrum Refcard</a>, <a href="http://sendspace.com/pro/dl/qh5zug">Scrum Master Checklist</a></li>
         </ul>
       </li>
@@ -298,7 +298,7 @@ Workshops &rarr; Notes from members &rarr; Briefing package with membership vote
 
 <details class="question">
 <summary>Wie läuft ein HTTP-Request ab?</summary>
-<div class="answer">Siehe <a href="http://www.tecchannel.de/netzwerk/management/401210/hypertext_transfer_protocol/index2.html">TecChannel</a>
+<div class="answer">Siehe <a href="https://web.archive.org/web/20130101195435/http://www.tecchannel.de/netzwerk/management/401210/hypertext_transfer_protocol/index2.html">TecChannel</a>
 </div>
 </details>
 

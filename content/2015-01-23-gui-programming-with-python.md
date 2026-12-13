@@ -99,15 +99,15 @@ one. Please let me know if I should add something, replace something:
     </tr>
     <tr>
         <th class="border-right">Documentation</th>
-        <td><a href="http://www.gtk.org/documentation.php">gtk.org/documentation.php</a></td>
+        <td><a href="https://web.archive.org/web/20150202233626/http://www.gtk.org/documentation.php">gtk.org/documentation.php</a></td>
         <td><a href="http://doc.qt.io/">doc.qt.io</a></td>
         <td><a href="http://www.tkdocs.com/">tkdocs.com</a></td>
         <td><a href="http://wxwidgets.org/docs/">wxwidgets.org/docs</a></td>
     </tr>
     <tr>
         <th class="border-right">Tutorial</th>
-        <td><a href="https://developer.gnome.org/gtk-tutorial/stable/">developer.gnome.org/gtk-tutorial/stable</a></td>
-        <td><a href="http://qt-project.org/doc/qt-4.8/tutorials.html">qt-project.org/doc/qt-4.8/tutorials.html</a></td>
+        <td><a href="https://web.archive.org/web/20150103055254/https://developer.gnome.org/gtk-tutorial/stable/">developer.gnome.org/gtk-tutorial/stable</a></td>
+        <td><a href="https://web.archive.org/web/20150207232828/http://qt-project.org/doc/qt-4.8/tutorials.html">qt-project.org/doc/qt-4.8/tutorials.html</a></td>
         <td><a href="http://www.tkdocs.com/tutorial/index.html">tkdocs.com/tutorial</a></td>
         <td><a href="https://www.wxwidgets.org/docs/tutorials/">wxwidgets.org/docs/tutorials</a></td>
     </tr>
@@ -135,7 +135,7 @@ one. Please let me know if I should add something, replace something:
     <tr>
         <th class="border-right">Python binding</th>
         <td>PyGTK (<a href="http://www.pygtk.org/pygtk2reference/">docs</a>)</td>
-        <td>PySide (<a href="http://qt-project.org/wiki/PySide">docs</a>), PyQt</td>
+        <td>PySide (<a href="https://web.archive.org/web/20150202090655/http://qt-project.org/wiki/pyside">docs</a>), PyQt</td>
         <td>Tkinter (<a href="https://docs.python.org/3/library/tkinter.html">docs</a>)</td>
         <td>wxPython (<a href="http://www.wxpython.org/">docs</a>)</td>
     </tr>
@@ -155,7 +155,7 @@ one. Please let me know if I should add something, replace something:
     </tr>
     <tr>
         <th class="border-right">Famous applications</th>
-        <td>Gnome applications like Inkscape, <a href="https://github.com/elbersb/otr-verwaltung">OTR-Verwaltung</a></td><!-- GTK-->
+        <td>Gnome applications like Inkscape, <a href="https://web.archive.org/web/20100814222122/http://github.com/elbersb/otr-verwaltung">OTR-Verwaltung</a></td><!-- GTK-->
         <td>vlc, Virtual Box, KDE applications like K3B, <a href="https://github.com/dae/anki">Anki</a></td><!-- Qt-->
         <td>I could not find any</td><!-- Tk-->
         <td>Code::Blocks<br/>FileZilla<br/>0 A.D.</td><!-- wxwidgets-->
@@ -180,7 +180,7 @@ There are also some applications which use custom UI toolkits:
 
 Qt-specific
 
-* [Differences Between PySide and PyQt](http://qt-project.org/wiki/Differences_Between_PySide_and_PyQt)
+* [Differences Between PySide and PyQt](https://web.archive.org/web/20150219064404/http://qt-project.org/wiki/Differences_Between_PySide_and_PyQt)
 * [Should I use PyQt or PySide for a new Qt project?](http://askubuntu.com/q/140740/10425)
 * [PyQt or PySide - which one to use](http://stackoverflow.com/q/6888750/562769)
-* [Developing Cross Platform Application using Qt, PyQt and PySide : Introduction - Part 1 of 5](http://pythonthusiast.pythonblogs.com/230_pythonthusiast/archive/1348_developing_cross_platform_application_using_qt_pyqt_and_pyside__introduction-part_1_of_5.html)
+* [Developing Cross Platform Application using Qt, PyQt and PySide : Introduction - Part 1 of 5](https://web.archive.org/web/20150206054358/http://pythonthusiast.pythonblogs.com/230_pythonthusiast/archive/1348_developing_cross_platform_application_using_qt_pyqt_and_pyside__introduction-part_1_of_5.html)

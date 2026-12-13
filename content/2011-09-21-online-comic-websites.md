@@ -18,7 +18,7 @@ All of those Websites offer one small comic strip each day. Some of them are a b
 <h2>hijinks ensue</h2>
 <figure>
     <a href="../images/2011/09/hijinksensue.png"><img src="../images/2011/09/hijinksensue.png" alt="hijinks ensue" width="320" height="174" loading="lazy"></a>
-    <figcaption><a href='http://hijinksensue.com/2011/01/11/failed-enterprises/' rel='nofollow'>www.hijinksensue.com</a></figcaption>
+    <figcaption><a href='https://hijinksensue.com/comic/failed-enterprises/' rel='nofollow'>www.hijinksensue.com</a></figcaption>
 </figure>
 
 <h2>Penny Arcade</h2>

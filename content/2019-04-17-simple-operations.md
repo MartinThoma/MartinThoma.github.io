@@ -224,7 +224,7 @@ And some other reference points:
     * [http://martin-thoma.de via hosting.de](http://martin-thoma.de): 52ms - 61ms
     * [https://google.de](https://google.de): 110ms - 170ms
     * [https://joyn.de](https://joyn.de/): 130ms - 190ms
-    * [https://blog.fefe.de](https://blog.fefe.de/): 150ms - 180ms
+    * [https://blog.fefe.de](https://web.archive.org/web/20190417184141/http://blog.fefe.de/): 150ms - 180ms
     * [https://martin-thoma.com](../) via GitHub: 320ms - 420ms
     * [https://netflix.com](https://netflix.com/): 230ms - 500ms
 * API request with network:

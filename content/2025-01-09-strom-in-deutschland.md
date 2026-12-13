@@ -194,7 +194,7 @@ Anlagen ist es günstiger:
 * 50MW: 5,33 ct/kWh
 
 Frankreich hatte lange Zeit sehr günstigen Strom für
-die Endverbraucher, weil sie den Strom subventioniert haben. [Atomstrom in Frankreich wird nun teurer](https://www.zdf.de/nachrichten/politik/ausland/atomenergie-strom-frankreich-100.html). [2022 wurde der verschuldete Stromkonzern EDF verstaatlicht](https://www.tagesschau.de/wirtschaft/unternehmen/edf-verstaatlichung-101.html) - sonst
+die Endverbraucher, weil sie den Strom subventioniert haben. [Atomstrom in Frankreich wird nun teurer](https://web.archive.org/web/20250112145157/https://www.zdf.de/nachrichten/politik/ausland/atomenergie-strom-frankreich-100.html). [2022 wurde der verschuldete Stromkonzern EDF verstaatlicht](https://www.tagesschau.de/wirtschaft/unternehmen/edf-verstaatlichung-101.html) - sonst
 hätten die Franzosen die Strompreise noch weiter erhöhen müssen.
 
 Siehe auch:
@@ -202,7 +202,7 @@ Siehe auch:
 * BMUV: [Bericht über Kosten und Finanzierung der Entsorgung bestrahlter Brennelemente und radioaktiver Abfälle](https://www.bmuv.de/fileadmin/Daten_BMU/Download_PDF/Nukleare_Sicherheit/abfallentsorgung_kosten_finanzierung_bf.pdf), 2015.
 * Matthias Janson: [Folgekosten von Atomstrom am höchsten](https://de.statista.com/infografik/27231/kosten-der-stromerzeugung-in-deutschland-nach-energietraeger/) auf statista.com, 2022.
 * BUND: [Die wahren Kosten von Atomkraft](https://www.bund-sh.de/energie/atomkraft/hintergrund/die-wahren-kosten-von-atomkraft/)
-* IG Metall: [Das Märchen vom billigen Atomstrom](https://www.igmetall.de/politik-und-gesellschaft/umwelt-und-energie/das-maerchen-vom-billigen-atomstrom), 2011.
+* IG Metall: [Das Märchen vom billigen Atomstrom](https://web.archive.org/web/20250103233312/https://www.igmetall.de/politik-und-gesellschaft/umwelt-und-energie/das-maerchen-vom-billigen-atomstrom), 2011.
 * Florian Blümm: [Vollkosten pro kWh: Welche ist die günstigste Energiequelle 2024?](https://www.tech-for-future.de/kosten-kwh/), 09.10.2023.
 * Wissenschaftliche Dienste des Bundestags: [Zu Ausbaupotentialen der Wasserkraft in Deutschland](https://www.bundestag.de/resource/blob/905046/9d57e55ade81de8c742cbbddd5c11ce0/WD-8-026-22-pdf.pdf), 13.05.2022.
 
@@ -263,5 +263,5 @@ Um dieses Ziel zu erreichen, müssen wir:
   Richtung ([Video](https://www.youtube.com/watch?v=lk9xRjT4avg)).
 * [**Power-to-X**](https://de.wikipedia.org/wiki/Power-to-X): Wir können nicht
   nur Strom speichern, sondern auch Wasserstoff für die Stahlproduktion oder
-  [E-Fuels für Flugzeuge](https://www.br.de/nachrichten/wissen/gruenes-fliegen-wie-luftfahrt-klimafreundlicher-werden-kann,TqUWv6Q) und
+  [E-Fuels für Flugzeuge](https://web.archive.org/web/20241124163206/https://www.br.de/nachrichten/wissen/gruenes-fliegen-wie-luftfahrt-klimafreundlicher-werden-kann,TqUWv6Q) und
   [Methanol für Schiffe](https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/gruene-schifffahrt-methanol-schiff-ane-maersk-erstmals-in-hamburg-19616628.html) herstellen. [turn2x](https://turn2x.com/) ist hier interessant.

@@ -27,7 +27,7 @@ You can set up a first page in about 10 minutes, if you have a [DigitalOcean](ht
 1. Create [Docker digital ocean droplet](https://marketplace.digitalocean.com/apps/docker)
 2. Add SSH-Key to machine
 3. Clone GitHub repository
-4. Create A-Record in namecheap ([takes 24h](https://support.stackpath.com/hc/en-us/articles/360001079683-How-long-does-it-take-for-DNS-changes-to-be-reflected-))
+4. Create A-Record in namecheap ([takes 24h](https://web.archive.org/web/20191120050817/https://support.stackpath.com/hc/en-us/articles/360001079683-How-long-does-it-take-for-DNS-changes-to-be-reflected-))
 
 ## Flask Ecosystem
 
@@ -79,7 +79,7 @@ that doesn't exist, I might convert the HTML to Markdown and back with Pandoc.
         <td><a href="https://summernote.org/deep-dive/">custom</a></td>
         <td><a href="https://ckeditor.com/docs/ckeditor4/latest/guide/dev_toolbar.html">custom</a></td>
         <td>?</td>
-        <td><a href="https://imperavi.com/redactor/examples/buttons/change-buttons-in-the-toolbar/">custom</a></td>
+        <td><a href="https://web.archive.org/web/20200925061323/https://imperavi.com/redactor/examples/buttons/change-buttons-in-the-toolbar/">custom</a></td>
         <td><a href="https://github.com/yabwe/medium-editor/issues/1133">?</a></td>
         <td><a href="https://www.froala.com/wysiwyg-editor/v1.2/docs/examples/custom-toolbar">custom</a></td>
     </tr>
@@ -235,7 +235,7 @@ Usually, you can only write Markdown and see a preview:
 
 See also:
 
-* [OryEditor](https://ory-editor.aeneas.io/): Similar to Medium, but a lot more functionality
+* OryEditor: Similar to Medium, but a lot more functionality
 * [Trix](https://trix-editor.org/): Another super basic editor. Looks nice.
 * [TinyMCE](https://www.tiny.cloud/)
 
@@ -302,7 +302,7 @@ stuff from your site and being active on that site. Or at least reachable.
 
 ## More
 
-* OpenID: [developer.okta.com/blog/…/25/oidc-primer-part-1](https://developer.okta.com/blog/2017/07/25/oidc-primer-part-1) and [developer.okta.com/product](https://developer.okta.com/product/), [Coding Horror](https://blog.codinghorror.com/openid-does-the-world-really-need-yet-another-username-and-password/)
+* OpenID: [developer.okta.com/blog/…/25/oidc-primer-part-1](https://developer.okta.com/blog/2017/07/25/oidc-primer-part-1) and [developer.okta.com/product](https://web.archive.org/web/20191222200829/https://developer.okta.com/product/), [Coding Horror](https://blog.codinghorror.com/openid-does-the-world-really-need-yet-another-username-and-password/)
 * [Login design](https://blog.codinghorror.com/the-god-login/)
 * Bootstrap:
     * [startbootstrap.com/templates](https://startbootstrap.com/templates/)

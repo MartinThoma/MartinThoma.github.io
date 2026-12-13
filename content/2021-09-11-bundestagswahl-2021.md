@@ -79,7 +79,7 @@ Am Ende eines Jahres sollten Zertifikate verfallen und wieder neue versteigert w
 bei dem ein Zertifikat zur Emission einer Tonne CO<sub>2</sub> berechtigt.</b>
 Aktuell kostet jede Tonne CO<sub>2</sub> 55 EUR.[^5]
 
-Anhand des <a href="https://www.bmu.de/themen/klimaschutz-anpassung/klimaschutz/emissionshandel/nationaler-allokationsplan-nap">Nationalen Allokationsplanes (NAP)</a> werden
+Anhand des <a href="https://web.archive.org/web/20211025200544/https://www.bmu.de/themen/klimaschutz-anpassung/klimaschutz/emissionshandel/nationaler-allokationsplan-nap">Nationalen Allokationsplanes (NAP)</a> werden
 die Zertifikate in Deutschland verteilt. Initial wurde der
 historische Verbrauch festgestellt und orientiert an diesem bekommen die
 Unternehmen erstmal so viele Zertifikate geschenkt. Das nennt sich <b>Grandfathering</b>.
@@ -218,7 +218,7 @@ Hierbei interessant:
 
 Die [Bürgerversicherung](https://de.wikipedia.org/wiki/B%C3%BCrgerversicherung) ist eine Änderung der Struktur unserer Krankenversicherungen. Aktuell können Menschen mit hohem Einkommen aus der gesetzlichen Krankenversicherung austreten und sich ausschließlich privat versichern. Mit der Bürgerversicherung hätte jeder Mensch, unabhängig vom Einkommen, eine gesicherte medizinische Versicherung. In diese müsste dann auch jeder einzahlen. Private Versicherungen wären dann reine Zusatz- bzw. Komplementärversicherungen.
 
-✅ Gewünscht von SPD, [Grünen](https://www.gruene-bundestag.de/themen/gesundheit/die-gruene-buergerversicherung-fuer-gesundheit) und der [Linken](https://www.linksfraktion.de/themen/a-z/detailansicht/buergerinnenversicherung/)
+✅ Gewünscht von SPD, [Grünen](https://web.archive.org/web/20210926151657/https://www.gruene-bundestag.de/themen/gesundheit/die-gruene-buergerversicherung-fuer-gesundheit) und der [Linken](https://www.linksfraktion.de/themen/a-z/detailansicht/buergerinnenversicherung/)
 
 ❌ Abgelehnt von CDU/CSU und FDP
 
@@ -496,7 +496,7 @@ Die AfD habe ich bewusst nicht mit aufgenommen, da sie den Klimawandel leugnet.
     </tr>
     <tr>
         <th><a href="https://de.wikipedia.org/wiki/Kohleausstieg#Deutschland">Kohleausstieg</a></th>
-        <td class="cdu-bg"><a href="https://archiv.cdu.de/artikel/der-weg-aus-der-kohle-einigung-zum-kohleausstieg-steht">2038</a></td>
+        <td class="cdu-bg"><a href="https://web.archive.org/web/20211016153736/https://archiv.cdu.de/artikel/der-weg-aus-der-kohle-einigung-zum-kohleausstieg-steht">2038</a></td>
         <td class="spd-bg"><a href="https://www.spd.de/aktuelles/kohleausstieg/">2038</a></td>
         <td class="green-bg"><a href="https://www.gruene-bundestag.de/themen/kohleausstieg">2030</a></td>
         <td class="fdp-bg">2038</td>
@@ -794,7 +794,7 @@ abschaffen</a></td>
         <th>Whistleblower-Schutz</th>
         <td class="cdu-bg">❌</td>
         <td class="spd-bg">❌</td>
-        <td class="green-bg"><a href="https://www.gruene-bundestag.de/themen/rechtspolitik/eu-whistleblower-richtlinie-umfassend-umsetzen">✅</a></td>
+        <td class="green-bg"><a href="https://web.archive.org/web/20210926155925/https://www.gruene-bundestag.de/themen/rechtspolitik/eu-whistleblower-richtlinie-umfassend-umsetzen">✅</a></td>
         <td class="fdp-bg"><a href="https://www.fdp.de/forderung/besserer-schutz-von-whistleblowern">✅</a></td>
         <td class="linke-bg"><a href="https://www.linksfraktion.de/themen/a-z/detailansicht/whistleblowing/">✅</a></td>
     </tr>
@@ -831,7 +831,7 @@ abschaffen</a></td>
         <td class="linke-bg">✅</td>
     </tr>
     <tr>
-        <th><a href="https://de.wikipedia.org/wiki/Liste_von_Korruptionsaff%C3%A4ren_um_Politiker_in_der_Bundesrepublik_Deutschland">Korruptionsskandale</a> der letzten 4 Jahre</th>
+        <th><a href="https://de.wikipedia.org/wiki/Kategorie:Politische_Aff%C3%A4re_in_Deutschland">Korruptionsskandale</a> der letzten 4 Jahre</th>
         <td class="cdu-bg">
             <ol>
                 <li><a href="https://de.wikipedia.org/wiki/Maskenaff%C3%A4re">Maskenaffäre</a></li>
@@ -972,7 +972,7 @@ abschaffen</a></td>
         <th>Drohnenmorde via Ramstein unterbinden[^27][^28]</th>
         <td class="cdu-bg">❌</td>
         <td class="spd-bg">❌</td>
-        <td class="green-bg"><a href="https://www.gruene-bundestag.de/themen/sicherheitspolitik/ramstein-nicht-fuer-voelkerrechtswidrige-toetungen-nutzen">✅</a></td>
+        <td class="green-bg"><a href="https://web.archive.org/web/20210926155506/https://www.gruene-bundestag.de/themen/sicherheitspolitik/ramstein-nicht-fuer-voelkerrechtswidrige-toetungen-nutzen">✅</a></td>
         <td class="fdp-bg">?</td>
         <td class="linke-bg"><a href="https://www.bundestag.de/dokumente/textarchiv/2020/kw03-de-ramstein-677340">✅</a></td>
     </tr>
@@ -1030,7 +1030,7 @@ Sehenswert in diesem Kontext:
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6Kwx8nanRSo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Die SPD hat kein eigenes Video mit ihrem Wahlprogramm, nur
-"[Scholz packt das an.](https://www.youtube.com/watch?v=6Kwx8nanRSo)". Da will
+"Scholz packt das an.". Da will
 ich mal kurz an den
 [Brechmittel-Einsatz 2001](https://taz.de/Brechmitteleinsatz-in-Hamburg/!5143440/),
 die [Cum-Ex-Affäre der Warburg-Bank 2016](https://de.wikipedia.org/wiki/Olaf_Scholz#Cum-Ex-Gesch%C3%A4fte_der_Warburg_Bank),
@@ -1038,7 +1038,7 @@ den [Wirecard-Skandal 2018-2020](https://de.wikipedia.org/wiki/Wirecard#Bilanzsk
 sowie den sich anbahnenden [FIU/Geldwäscheskandal 2021](https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_90783220/opposition-wirft-scholz-mitverantwortung-in-geldwaesche-skandal-vor.html)
 bedenkt. Das ist der Kanzlerkandidat, den die SPD aufgestellt hat.
 
-Die [Tagesschau](https://www.youtube.com/watch?v=xkVb_bJv8aI) fasst das [Wahlprogramm der SPD](https://www.spd.de/zukunftsprogramm/) wie folgt zusammen:
+Die [Tagesschau](https://www.youtube.com/watch?v=xkVb_bJv8aI) fasst das [Wahlprogramm der SPD](https://web.archive.org/web/20210913105204/https://www.spd.de/zukunftsprogramm/) wie folgt zusammen:
 
 * Hohe Einkommen und Vermögen sollen stärker besteuert werden, Menschen mit kleinen und mittleren Einkommen hingegen weniger
 * Deutschland soll bis 2050 klimaneutral werden:
@@ -1307,33 +1307,33 @@ werden.
 
 [^1]: Alexander Eydlin, dpa, AP: [Weltbank rechnet mit 216 Millionen Klimaflüchtlingen in dreißig Jahren](https://www.zeit.de/gesellschaft/2021-09/klimawandel-migration-weltbank-fluechtlinge-wasserknappheit-meeresspiegel) via Zeit Online, 13.09.2021.
 [^2]: [CO<sub>2</sub>-Ausstoß der Länder: Top-10 und Pro-Kopf-Verbrauch im Überblick](https://www.co2online.de/klima-schuetzen/klimawandel/co2-ausstoss-der-laender/) via co2online, 14.04.2020.
-[^3]: Bayerischer Rundfunk: [Warum Zement klimaschädlich ist](https://www.youtube.com/watch?v=IYqjKJOzG6g) via YouTube, 2018.
+[^3]: Bayerischer Rundfunk: Warum Zement klimaschädlich ist via YouTube, 2018.
 [^4]: [Moore - unheimlich und unheimlich wichtig](https://www.ndr.de/ratgeber/Klimaschutz-Moore-sind-effektive-CO2-Speicher,moore158.html) via NDR, 2020.
 [^5]: [Der Europäische Emissionshandel](https://www.umweltbundesamt.de/daten/klima/der-europaeische-emissionshandel#teilnehmer-prinzip-und-umsetzung-des-europaischen-emissionshandels) via Umweltbundesamt, 2021.
 [^6]: [Wie wohlhabend bin ich im Vergleich?](https://www.iwkoeln.de/fileadmin/user_upload/HTML/2019/einkommensverteilung/index.html) via Institut der deutschen Wirtschaft, 2019.
 [^7]: [Wunschnettorechner](https://www.nettolohn.de/rechner/netto-brutto-ergebnis) via nettolohn.de, abgerufen am 27.09.2026.
 [^8]: Nicole Ficociello: [Altersarmut in Deutschland](https://www.daserste.de/unterhaltung/film/themenabend-armut-und-verschuldung/altersarmut-ursache-tipps-100.html) via Das Erste, abgerufen am 12.09.2021.
 [^9]: [Hartz IV: Leistungsempfänger von Arbeitslosengeld II im Jahresdurchschnitt von 2013 bis 2021](https://de.statista.com/statistik/daten/studie/1396/umfrage/leistungsempfaenger-von-arbeitslosengeld-ii-jahresdurchschnittswerte/) via Statista, abgerufen am 27.09.2026.
-[^10]: [Mietspiegel für München](https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Wohnungsamt/Mietspiegel.html) via muenchen.de.
+[^10]: [Mietspiegel für München](https://web.archive.org/web/20210924124036/https://www.muenchen.de/rathaus/Stadtverwaltung/Sozialreferat/Wohnungsamt/Mietspiegel.html) via muenchen.de.
 [^11]: [Mietspiegel München](https://www.miet-check.de/mietspiegel/muenchen/) via Miet-Check.de, abgerufen am 14.09.2021.
 [^12]: [Lebenserwartung in Deutschland nahezu unverändert](https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/07/PD21_331_12621.html) via Destatis, 09.07.2021.
 [^13]: [Durchschnittsalter der Mitglieder der politischen Parteien in Deutschland am 31. Dezember 2019](https://de.statista.com/statistik/daten/studie/192255/umfrage/durchschnittsalter-in-den-parteien/) via Statista, abgerufen am 27.09.2026.
 [^14]: [Durchschnittsalter der Abgeordneten](https://www.bundestag.de/resource/blob/272474/4a216913aff5f5c25c41572257a57e4a/Kapitel_03_02_Durchschnittsalter-pdf-data.pdf) via Deutscher Bundestag, 2017.
 [^15]: [Abgeordnete in Zahlen: Frauen und Männer](https://www.bundestag.de/abgeordnete/biografien/mdb_zahlen_19/frauen_maenner-529508) via Deutscher Bundestag, 12.10.2017.
-[^16]: [Klimaschutz durch Tempolimit](https://www.umweltbundesamt.de/sites/default/files/medien/1410/publikationen/2020-06-15_texte_38-2020_wirkung-tempolimit_bf.pdf) via Umweltbundesamt, 15.06.2020.
+[^16]: [Klimaschutz durch Tempolimit](https://web.archive.org/web/20210908175747/https://www.umweltbundesamt.de/sites/default/files/medien/1410/publikationen/2020-06-15_texte_38-2020_wirkung-tempolimit_bf.pdf) via Umweltbundesamt, 15.06.2020.
 [^17]: David Böcking: [VW-Chef Müllers Überraschungsangriff auf die Dieselsubvention](https://www.spiegel.de/wirtschaft/unternehmen/subventionen-fuer-diesel-das-steckt-hinter-den-forderungen-von-vw-chef-mueller-a-1182815.html) via Der Spiegel, 11.12.2017.
 [^18]: Martin Thoma: [Why Hydrogen Cars will die](../why-hydrogen-cars-will-die/), 28.04.2021.
 [^19]: Andreas Schmitz (Der Akku Doktor): [Die Zerstörung der Wasserstoffstrategie](https://www.youtube.com/watch?v=VLdFn9wjqvw) via YouTube, 23.09.2021.
 [^20]: Robert W. Howarth, Mark Z. Jacobson: [How green is blue hydrogen?](https://onlinelibrary.wiley.com/doi/full/10.1002/ese3.956) via Energy Science & Engineering, 12.08.2021.
 [^21]: Birgit Harprath: [Umstrittener Mindestlohn: Die Konzepte der Parteien](https://www.br.de/nachrichten/wirtschaft/umstrittener-mindestlohn-die-konzepte-der-parteien,Sh6YBa0) via BR24, 26.08.2021.
 [^22]: Nicole Kohnert: [Wer sorgt für mehr Netto vom Brutto?](https://www.tagesschau.de/inland/btw21/steuerkonzepte-101.html) via Tagesschau, 10.09.2021.
-[^23]: [Die Mehrheit entlasten: Für eine gerechte Einkommenssteuer](https://www.die-linke.de/themen/steuern/gerechte-einkommensteuern/) via Die Linke.
+[^23]: [Die Mehrheit entlasten: Für eine gerechte Einkommenssteuer](https://web.archive.org/web/20210917194810/https://www.die-linke.de/themen/steuern/gerechte-einkommensteuern/) via Die Linke.
 [^24]: [Erbschaftsteuer](https://dielinkebt.de/themen/a-z/detailansicht/erbschaftsteuer/) via Die Linke im Bundestag, abgerufen am 27.09.2026.
 [^25]: [Transparenz-Versprechen zur Bundestagswahl 2021](https://www.abgeordnetenwatch.de/transparenz-versprechen-zur-bundestagswahl-2021) via abgeordnetenwatch.de, abgerufen am 27.09.2026.
 [^26]: Simplicissimus: [Warum deine Leberwurst 1,09€ kostet](https://www.youtube.com/watch?v=QTBg9la6RPE) via YouTube, 18.08.2021.
 [^27]: dpa: [US-Drohne feuert Rakete auf Hochzeitskonvoi](https://www.stern.de/politik/ausland/toedlicher-irrtum-im-jemen-us-drohne-feuert-rakete-auf-hochzeitskonvoi-3656762.html) via Stern, 2013.
 [^28]: Justus Leicht: [Macht vor Recht: Bundesverwaltungsgericht rechtfertigt deutsche Beihilfe zu US-Drohnenmorden](https://www.wsws.org/de/articles/2020/12/04/rams-d04.html) via World Socialist Web Site, 04.12.2020.
-[^29]: [Chancen im digitalen Zeitalter nutzen](https://archiv.cdu.de/artikel/chancen-im-digitalen-zeitalter-nutzen) via CDU, 2017.
+[^29]: [Chancen im digitalen Zeitalter nutzen](https://web.archive.org/web/20210421042944/https://archiv.cdu.de/artikel/chancen-im-digitalen-zeitalter-nutzen) via CDU, 2017.
 [^30]: Volker Briegleb: [Glasfaser-Ausbau in Deutschland: "Der Markt funktioniert"](https://www.heise.de/news/Glasfaser-Ausbau-in-Deutschland-Der-Markt-funktioniert-6149233.html) via heise online, 27.07.2021.
 [^31]: [11,8 Prozent der Haushalte mit Glasfaseranschluss](https://www.bundestag.de/presse/hib/707096-707096) via Deutscher Bundestag, 27.07.2020.
 [^32]: dpa: [So viele neue Wohnungen wie seit 2001 nicht mehr](https://www.faz.net/aktuell/wirtschaft/wohnungsbau-in-deutschland-erreicht-hoechsten-stand-seit-2001-17360641.html) via FAZ, 27.05.2021.

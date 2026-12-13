@@ -25,7 +25,7 @@ The distance between Earth and moon changes. When they are closest it is called
 [perigee](https://en.wikipedia.org/wiki/Apsis). That is approximately 360,000
 kilometers. At apogee, the point at which the moon is farthest from Earth, the
 distance is approximately 405,000 kilometers.
-([source](https://www.nasa.gov/sites/default/files/files/Distance_to_the_Moon.pdf)).
+([source](https://web.archive.org/web/20230510220359/https://www.nasa.gov/sites/default/files/files/Distance_to_the_Moon.pdf)).
 
 
 Let's take 360,000 km for the remaining article.

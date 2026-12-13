@@ -20,7 +20,7 @@ There are a lot of WLANs at KIT, but only two are important: `wkit-802.1x` and `
 * Security: WPA & WPA2 Enterprise
 * Authentication: Protected EAP (PEAP)
 * Anonymous identity: anonymous@kit.edu
-* CA certificate: deutsche-telekom-root-ca-2.crt ([source](http://www.scc.kit.edu/downloads/ism/dtag-root-ca-2.cer))
+* CA certificate: deutsche-telekom-root-ca-2.crt
 * PEAP version: Automatic
 * Inner authentication: MSCHAPv2
 * Username:
@@ -33,7 +33,7 @@ There are a lot of WLANs at KIT, but only two are important: `wkit-802.1x` and `
 ## VPN
 I use Juniper VPN.
 
-The following lines install some prerequisites, download Juniper from [this page](http://www.scc.kit.edu/dienste/7868.php), unpack it and execute the shell script.
+The following lines install some prerequisites, download Juniper from [this page](https://web.archive.org/web/20130405032415/http://www.scc.kit.edu/dienste/7868.php), unpack it and execute the shell script.
 
 ```bash
 sudo apt-get install libc6-i386 lib32z1 lib32nss-mdns
@@ -65,5 +65,5 @@ tunnel interface tun0, addr: 141.3.192.60
 You can stop it with `jnc stop`.
 
 ## Resources
-* [Zertifizierung (KIT-CA)](http://www.scc.kit.edu/dienste/kit-ca.php)
-* [Juniper VPN unter Linux](http://www.scc.kit.edu/dienste/7868.php)
+* [Zertifizierung (KIT-CA)](https://web.archive.org/web/20140212003702/http://www.scc.kit.edu/dienste/kit-ca.php)
+* [Juniper VPN unter Linux](https://web.archive.org/web/20130405032415/http://www.scc.kit.edu/dienste/7868.php)

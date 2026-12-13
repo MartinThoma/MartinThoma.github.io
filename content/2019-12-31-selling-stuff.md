@@ -24,7 +24,7 @@ to sell it.
 
 ## eBay
 
-eBay and <a href="http://ebay-kleinanzeigen.de">ebay-kleinanzeigen.de</a> are
+eBay and <a href="https://web.archive.org/web/20200101091722/https://www.ebay-kleinanzeigen.de/">ebay-kleinanzeigen.de</a> are
 probably two of the biggest platforms to sell stuff. All kinds of stuff.
 
 
@@ -39,7 +39,7 @@ Momox seems to be the other big player. Here is the timeline of one sale of 5&nb
 * 2019-08-30: Package arrived, confirmed by momox
 * 2019-09-03: momox told me I need to choose between a voucher and the money
 
-<a href="https://www.sellorado.de/">sellorado.de</a> is another platform where
+<a href="https://web.archive.org/web/20191208152714/https://www.sellorado.de/">sellorado.de</a> is another platform where
 you can sell books and DVDs. I just did so (2019-09-01). Let's see when I get
 my money.
 
@@ -241,5 +241,5 @@ price / best price combination for many different platforms.
 Failed for me:
 
 * [Bookscouter](https://bookscouter.com/): I would not have received any money for the two (German) books I checked. Might be an English platform.
-* 1-2-ankauf.de: I would have to install [Barcode Scanner](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=de) which wants to read my contacts. When I entered the barcode manually, it didn't find the DVD [Thor - The Dark Kingdom](https://de.wikipedia.org/wiki/Thor_%E2%80%93_The_Dark_Kingdom)
-* Wo verkaufen: I would have to install [Barcode Scanner](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=de) which wants to read my contacts. When I entered the barcode manually, the app crashed.
+* 1-2-ankauf.de: I would have to install [Barcode Scanner](https://web.archive.org/web/20190618132036/https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=de) which wants to read my contacts. When I entered the barcode manually, it didn't find the DVD [Thor - The Dark Kingdom](https://de.wikipedia.org/wiki/Thor_%E2%80%93_The_Dark_Kingdom)
+* Wo verkaufen: I would have to install [Barcode Scanner](https://web.archive.org/web/20190618132036/https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=de) which wants to read my contacts. When I entered the barcode manually, the app crashed.

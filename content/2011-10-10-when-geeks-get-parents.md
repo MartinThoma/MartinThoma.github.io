@@ -42,7 +42,7 @@ This is what happens if your dad is a designer:
     </figure>
 </div>
 
-The Original (or at least the highest resolution I found) is <a href="http://sneezl.com/wp-content/uploads/2008/04/graphic-designer-baby.pdf">here as PDF</a>.
+The Original (or at least the highest resolution I found) is <a href="https://web.archive.org/web/20101223122623/http://sneezl.com/wp-content/uploads/2008/04/graphic-designer-baby.pdf">here as PDF</a>.
 
 Giving your child some funny T-shirts is also quite common:
 <figure>

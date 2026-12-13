@@ -111,7 +111,7 @@ featured_image: 2012/02/klausur-test-thumbnail.jpg
 <h4>Befehlsformate</h4>
 <figure>
     <a href="../images/2013/01/mips-befehlsformate-300x136.png"><img src="../images/2013/01/mips-befehlsformate-300x136.png" alt="MIPS Befehlsformate" width="300" height="136" loading="lazy"></a>
-    <figcaption>MIPS Befehlsformate<br />Quelle: <a href='http://ti.ira.uka.de/TI-2/Vorlesung/Vorlesung.php'>Folien von Prof. Dr. Asfour</a></figcaption>
+    <figcaption>MIPS Befehlsformate<br />Quelle: <a href='https://web.archive.org/web/20130416023247/http://ti.ira.uka.de/TI-2/Vorlesung/Vorlesung.php'>Folien von Prof. Dr. Asfour</a></figcaption>
 </figure>
 
 Typ-R-Befehle sind arithmetisch-logische Befehle wie add, sub, and, or sowie Vergleichsbefehle wie <abbr title="set on less than">slt</abbr>.
@@ -161,7 +161,7 @@ Typ-I-Befehle sind Lade- und Speicherbefehle sowie Verzweigungsbefehle:
 
 <figure>
     <a href="../images/2013/01/mima-microbefehlsformat-300x35.png"><img src="../images/2013/01/mima-microbefehlsformat-300x35.png" alt="Mikrobefehlsformat der MiMa" width="300" height="35" loading="lazy"></a>
-    <figcaption>Mikrobefehlsformat der MiMa<br />Quelle: <a href='http://ti.ira.uka.de/TI-2/Vorlesung/RO-U01.pdf#page=15'>Folien von Prof. Dr. Asfour</a></figcaption>
+    <figcaption>Mikrobefehlsformat der MiMa<br />Quelle: Folien von Prof. Dr. Asfour</figcaption>
 </figure>
 
 <h4>Fetch-Phase</h4>
@@ -190,7 +190,7 @@ Das zugehörige Mikroprogramm ist:
 <div class="answer">
 <figure>
     <a href="../images/2013/01/y-diagramm-300x206.png"><img src="../images/2013/01/y-diagramm-300x206.png" alt="Y-Diagramm" width="300" height="206" loading="lazy"></a>
-    <figcaption>Y-Diagramm<br />Quelle: <a href='http://ti.ira.uka.de/TI-2/Vorlesung/Vorlesung.php'>Folien von Prof. Dr. Asfour</a></figcaption>
+    <figcaption>Y-Diagramm<br />Quelle: <a href='https://web.archive.org/web/20130416023247/http://ti.ira.uka.de/TI-2/Vorlesung/Vorlesung.php'>Folien von Prof. Dr. Asfour</a></figcaption>
 </figure>
 </div>
 </details>
@@ -216,7 +216,7 @@ Im Gegensatz zur Harvard-Architektur wird beim Speicher in der Von-Neumann-Archi
 <div class="answer">
 <figure>
     <a href="../images/2013/01/aufbau-mikroprozessor-300x212.png"><img src="../images/2013/01/aufbau-mikroprozessor-300x212.png" alt="Aufbau eines Mikroprozessors" width="300" height="212" loading="lazy"></a>
-    <figcaption>Aufbau eines Mikroprozessors<br />Quelle: <a href='http://ti.ira.uka.de/TI-2/Vorlesung/RO-VL06.pdf#page=10'>Folien von Prof. Dr. Asfour</a></figcaption>
+    <figcaption>Aufbau eines Mikroprozessors<br />Quelle: Folien von Prof. Dr. Asfour</figcaption>
 </figure>
 </div>
 </details>
@@ -255,7 +255,7 @@ In der ungepackten Darstellung wird in einem Byte nur eine BCD-Ziffer dargestell
 <div class="answer">
 <figure>
     <a href="../images/2013/01/forwarding-techniken2-300x249.png"><img src="../images/2013/01/forwarding-techniken2-300x249.png" alt="Forwarding-Techniken" width="300" height="249" loading="lazy"></a>
-    <figcaption>Forwarding-Techniken<br />Quelle: <a href='http://ti.ira.uka.de/TI-2/Vorlesung/RO-VL06.pdf#page=10'>Folien von Prof. Dr. Asfour</a></figcaption>
+    <figcaption>Forwarding-Techniken<br />Quelle: Folien von Prof. Dr. Asfour</figcaption>
 </figure>
 </div>
 </details>
@@ -342,7 +342,7 @@ In der ungepackten Darstellung wird in einem Byte nur eine BCD-Ziffer dargestell
     <figcaption>Datenabhängigkeiten in einer Pipeline</figcaption>
 </figure>
 
-Erkennen kann man sie sehr schnell, indem man eine Tabelle mit den Spalten Befehl, Ziel-Register und Operanden-Register macht. Dabei muss man insbesondere bei der Multiplikation, <code>sw</code> und <code>lw</code> aufpassen. Folgendes (sehr gekritzelte) Beispiel für die <a href="http://ti.ira.uka.de/Klausur/AlteKlausuren/k_ss_12.pdf#page=11">Klausur vom 26. Juli 2012</a>:
+Erkennen kann man sie sehr schnell, indem man eine Tabelle mit den Spalten Befehl, Ziel-Register und Operanden-Register macht. Dabei muss man insbesondere bei der Multiplikation, <code>sw</code> und <code>lw</code> aufpassen. Folgendes (sehr gekritzelte) Beispiel für die Klausur vom 26. Juli 2012:
 <figure>
     <a href="../images/2013/01/datenabhaengigkeiten-erkennen.jpg"><img src="../images/2013/01/datenabhaengigkeiten-erkennen.jpg" alt="Datenabhängigkeiten schnell erkennen" width="512" height="249" loading="lazy"></a>
     <figcaption>Datenabhängigkeiten schnell erkennen</figcaption>
@@ -352,14 +352,14 @@ Erkennen kann man sie sehr schnell, indem man eine Tabelle mit den Spalten Befeh
 
 <h2>Material</h2>
 <ul>
-  <li><a href="http://ti.ira.uka.de/">TI-Website</a>
+  <li><a href="https://web.archive.org/web/20130119062309/http://ti.ira.uka.de/">TI-Website</a>
     <ul>
-      <li><a href="http://ti.ira.uka.de/Klausur/AlteKlausuren/AlteKlausuren.php">alte Klausuren</a></li>
-      <li><a href="http://ti.ira.uka.de/Adressierungsarten/">Flash-Animation zur Adressierung</a></li>
+      <li><a href="https://web.archive.org/web/20130414024503/http://ti.ira.uka.de/Klausur/AlteKlausuren/AlteKlausuren.php">alte Klausuren</a></li>
+      <li><a href="https://web.archive.org/web/20130721170005/http://ti.ira.uka.de/Adressierungsarten/">Flash-Animation zur Adressierung</a></li>
     </ul>
   </li>
   <li><a href="../anki/Technische%20Informatik.apkg">Meine Karteikarten</a> (Siehe Anki auf <a href="http://de.wikipedia.org/wiki/Anki">Wikipedia</a> und <a href="http://wiki.ubuntuusers.de/Anki">UbuntuUsers</a> für mehr Informationen)</li>
-  <li><a href="http://www.titut.de/">titut.de</a>, <a href="http://tutorium.chrismandery.de/">tutorium.chrismandery.de</a></li>
+  <li><a href="https://web.archive.org/web/20121104173430/http://www.titut.de/">titut.de</a>, <a href="http://tutorium.chrismandery.de/">tutorium.chrismandery.de</a></li>
 </ul>
 
 StackOverflow:
@@ -385,7 +385,7 @@ Die Klausuren sind alle sehr ähnlich aufgebaut. Eine typische Klausur hat 10 Au
 
 <h2>Termine und Klausurablauf</h2>
 <strong>Datum</strong>: Mittwoch, den 3. April 2013 von 14:00 bis 16:00 Uhr<br/>
-<strong>Ort</strong>: <a href="http://kit.carstengriesheimer.de/map/1458">Gaede</a> (bei mir; siehe <a href="http://ti.ira.uka.de/Klausur/Hoersaalverteilung.htm">Hörsaaleinteilung</a>, die seit dem 2. April 2013 draußen ist)<br/>
+<strong>Ort</strong>: Gaede (bei mir; siehe <a href="https://web.archive.org/web/20130415211614/http://ti.ira.uka.de/Klausur/Hoersaalverteilung.htm">Hörsaaleinteilung</a>, die seit dem 2. April 2013 draußen ist)<br/>
 <strong>Dauer</strong>: 1 h DT, 1 h RO<br/>
 <strong>Punkte</strong>: (vermutlich) 90<br/>
 <strong>Bestehensgrenze</strong>: (vermutlich) 40<br/>
@@ -411,4 +411,4 @@ Die Klausuren sind alle sehr ähnlich aufgebaut. Eine typische Klausur hat 10 Au
 </ul>
 
 <h2>Ergebnisse</h2>
-Die Klausureinsicht ist am Montag, den 29. April 2013. Für die Einsicht muss man sich <a href="http://ti.ira.uka.de/Klausur/Einsicht/">hier</a> anmelden.
+Die Klausureinsicht ist am Montag, den 29. April 2013. Für die Einsicht muss man sich <a href="https://web.archive.org/web/20130925020823/http://ti.ira.uka.de/Klausur/Einsicht/">hier</a> anmelden.

@@ -28,7 +28,7 @@ What I've tried and what does not work:
 
 What I am currently trying: Installing Windows 7 on another computer. *argh*
 
-**UPDATE: [How to bypass Secure Download Manager while downloading from Dreamspark](http://v3l0c1r4pt0r.tk/2014/06/01/how-to-download-from-dreamspark-bypassing-secure-download-manager/) looks very promising.**
+**UPDATE: [How to bypass Secure Download Manager while downloading from Dreamspark](https://web.archive.org/web/20150419034341/http://v3l0c1r4pt0r.tk/2014/06/01/how-to-download-from-dreamspark-bypassing-secure-download-manager/) looks very promising.**
 
 
 ## The problem
@@ -56,7 +56,7 @@ When I give the path of the SDM_DE.msi I get:
 > "SDM_DE.msi" in einem Order, von dem aus Sie
 > "Secure Download Manager" installieren können.
 
-Then I got desperate and followed [threadsofscience.wordpress.com/2013/02/13/downloading-dreamspark-microsoft-windows-on-ubuntu](https://threadsofscience.wordpress.com/2013/02/13/downloading-dreamspark-microsoft-windows-on-ubuntu/) (similar: [boris-spinner.de/secure-download-manager-sdm-unte…](http://boris-spinner.de/secure-download-manager-sdm-unter-linux-ausfuehren/)).
+Then I got desperate and followed [threadsofscience.wordpress.com/2013/02/13/downloading-dreamspark-microsoft-windows-on-ubuntu](https://threadsofscience.wordpress.com/2013/02/13/downloading-dreamspark-microsoft-windows-on-ubuntu/) (similar: [boris-spinner.de/secure-download-manager-sdm-unte…](https://web.archive.org/web/20150207054410/http://boris-spinner.de/secure-download-manager-sdm-unter-linux-ausfuehren/)).
 
 It seems as if I need Linux to emulate Windows to get Windows ... it's a
 strange world.
@@ -137,7 +137,7 @@ If you are interested in the file format, you might want to read
 ## VMs
 
 Another try is installing a VM. You can download some at
-[modern.ie/en-us/virtualization-tools](https://www.modern.ie/en-us/virtualization-tools#downloads)
+[modern.ie/en-us/virtualization-tools](https://web.archive.org/web/20150327051449/https://www.modern.ie/en-us/virtualization-tools#downloads)
 
 I downloaded IE11, Win 8.1. Importing the VM took about 15 minutes on my computer.
 Then I got another error:
@@ -161,5 +161,5 @@ I have to install drivers from [helpjet.net/files-Acer-TravelMate-5735Z.html](ht
 
 ## Related
 
-* [Install Windows 8.1 from Dreamspark download on Ubuntu](http://superuser.com/questions/734924/install-windows-8-1-from-dreamspark-download-on-ubuntu)
+* [Install Windows 8.1 from Dreamspark download on Ubuntu](https://web.archive.org/web/20150314010242/http://superuser.com/questions/734924/install-windows-8-1-from-dreamspark-download-on-ubuntu)
 * [Why are Microsoft products so User unfriendly?](../why-are-microsoft-products-so-user-unfriendly/)

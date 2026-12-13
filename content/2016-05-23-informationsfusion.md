@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, University, KIT
 featured_image: logos/klausur.png
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Informationsfusion&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen nicht gehört, aber die Folien von <a href="http://ies.anthropomatik.kit.edu/mitarbeiter.php?person=heizmann">Herrn Prof. Dr.-Ing. Michael Heizmann</a> aus dem Wintersemester 2015/2016 gelesen.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Informationsfusion&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen nicht gehört, aber die Folien von <a href="https://web.archive.org/web/20160604163931/http://ies.anthropomatik.kit.edu/mitarbeiter.php?person=heizmann">Herrn Prof. Dr.-Ing. Michael Heizmann</a> aus dem Wintersemester 2015/2016 gelesen.</div>
 
 In der Vorlesung 'Informationsfusion' ist der Kalman-Filter ein zentraler
 Inhalt.
@@ -189,7 +189,7 @@ Slides: `IF-Kap2_151215.pdf`
 
 Slides: `IF-Kap3_160125.pdf`
 
-For this chapter, I highly recommend reading [Anwendung der Dempster-Shafer Evidenztheorie auf die Bonitätsprüfung](https://statistik.econ.kit.edu/download/Artikel%20-%20Anwendung%20der%20Dempster-Shafer%20Evidenztheorie%20auf%20die%20Bonit%C3%A4tspr%C3%BCfung.pdf).
+For this chapter, I highly recommend reading [Anwendung der Dempster-Shafer Evidenztheorie auf die Bonitätsprüfung](https://web.archive.org/web/20190810210555/https://statistik.econ.kit.edu/download/Artikel%20-%20Anwendung%20der%20Dempster-Shafer%20Evidenztheorie%20auf%20die%20Bonit%C3%A4tspr%C3%BCfung.pdf).
 
 <dl>
     <dt><dfn id="frame-of-discernment">Frame of discernment</dfn> (<dfn>Wahrnehmungsrahmen</dfn>)</dt>
@@ -700,9 +700,9 @@ vgl. <a href="../kalman-filter/#step-2-modelling">Kalman-Filter Artikel</a>
 
 ## Material und Links
 
-* [Vorlesungswebsite](http://ies.anthropomatik.kit.edu/lehre_informationsfusion.php)
+* [Vorlesungswebsite](https://web.archive.org/web/20160523193740/http://ies.anthropomatik.kit.edu/lehre_informationsfusion.php)
 * [Anki-Deck](../anki/Informationsfusion.apkg)
-* [Anwendung der Dempster-Shafer Evidenztheorie auf die Bonitätsprüfung](https://statistik.econ.kit.edu/download/Artikel%20-%20Anwendung%20der%20Dempster-Shafer%20Evidenztheorie%20auf%20die%20Bonit%C3%A4tspr%C3%BCfung.pdf)
+* [Anwendung der Dempster-Shafer Evidenztheorie auf die Bonitätsprüfung](https://web.archive.org/web/20190810210555/https://statistik.econ.kit.edu/download/Artikel%20-%20Anwendung%20der%20Dempster-Shafer%20Evidenztheorie%20auf%20die%20Bonit%C3%A4tspr%C3%BCfung.pdf)
 * [Mein Prüfungsprotokoll](https://github.com/MartinThoma/LaTeX-examples/blob/master/documents/kit-muendlich-informationsfusion/muendlich-we-2013-martin-thoma.pdf)
 
 

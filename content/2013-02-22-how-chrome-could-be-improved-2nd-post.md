@@ -29,10 +29,10 @@ Another way to indicate it would be by text:
 <h2>Improve MathML support</h2>
 Chrome uses WebKit and WebKit didn't support MathML for quite a long time. A quite good work-around is <a href="http://www.mathjax.org/">MathJax</a>, but it is a work-around. Native support would be nice. With Chrome 24, they have added MathML support, but it's still not optimal:
 <ul>
-  <li>The font doesn't look very nice (see <a href="http://www.mozilla.org/projects/mathml/demo/texvsmml.html">MathML Torture Test</a> and image below)</li>
+  <li>The font doesn't look very nice (see <a href="https://web.archive.org/web/20130120012729/http://www.mozilla.org/projects/mathml/demo/texvsmml.html">MathML Torture Test</a> and image below)</li>
   <li>Multiscripts seems not to work</li>
   <li>big brackets get a whitespace in the middle (see image below)</li>
-  <li>Scriptlevel seems not to work (see <a href="https://eyeasme.com/Joe/MathML/MathML_browser_test">MathML Browser test</a>)</li>
+  <li>Scriptlevel seems not to work (see <a href="https://web.archive.org/web/20130511191500/https://www.eyeasme.com/Joe/MathML/MathML_browser_test">MathML Browser test</a>)</li>
 </ul>
 
 Here is an image where you can see some of the problems:
@@ -89,7 +89,7 @@ For example, you can take a look at this <a href="http://paws.wcu.edu/tsfoguel/t
 Auto-Disable extensions for https. Only PayPal, Amazon, Ebay, GMail and my bank accounts work with https. I don't need my Addons for these sites and I would appreciate if I could auto-disable them for https.
 
 <h4>Password Reuse Visualizer</h4>
-Firefox offers a tool which helps to identify passwords, that get reused often. It is called '<a href='https://addons.mozilla.org/de/firefox/addon/password-reuse-visualizer/'>Password Reuse Visualizer</a>' and looks like this:
+Firefox offers a tool which helps to identify passwords, that get reused often. It is called '<a href='https://web.archive.org/web/20120503171431/https://addons.mozilla.org/de/firefox/addon/password-reuse-visualizer/'>Password Reuse Visualizer</a>' and looks like this:
 
 <figure>
     <a href="../images/2012/04/password-reuse.png"><img src="../images/2012/04/password-reuse.png" alt="Password Reuse Visualizer" width="300" height="269" loading="lazy"></a>
@@ -98,7 +98,7 @@ Firefox offers a tool which helps to identify passwords, that get reused often. 
 
 <h2>What was realized?</h2>
 <h3>Rotate PDF</h3>
-You can view <a href="http://cloud.github.com/downloads/MartinThoma/free-books/01-A-Study-in-Scarlet.pdf">this PDF</a> online as an example. If you make a right-click on it, you can rotate it now.
+Open any PDF in Chrome: If you make a right-click on it, you can rotate it now.
 
 <figure>
     <a href="../images/2012/08/pdf-chrome-rightclick-menu.png"><img src="../images/2012/08/pdf-chrome-rightclick-menu.png" alt="Rightclick menu of Google Chrome" width="412" height="338" loading="lazy"></a>

@@ -16,10 +16,10 @@ treatment:
 * Stargate SG1: The [Goa'uld healing device](http://stargate.wikia.com/wiki/Goa%27uld_healing_device)
   is a box in which you lie; it scans you and after a few hours you are
   just healed. From basically anything, <abbr title="if I remember correctly">IIRC</abbr>.
-* Elysium: A [healing pod](https://www.youtube.com/watch?v=RyMoJHf7rCQ) which
+* Elysium: A healing pod which
   looks a bit like a CT scan.
 * Prometheus: A medical robot pod performing a surgery (WARNING: The [clip](https://www.youtube.com/watch?v=6-DOeEkqOZg) is from a horror movie)
-* Star Trek: A hand-held medical scanner (tricorder) which scans you for diseases ([clip](https://www.youtube.com/watch?v=IHd9bYGJtoI))
+* Star Trek: A hand-held medical scanner (tricorder) which scans you for diseases
 
 I can imagine parts of those really well. In particular, I think there is much room
 for improvement in the analysis by using machine learning.

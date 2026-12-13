@@ -33,7 +33,7 @@ differ only by a rotation.
 
 ## How to do it
 
-When you look at the <a href="https://github.com/fchollet/keras/blob/master/keras/preprocessing/image.py#L670-L674">Keras code</a>, you can see the following:
+When you look at the <a href="https://github.com/keras-team/keras/blob/2.0.2/keras/preprocessing/image.py#L670-L674">Keras code</a>, you can see the following:
 
 ```python
 # Calculate principal components

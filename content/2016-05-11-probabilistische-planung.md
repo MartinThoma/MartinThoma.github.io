@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, Reinforcement Learning, University, Machine Learning, AI, KIT
 featured_image: logos/klausur.png
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Probabilistische Planung&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="http://ies.anthropomatik.kit.edu/mitarbeiter.php?person=huber">Herrn Dr.-Ing. Marco Huber</a> im Sommersemester 2015 und 2016 gehört. Die Inhalte sind dementsprechend stark an der Vorlesung angelehnt bzw. komplette Teile sind daraus übernommen.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Probabilistische Planung&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://web.archive.org/web/20160423203154/http://ies.anthropomatik.kit.edu/mitarbeiter.php?person=huber">Herrn Dr.-Ing. Marco Huber</a> im Sommersemester 2015 und 2016 gehört. Die Inhalte sind dementsprechend stark an der Vorlesung angelehnt bzw. komplette Teile sind daraus übernommen.</div>
 
 Die Vorlesung „Probabilistische Planung“ führt in das Thema Reinforcement
 Learning ein. Dabei werden drei Themenfelder besprochen:
@@ -74,7 +74,7 @@ sowie die value- und policy iteration zu nennen.
 <tr>
     <td>7</td>
     <td id="2016-06-01">01.06.2016</td>
-    <td>MDPs (<a href="https://ies.anthropomatik.kit.edu/ies/download/lehre/proplan/ProPlan-8-Folien.pdf">Folien</a>)</td>
+    <td>MDPs</td>
     <td>Pontryagin's Minimumprinzip, <a href="#hamilton-function">Hamilton-Funktion</a>, Riccati-Gleichung; <a href="#lqr">LQR</a>; <a href="#certainty-equivalence">Sicherheitsäquivalenz</a><br/>
     Aufgabe 11, Aufgabe 12, Aufgabe 13</td>
 </tr>
@@ -801,7 +801,7 @@ $$
         Siehe auch
 
         <ul>
-            <li><a href="http://planning.cs.uiuc.edu/node818.html">Pontryagin's Minimum Principle</a>
+            <li><a href="https://web.archive.org/web/20160417120157/http://planning.cs.uiuc.edu/node818.html">Pontryagin's Minimum Principle</a>
         by Steven M. LaValle.</li>
             <li><a href="https://homes.cs.washington.edu/~todorov/courses/amath579/Maximum.pdf">Pontryagin’s maximum principle</a> by Emo Todorov</li>
         </ul>
@@ -1296,7 +1296,7 @@ $$
 
     </dd>
     <dt><dfn>Monotonie der Riccati-Gleichung</dfn></dt>
-    <dd>(Siehe <a href="https://ies.anthropomatik.kit.edu/ies/download/lehre/proplan/ProPlan-7-Folien.pdf">Folie 4</a>)
+    <dd>
 
         Sei
         $$V_k(\Lambda, C) := C_k^w + (A_k - \Lambda \cdot H_k) C \cdot (A_k - \Lambda H_k)^T + \Lambda C_k^v V^T$$
@@ -2812,7 +2812,7 @@ Der Dozent nutzt folgende Notation:
 
 ## Material und Links
 
-* [Vorlesungswebsite](http://ies.anthropomatik.kit.edu/lehre_proplan.php)
+* [Vorlesungswebsite](https://web.archive.org/web/20160523001840/http://ies.anthropomatik.kit.edu/lehre_proplan.php)
 * [Anki-Karteikarten-Deck](../anki/Probabilistische%20Planung.apkg)
 * Dimitri Bertsekas: Dynamic Programming and Optimal Control: Volume 1 (POMDP)
 * Emanuel Todorov: [Optimal Control Theory](https://homes.cs.washington.edu/~todorov/papers/TodorovChapter06.pdf) (für Pontryagins Minimum-Prinzip)
@@ -2874,7 +2874,7 @@ Folgende Vorlesungen sind ähnlich:
 Weitere:
 
 * Einführung in die Bildfolgenauswertung
-* [Content-based Image and Video Retrieval](https://cvhci.anthropomatik.kit.edu/600_1482.php)
+* [Content-based Image and Video Retrieval](https://web.archive.org/web/20200804161647/https://cvhci.anthropomatik.kit.edu/600_1482.php)
 
 
 ## Termine und Klausurablauf

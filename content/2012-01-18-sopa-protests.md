@@ -11,7 +11,7 @@ featured_image: 2012/01/sopa.png
 ---
 Some of the biggest sites in the internet are currently calling US citizens up to protest. SOPA - the Stop Online Piracy Act - is endangering some key aspects of the internet.
 
-I am a little bit disappointed that Google had no special doodle today and twitter had no message at all ☹ Well, at least did Google offer <a href="https://www.google.com/landing/takeaction/">some information</a>.
+I am a little bit disappointed that Google had no special doodle today and twitter had no message at all ☹ Well, at least did Google offer <a href="https://web.archive.org/web/20120118234832/https://www.google.com/landing/takeaction/">some information</a>.
 
 Here is a neat explanation of SOPA:
 <iframe src="https://player.vimeo.com/video/31100268?byline=0&amp;portrait=0" width="512" height="288" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
@@ -63,7 +63,7 @@ Tucows - a site with \$80.939 million revenue - offers some information and a <a
 </figure>
 
 <h2>Notes</h2>
-Many big companies (AOL, eBay, Facebook, Google, LinkedIn, mozilla, twitter, Yahoo, zynga) wrote <a href="http://www.protectinnovation.com/downloads/letter.pdf">a letter</a> to the Committee on the Judiciary.
+Many big companies (AOL, eBay, Facebook, Google, LinkedIn, mozilla, twitter, Yahoo, zynga) wrote <a href="https://web.archive.org/web/20120118141004/http://www.protectinnovation.com/downloads/letter.pdf">a letter</a> to the Committee on the Judiciary.
 
 <h2>Participate</h2>
 If you want to participate, take a look at <a href="http://sopastrike.com/">SOPAstrike.com</a>, <a href="http://AmericanCensorship.org/">americancensorship.org</a> or <a href="https://twitter.com/#!/search/realtime/%23StrikeTools">#striketools</a>.
@@ -74,7 +74,7 @@ If you want to participate, take a look at <a href="http://sopastrike.com/">SOPA
 Clay Shirky: [Why SOPA is a bad idea](https://www.ted.com/talks/clay_shirky_why_sopa_is_a_bad_idea) (TED talk, 2012)
 
 <ul>
-  <li>Paper of the <a href="https://www.eff.org/sites/default/files/One-Page-SOPA_0.pdf">Electronic Frontier Foundation</a> and <a href="https://www.eff.org/free-speech-weak-link">web page</a></li>
+  <li>Paper of the <a href="https://web.archive.org/web/20120118194022/https://www.eff.org/sites/default/files/One-Page-SOPA_0.pdf">Electronic Frontier Foundation</a> and <a href="https://www.eff.org/free-speech-weak-link">web page</a></li>
   <li>Position of <a href="http://dyn.com/sopa-breaking-dns-parasite-stop-online-piracy/">dyn.com</a></li>
   <li>Position of <a href="http://xkcd.com/1005/">xkcd</a></li>
 </ul>

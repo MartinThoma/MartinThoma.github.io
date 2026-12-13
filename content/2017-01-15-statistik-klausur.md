@@ -661,12 +661,11 @@ Ja. Setting wie zuvor und $\hat{\vartheta} = \frac{1}{n} \sum_{i=1}^n x_i + \fra
 
 ## Material und Links
 
-* [Vorlesungswebsite](http://www.math.kit.edu/stoch/lehre/stat2016w/)
+* [Vorlesungswebsite](https://web.archive.org/web/20170716225037/http://www.math.kit.edu/stoch/lehre/stat2016w/)
 * [ILIAS](https://ilias.studium.kit.edu/ilias.php?ref_id=603377&cmd=frameset&cmdClass=ilrepositorygui&cmdNode=75&baseClass=ilRepositoryGUI)
 * StackExchange
     * [Percentile vs quantile vs quartile](http://stats.stackexchange.com/q/156778/25741)
-    * [When is Fishers exact test used; when are approximative tests used?](http://math.stackexchange.com/q/2120746/6876)
-    * [What is the range of values of the Fisher information?](http://math.stackexchange.com/q/2157587/6876)
+    * [When is Fishers exact test used; when are approximative tests used?](https://web.archive.org/web/20170328065333/http://math.stackexchange.com/questions/2120746/when-is-fishers-exact-test-used-when-are-approximative-tests-used)
     * [How can I calculate the distribution of the least-squares estimator $\hat{\beta}$?](http://math.stackexchange.com/q/2159447/6876)
 * Blog-Artikel
     * [The Absolute Value Function](../abs-function/) - vgl. Konfidenzintervalle
@@ -691,7 +690,7 @@ Ja. Setting wie zuvor und $\hat{\vartheta} = \frac{1}{n} \sum_{i=1}^n x_i + \fra
 
 ## Termine und Klausurablauf
 
-**Datum**: 01.03.2017, 7:30 - 9:30 Uhr (Quelle: <a href="http://www.math.kit.edu/stoch/lehre/stat2016w/event/statklausur1/">Vorlesungswebsite</a> - Ja, es ist wirklich so früh!)<br/>
+**Datum**: 01.03.2017, 7:30 - 9:30 Uhr (Quelle: <a href="https://web.archive.org/web/20190819080659/http://www.math.kit.edu/stoch/lehre/stat2016w/event/statklausur1/">Vorlesungswebsite</a> - Ja, es ist wirklich so früh!)<br/>
 **Ort**: <a href="https://www.kit.edu/campusplan/">Benz-Hörsaal Geb. 10.21</a><br/>
 **Punkte**: 60<br/>
 **Zeit**: 2h<br/>

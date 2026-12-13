@@ -290,7 +290,7 @@ Company Director 2       : Mr Oded Loulay
     Nationality          : British
 </pre>
 
-Sucht man nach dieser Firma, findet man <a href="https://wohnungsbetrug.blogspot.de/2017/03/beware-of-scammers-fake-site-chelsea.html">wohnungsbetrug.blogspot.de</a> mit
+Sucht man nach dieser Firma, findet man <code>wohnungsbetrug.blogspot.de</code> mit
 genau diesen Daten. Naja, egal. Mal schauen wie viel Spaß man mit Betrügern
 haben kann.
 

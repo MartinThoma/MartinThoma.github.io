@@ -43,7 +43,7 @@ werden.
 ## Einzelnachweise
 
 [^1]: Regula Saner: [Selbstfahrende Busse liefern wichtige Erkenntnisse für die Zukunft](https://freiburger-nachrichten.ch/story/169930/selbstfahrende-busse-liefern-wichtige-erkenntnisse-f%C3%BCr-die%C2%A0zukunft) via Freiburger Nachrichten, 08.02.2022.
-[^2]: Annerose Zuber: ["Autonomes Fahren nach vorne gebracht" – Forschungsprojekt endet](https://www.br.de/nachrichten/bayern/autonomes-fahren-nach-vorne-gebracht-forschungsprojekt-endet,UPf73s5) via BR24, 30.09.2024.
+[^2]: Annerose Zuber: ["Autonomes Fahren nach vorne gebracht" – Forschungsprojekt endet](https://web.archive.org/web/20250526073953/https://www.br.de/nachrichten/bayern/autonomes-fahren-nach-vorne-gebracht-forschungsprojekt-endet,UPf73s5) via BR24, 30.09.2024.
 [^3]: [Autonomes Fahren im ÖPNV](https://www.kvv.de/mobilitaet/eva-shuttle.html) via KVV, abgerufen am 27.09.2026.
 [^4]: [Projekt ALIKE: Autonome On-Demand-Shuttles](https://www.hamburg.de/verkehr/e-mobilitaet/alike-autonome-shuttle-955526) via hamburg.de, abgerufen am 27.09.2026.
 [^5]: Carla Westerheide: [Hamburg: autonomous shuttles delayed until 2026](https://www.electrive.com/2025/06/28/hamburg-autonomous-shuttles-delayed-until-2026/) via electrive, 28.06.2025.

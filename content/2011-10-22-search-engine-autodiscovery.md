@@ -104,8 +104,8 @@ or
 <ul>
   <li>OpenSearch.org:
     <ul>
-      <li><a href="http://www.opensearch.org/Community/OpenSearch_search_clients">OpenSearch search clients</a></li>
-  <li><a href="http://www.opensearch.org/Documentation/Developer_best_practices_guide">Developer best practices guide</a></li>
+      <li><a href="https://web.archive.org/web/20111016063121/http://www.opensearch.org/Community/OpenSearch_search_clients">OpenSearch search clients</a></li>
+  <li><a href="https://web.archive.org/web/20111021104246/http://www.opensearch.org/Documentation/Developer_best_practices_guide">Developer best practices guide</a></li>
     </ul>
   </li>
   <li>David Walsh: <a href="http://davidwalsh.name/open-search">Add Your Website to Firefox&rsquo;s Search Bar Using OpenSearch XML</a>.</li>

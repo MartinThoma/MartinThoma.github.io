@@ -63,7 +63,7 @@ Optional:
 ## Websites for Comparisons
 
 * [cameradecision.com/…/Panasonic-Lumix-DMC-ZS100-vs…](http://cameradecision.com/compare/Panasonic-Lumix-DMC-ZS100-vs-Panasonic-Lumix-DMC-ZS30)
-* [snapsort.com/…/Panasonic-Lumix-DMC-ZS100-(Lumix-D…](http://snapsort.com/compare/Panasonic-Lumix-DMC-ZS100-%28Lumix-DMC-TZ100%29-vs-Panasonic-Lumix-TZ40)
+* [snapsort.com/…/Panasonic-Lumix-DMC-ZS100-(Lumix-D…](https://web.archive.org/web/20160411023257/http://snapsort.com/compare/Panasonic-Lumix-DMC-ZS100-(Lumix-DMC-TZ100)-vs-Panasonic-Lumix-TZ40)
 * [versus.com/…/sony-cyber-shot-dsc-rx100-iii-vs-pan…](https://versus.com/de/sony-cyber-shot-dsc-rx100-iii-vs-panasonic-lumix-dmc-tz100eb)
 * [digicamdb.com/…/panasonic\_lumix-dmc-tz100-vs-pana…](https://www.digicamdb.com/compare/panasonic_lumix-dmc-tz100-vs-panasonic_lumix-dmc-tz40/)
 * [Size comparison](http://camerasize.com/compare/#688,555)

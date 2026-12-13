@@ -247,10 +247,10 @@ Bei dem Suchen nach Eins- oder Nullblöcken darf man an den Spiegelachsen spring
 
 <figure>
     <a href="../images/2013/03/kv-diagramm-fallstrick-1-300x180.png"><img src="../images/2013/03/kv-diagramm-fallstrick-1-300x180.png" alt="KV Diagramm: Fallstrick 1" width="300" height="180" loading="lazy"></a>
-    <figcaption>KV Diagramm: Fallstrick 1<br />Quelle: <a href='http://ti.ira.uka.de/Klausur/AlteKlausuren/m_ss_10.pdf#page=2'>Klausur vom SS 2010 (KIT)</a></figcaption>
+    <figcaption>KV Diagramm: Fallstrick 1<br />Quelle: Klausur vom SS 2010 (KIT)</figcaption>
 </figure>
 
 <figure>
     <a href="../images/2013/03/kv-diagramm-fallstrick-2-300x173.png"><img src="../images/2013/03/kv-diagramm-fallstrick-2-300x173.png" alt="KV Diagramm: Fallstrick 2" width="300" height="173" loading="lazy"></a>
-    <figcaption>KV Diagramm: Fallstrick 2<br />Quelle: <a href='http://ti.ira.uka.de/Klausur/AlteKlausuren/m_ss_10.pdf#page=2'>Klausur vom SS 2010 (KIT)</a></figcaption>
+    <figcaption>KV Diagramm: Fallstrick 2<br />Quelle: Klausur vom SS 2010 (KIT)</figcaption>
 </figure>

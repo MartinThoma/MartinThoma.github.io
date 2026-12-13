@@ -56,7 +56,7 @@ anzuschaffen, um den Strom flexibler nutzen zu können.
     </tr>
     <tr>
       <td><a href="https://eu.marstekenergy.com/de-de/products/marstek-b2500-balkonkraftwerk-mit-speicher">Marstek Solarbank B2500-D</a></td>
-      <td><a href="https://solarfantasie.com/product/speicher/marstek-solarbank-b2500-solarspeicher-2240wh-lifepo4-akku-fur-balkonkraftwerk/">380€</a></td>
+      <td><a href="https://web.archive.org/web/20250517154725/https://solarfantasie.com/product/speicher/marstek-solarbank-b2500-solarspeicher-2240wh-lifepo4-akku-fur-balkonkraftwerk/">380€</a></td>
       <td>2.2 kWh</td>
       <td>6.7 kWh (3&nbsp;Geräte)</td>
       <td>800W</td>

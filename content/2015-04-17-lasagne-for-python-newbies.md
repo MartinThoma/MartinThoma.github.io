@@ -67,8 +67,8 @@ Make sure CUDA runs on your system with the following commands.
 If it doesn't run, you could try the following guides:
 
 * [Installing and testing CUDA in Ubuntu 14.04](http://askubuntu.com/q/451672/10425)
-* [Installing CUDA Toolkit 6.5 on Ubuntu 14.04 Linux](http://www.r-tutor.com/gpu-computing/cuda-installation/cuda6.5-ubuntu)
-* [NVIDIA CUDA Getting Started Guide for Linux](http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-linux/#axzz3XaMVcNwV)
+* [Installing CUDA Toolkit 6.5 on Ubuntu 14.04 Linux](https://web.archive.org/web/20150329230509/http://www.r-tutor.com/gpu-computing/cuda-installation/cuda6.5-ubuntu)
+* [NVIDIA CUDA Getting Started Guide for Linux](https://web.archive.org/web/20150423211628/http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-linux/#axzz3XaMVcNwV)
 
 Run
 

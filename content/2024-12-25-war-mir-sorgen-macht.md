@@ -243,10 +243,10 @@ Und es wird wohl auch so weitergehen:
 
 ## Einzelnachweise
 
-[^1]: [Warum die Autoindustrie so wichtig ist](https://www.zdf.de/nachrichten/wirtschaft/autoindustrie-deutschland-zahlen-fakten-100.html) via ZDFheute, 23.09.2024.
+[^1]: [Warum die Autoindustrie so wichtig ist](https://web.archive.org/web/20250120100500/https://www.zdf.de/nachrichten/wirtschaft/autoindustrie-deutschland-zahlen-fakten-100.html?) via ZDFheute, 23.09.2024.
 [^2]: [Automobilindustrie: Deutschlands wichtigster Industriezweig mit Produktionsrückgang um 7,1 % im 2. Halbjahr 2018](https://www.destatis.de/DE/Presse/Pressemitteilungen/2019/04/PD19_139_811.html) via Destatis, 09.04.2019.
 [^3]: René Muschter: [Golfregion: Anteil der Erdölrenditen am Bruttoinlandsprodukt (BIP) der Staaten des Golf-Kooperationsrats in den Jahren 2011 bis 2021](https://de.statista.com/statistik/daten/studie/1414292/umfrage/anteil-der-erdoelrenditen-am-bip-in-den-golfstaaten/) via Statista, 29.10.2024.
-[^4]: [Ausbau in Bayern](https://www.energieatlas.bayern.de/thema_wind/windenergie_wissen/windenergie-bayern/ausbau-bayern) via Energie-Atlas Bayern, abgerufen am 25.12.2024.
+[^4]: [Ausbau in Bayern](https://web.archive.org/web/20241213143620/https://www.energieatlas.bayern.de/thema_wind/windenergie_wissen/windenergie-bayern/ausbau-bayern) via Energie-Atlas Bayern, abgerufen am 25.12.2024.
 [^5]: [Grundsatzprogramm](https://www.afd.de/grundsatzprogramm/) via AfD, abgerufen am 27.09.2026.
 [^6]: [Canadians respond to Trump's jibe that country could become 51st state](https://www.bbc.com/news/videos/cjr21q588r7o) via BBC, 18.12.2024.
 [^7]: Rebecca Shabad: [Trump says ownership of Greenland 'is an absolute necessity'](https://www.nbcnews.com/politics/donald-trump/trump-says-ownership-greenland-absolute-necessity-rcna185197) via NBC News, 23.12.2024.

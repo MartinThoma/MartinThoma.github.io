@@ -21,7 +21,7 @@ Weil ich es immer wieder nachschlagen muss, hier ein paar Informationen zu Strom
 
 * Bundesnetzagentur:
     * [Glossar: Smart Meter Gateway](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar/S/SmartMeterGateway.html?nn=686258)
-    * [Glossar: Mo­der­ne Mess­ein­rich­tung](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar/M/ModerneMesseinrichtung.html)
+    * [Glossar: Mo­der­ne Mess­ein­rich­tung](https://web.archive.org/web/20250104182059/https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar/M/ModerneMesseinrichtung.html)
     * [Kann ich freiwillig ein intelligentes Messsystem einbauen lassen?](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Metering/start.html#:~:text=Kann%20ich%20freiwillig%20ein%20intelligentes,als%20einmalig%2030%20Euro%20verlangen)
 * Verbraucherzentrale:
     * [Smart Meter: Was Sie über die neuen Stromzähler wissen müssen](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/smart-meter-was-sie-ueber-die-neuen-stromzaehler-wissen-muessen-13275)

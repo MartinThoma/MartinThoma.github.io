@@ -86,7 +86,7 @@ Die virtuellen Adressen sind scheinbar zusammenhängend und der Adressraum ist s
 Das passiert allerdings selten. Um zu sehen, wie häufig das der Fall ist, sollte man sich folgendes anschauen:
 <ul>
   <li>/proc/swaps</li>
-  <li>/proc/meminfo - ein paar <a href="http://www.centos.org/docs/5/html/5.2/Deployment_Guide/s2-proc-meminfo.html">Erklärungen zu meminfo</a></li>
+  <li>/proc/meminfo - ein paar <a href="https://web.archive.org/web/20130617045528/http://www.centos.org/docs/5/html/5.2/Deployment_Guide/s2-proc-meminfo.html">Erklärungen zu meminfo</a></li>
   <li><code>vmstat -s</code></li>
 </ul>
 

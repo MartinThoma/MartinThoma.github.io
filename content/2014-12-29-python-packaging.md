@@ -14,7 +14,7 @@ featured_image: logos/python.png
 I wrote this when I did not know much about packaging. I wrote a tutorial on <a href="../python-projects/">how to create Python packages</a> in 2018 as well. In 2020, I gave a <a href="../python-packaging-course/">Python Packaging Course</a> which is better structured, up-to-date and has way more details.</div>
 
 The following article is a wrap-up of the talk [Python Packages](https://www.youtube.com/watch?v=MSs3QmHhvpE)
-by Daniel Hepper, given at the German [PyCon 2013](https://2013.de.pycon.org/schedule/sessions/15/).
+by Daniel Hepper, given at the German [PyCon 2013](https://web.archive.org/web/20150912221213/https://2013.de.pycon.org/schedule/sessions/15/).
 
 [PyPI](https://pypi.python.org/pypi) is the Python Package Index. They distribute
 packages in the form of "eggs". You can install them with easy_install or with pip.

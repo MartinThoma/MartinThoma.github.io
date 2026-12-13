@@ -15,7 +15,7 @@ Here are a few remarks on how to download them.
 1. Make sure you have enough space (`df -h`)
 2. Get a download manager. I use aria2c (`sudo apt-get install aria2`)
 
-For ImageNet, you have to register at [image-net.org](http://image-net.org/).
+For ImageNet, you have to register at [image-net.org](https://web.archive.org/web/20170313033711/http://www.image-net.org/).
 
 Download the files like this:
 
@@ -78,5 +78,5 @@ This gives 1281170 files in total.
 
 ## Datasets
 
-* [Download ImageNet](http://image-net.org/download-images)
+* [Download ImageNet](https://web.archive.org/web/20170426060124/http://www.image-net.org/download-images)
 * [Download Places365](http://places2.csail.mit.edu/download.html)

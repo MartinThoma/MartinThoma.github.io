@@ -99,7 +99,7 @@ Das hat System:
 
 * Mai 2024: [AfD sät Zweifel an Briefwahl ‒ Stadt bezieht Stellung](https://www.moz.de/lokales/frankfurt-oder/wahl-2024-in-frankfurt-oder-afd-saet-zweifel-an-briefwahl-stadt-bezieht-stellung-77170249.html)
 * September 2024: [Faktencheck: Das steckt hinter dem Briefwahlbetrugs-Vorwurf](https://www.dw.com/de/faktencheck-das-steckt-hinter-dem-briefwahlbetrugs-vorwurf/a-70346701)
-* Oktober 2025: [AfD zweifelt Briefwahlergebnisse bei Bürgermeisterwahlen an](https://www.rbb24.de/politik/wahl/brandenburg-buergermeisterwahlen/2025/bad-freienwalde-oranienburg-stichwahl-briefwahl-ergebnisse-afd-zweifel.html)
+* Oktober 2025: [AfD zweifelt Briefwahlergebnisse bei Bürgermeisterwahlen an](https://web.archive.org/web/20251103163601/https://www.rbb24.de/politik/wahl/brandenburg-buergermeisterwahlen/2025/bad-freienwalde-oranienburg-stichwahl-briefwahl-ergebnisse-afd-zweifel.html)
 
 Eine solche Demontage unserer Demokratie dürfen wir nicht dulden:
 

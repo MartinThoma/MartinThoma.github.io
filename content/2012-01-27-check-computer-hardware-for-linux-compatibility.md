@@ -1,8 +1,8 @@
 ---
 layout: post
-lang: en
 title: Check Computer / Hardware for Linux-compatibility
 slug: check-computer-hardware-for-linux-compatibility
+lang: en
 author: Martin Thoma
 date: 2012-01-27 20:42:21.000000000 +01:00
 category: Cyberculture
@@ -20,7 +20,7 @@ lspci -n
 in the terminal (which pops up if you type Ctrl + Alt + T). Copy it, paste it into the provided form and you will get a list of your hardware and simply "Yes" if this component works with Debian.
 
 <h2>Linux HCL</h2>
-The <a href="http://linuxhcl.com/">Linux HCL</a> provides a lot of hand-written reviews of users. Here is my <a href="http://linuxhcl.com/browse/product?id=7719">review of my notebook</a>.
+The <a href="http://linuxhcl.com/">Linux HCL</a> provides a lot of hand-written reviews of users.
 
 <h2>UbuntuUsers</h2>
 German users might want to take a look at the wiki-article "<a href="http://wiki.ubuntuusers.de/Hardwaredatenbanken">Hardwaredatenbanken</a>".

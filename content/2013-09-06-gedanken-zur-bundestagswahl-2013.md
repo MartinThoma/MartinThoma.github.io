@@ -49,8 +49,8 @@ Die Parteien sind aufsteigend nach vermutlichem Ergebnis geordnet.
     <th>Wahlprogramm</th>
     <td>
       <ul>
-        <li><a href="https://www.piratenpartei.de/wp-content/uploads/2013/06/PP-Bund-BTW13v1.pdf">Vollständig als PDF</a> (recht groß)</li>
-        <li><a href="http://www.piraten-zur-wahl.de/index.php/hoerbuch/">als Hörbuch</a></li>
+        <li><a href="https://web.archive.org/web/20130903141813/http://www.piratenpartei.de/wp-content/uploads/2013/06/PP-Bund-BTW13v1.pdf">Vollständig als PDF</a> (recht groß)</li>
+        <li><a href="https://web.archive.org/web/20130831143743/http://www.piraten-zur-wahl.de/index.php/hoerbuch/">als Hörbuch</a></li>
       </ul>
     </td>
   </tr>
@@ -95,8 +95,7 @@ Die Parteien sind aufsteigend nach vermutlichem Ergebnis geordnet.
     <th>Wahlprogramm</th>
     <td>
       <ul>
-        <li><a href="http://www.die-linke.de/fileadmin/download/wahlen2013/bundestagswahlprogramm/bundestagswahlprogramm2013_langfassung.pdf">Vollständig als PDF</a> (912 kB)</li>
-        <li><a href="http://www.die-linke.de/fileadmin/download/wahlen2013/kurzfassung_audio/bundestagswahlprogramm2013_kurzfassung_weibliche_stimme.mp3">als Hörbuch</a> (6,1 MB)</li>
+        <li><a href="https://web.archive.org/web/20131028172134/http://www.die-linke.de/fileadmin/download/wahlen2013/bundestagswahlprogramm/bundestagswahlprogramm2013_langfassung.pdf">Vollständig als PDF</a> (912 kB)</li>
       </ul>
     </td>
   </tr>
@@ -141,7 +140,7 @@ Ich konnte leider keinen "offiziellen" Wahlwerbespot finden. Aber der folgende C
   </tr>
   <tr>
     <th>Wahlprogramm</th>
-    <td><a href="http://www.fdp.de/files/408/B_rgerprogramm_A5_Online_2013-07-23.pdf">Vollständig als PDF</a></td>
+    <td><a href="https://web.archive.org/web/20130903052655/http://www.fdp.de/files/408/B_rgerprogramm_A5_Online_2013-07-23.pdf">Vollständig als PDF</a></td>
   </tr>
   </tbody>
 </table>
@@ -188,8 +187,7 @@ Ich konnte leider keinen "offiziellen" Wahlwerbespot finden. Aber der folgende C
     <th>Wahlprogramm</th>
     <td>
       <ul>
-        <li><a href="http://www.gruene.de/fileadmin/user_upload/Dokumente/Wahlprogramm/Wahlprogramm-barrierefrei.pdf">Vollständig als PDF</a></li>
-        <li><a href="http://gruene-clips.de/content/Wahlprogramm-2013_Audio_mp3.zip">Hörbuch</a></li>
+        <li><a href="https://web.archive.org/web/20130810143253/http://www.gruene.de/fileadmin/user_upload/Dokumente/Wahlprogramm/Wahlprogramm-barrierefrei.pdf">Vollständig als PDF</a></li>
       </ul>
     </td>
   </tr>
@@ -234,7 +232,7 @@ Ich konnte leider keinen "offiziellen" Wahlwerbespot finden. Aber der folgende C
   </tr>
   <tr>
     <th>Wahlprogramm</th>
-    <td><a href="http://www.spd.de/linkableblob/96686/data/20130415_regierungsprogramm_2013_2017.pdf">Vollständig als PDF</a></td>
+    <td><a href="https://web.archive.org/web/20130929101729/http://www.spd.de/linkableblob/96686/data/20130415_regierungsprogramm_2013_2017.pdf">Vollständig als PDF</a></td>
   </tr>
   </tbody>
 </table>
@@ -277,8 +275,8 @@ Ich konnte leider keinen "offiziellen" Wahlwerbespot finden. Aber der folgende C
     <th>Wahlprogramm</th>
     <td>
       <ul>
-        <li><a href="http://www.cdu.de/sites/default/files/media/dokumente/cdu_regierungsprogramm_2013-2017.pdf">Vollständig als PDF</a> (683,47 kB)</li>
-        <li><a href="http://www.cdu.de/sites/default/files/media/dokumente/bilanz-btw13.pdf">als Hörbuch</a> (1,44 MB)</li>
+        <li><a href="https://web.archive.org/web/20130829025441/http://www.cdu.de/sites/default/files/media/dokumente/cdu_regierungsprogramm_2013-2017.pdf">Vollständig als PDF</a> (683,47 kB)</li>
+        <li><a href="https://web.archive.org/web/20130903001640/http://www.cdu.de/sites/default/files/media/dokumente/bilanz-btw13.pdf">als Hörbuch</a> (1,44 MB)</li>
       </ul>
     </td>
   </tr>
@@ -299,7 +297,7 @@ Ich konnte leider keinen "offiziellen" Wahlwerbespot finden. Aber der folgende C
 Die Parteien haben viele Aussagen über Koalitionen nach der Bundestagswahl gemacht:
 <ul>
   <li>Für CDU/CSU kommt die FDP und die SPD in Frage. (<a href="http://www.spiegel.de/politik/deutschland/kanzlerin-spricht-ueber-grosse-koalition-merkel-veraergert-fdp-a-917219.html">Quelle</a>)</li>
-  <li>Die FDP will nur mit der Union eine Koalition. (<a href="http://www.n-tv.de/ticker/Westerwelle-schliesst-erneut-Koalition-mit-SPD-und-Gruenen-aus-article11278791.html">Quelle</a>)</li>
+  <li>Die FDP will nur mit der Union eine Koalition. (<a href="https://web.archive.org/web/20130902181155/http://www.n-tv.de/ticker/Westerwelle-schliesst-erneut-Koalition-mit-SPD-und-Gruenen-aus-article11278791.html">Quelle</a>)</li>
   <li>Rot-Rot-Grün wird es nicht geben. (<a href="http://www.sueddeutsche.de/politik/rot-rot-gruen-linke-phantasien-vor-der-bundestagswahl-1.1755513">Quelle</a>, siehe auch im Wahlprogramm der Grünen: &bdquo;Die Linke steht abseits des grünen Wandels.&ldquo;)</li>
   <li>Die SPD will eigentlich nur mit den Grünen. (<a href="http://www.n24.de/n24/Nachrichten/Politik/d/3468674/steinbrueck-oeffnet-tuerspalt-fuer-die-linke.html">Quelle</a>)</li>
 </ul>
@@ -330,8 +328,8 @@ Ich denke, dass in Deutschland die viel zitierte &bdquo;Schere zwischen Arm und 
   <li>die ärmsten 50% haben 1,4% des Vermögens in Deutschland</li>
   <li>die Top 0,1 % haben 22,5% des Vermögens in Deutschland</li>
   <li>die Top 10% haben 66,6% des Vermögens in Deutschland</li>
-  <li>5 Mio. verdienen weniger als 8,50 Euro pro Stunde (<a href="http://www.suedkurier.de/nachrichten/politik/schwerpunkt/Hintergrund-5-Mio-verdienen-weniger-als-8-50-Euro;art10035,5197727">Quelle</a>)</li>
-  <li>Im Jahr 2011 sind an mehr als 1,21 Millionen Bedarfsgemeinschaften mit Aufstockern durchschnittlich 737 Euro je Monat gezahlt worden. (<a href="http://www.tagesschau.de/inland/hartziv222.html">Quelle</a>)</li>
+  <li>5 Mio. verdienen weniger als 8,50 Euro pro Stunde (<a href="https://web.archive.org/web/20140706030101/http://www.suedkurier.de/nachrichten/politik/schwerpunkt/Hintergrund-5-Mio-verdienen-weniger-als-8-50-Euro;art10035,5197727">Quelle</a>)</li>
+  <li>Im Jahr 2011 sind an mehr als 1,21 Millionen Bedarfsgemeinschaften mit Aufstockern durchschnittlich 737 Euro je Monat gezahlt worden. (<a href="https://web.archive.org/web/20130529044943/http://www.tagesschau.de/inland/hartziv222.html">Quelle</a>)</li>
 </ul>
 
 Es ist sehr einfach, was dagegen hilft:
@@ -342,7 +340,7 @@ Es ist sehr einfach, was dagegen hilft:
   <li>Hohe Erbschaftsvermögen (um eine konkrete Zahl zu nennen: > 10.000.000 Euro) müssen stark mit Erbschaftssteuer eingeschränkt werden. Davor darf es keine &bdquo;Steuerflucht&ldquo; geben. (Existiert dieses Problem?)</li>
 </ul>
 
-Ich bin außerdem davon überzeugt, dass viele Menschen, die eigentlich Anspruch auf Sozialleistungen hätten, diesen nicht in Anspruch nehmen. Zum einen, weil sie es nicht wollen (<a href="http://www.wdr2.de/aktuell/hartzvier122.html">Quelle</a>), zum anderen aber vermutlich auch, weil sie nicht wissen, dass sie Anspruch haben.
+Ich bin außerdem davon überzeugt, dass viele Menschen, die eigentlich Anspruch auf Sozialleistungen hätten, diesen nicht in Anspruch nehmen. Zum einen, weil sie es nicht wollen (<a href="https://web.archive.org/web/20130705031212/http://www.wdr2.de/aktuell/hartzvier122.html">Quelle</a>), zum anderen aber vermutlich auch, weil sie nicht wissen, dass sie Anspruch haben.
 
 Hier mal ein paar Leistungen, die es gibt:
 <ul>
@@ -403,15 +401,15 @@ Hier kann man nicht davon ausgehen, dass irgendeine Partei eine belegbar gute L�
 Das ist selbstverständlich keine vollständige Liste. Wenn es einen wirklich interessiert, sollte man das Wahlprogramm der Parteien danach durchsuchen.
 
 ### Korruption und Transparenz
-Korruption kann dazu führen, dass Entscheidungen getroffen werden, die für den Staat nicht optimal sind. Dazu sollte Abgeordnetenbestechung zuerst einmal illegal sein, also ein &bdquo;Anti-Korruptionsgesetz&ldquo; eingeführt werden. Dagegen wehren sich aber CDU/CSU und FDP sehr. Es gab auch schon eine <a href="http://www.abgeordnetenwatch.de/schaerfere_regeln_gegen_abgeordnetenbestechung-605-525.html">Abstimmung Schärfere Regeln gegen Abgeordnetenbestechung</a> - kontrolliert doch selbst, wie eure Abgeordneten abgestimmt haben.
+Korruption kann dazu führen, dass Entscheidungen getroffen werden, die für den Staat nicht optimal sind. Dazu sollte Abgeordnetenbestechung zuerst einmal illegal sein, also ein &bdquo;Anti-Korruptionsgesetz&ldquo; eingeführt werden. Dagegen wehren sich aber CDU/CSU und FDP sehr. Es gab auch schon eine <a href="https://web.archive.org/web/20130912015616/http://www.abgeordnetenwatch.de/schaerfere_regeln_gegen_abgeordnetenbestechung-605-525.html">Abstimmung Schärfere Regeln gegen Abgeordnetenbestechung</a> - kontrolliert doch selbst, wie eure Abgeordneten abgestimmt haben.
 
 Außerdem führt der Verdacht auf bestechliche Politiker zu weiterer Politikverdrossenheit.
 
 Siehe zu Abgeordnetenbestechung:
 <ul>
   <li><a href="http://beta.abgeordnetenwatch.de/blog/2013-06-07/blockade-bei-abgeordnetenbestechung-ausschussvorsitzender-kauder-uebt-scharfe-kritik">Blockade bei Abgeordnetenbestechung</a></li>
-  <li><a href="http://beta.abgeordnetenwatch.de/blog/2013-08-14/abgeordnetenbestechung-mit-wem-will-seehofer-eigentlich-eine-gesetzesverschaerfung">Abgeordnetenbestechung: Mit wem will Seehofer eigentlich eine Gesetzesverschärfung durchsetzen?</a></li>
-  <li><a href="http://beta.abgeordnetenwatch.de/blog/2013-06-26/ueberraschung-bundestag-soll-doch-noch-ueber-abgeordnetenbestechung-abstimmen">Überraschung: Bundestag soll doch noch über Abgeordnetenbestechung abstimmen</a></li>
+  <li><a href="https://web.archive.org/web/20130921071044/http://beta.abgeordnetenwatch.de/blog/2013-08-14/abgeordnetenbestechung-mit-wem-will-seehofer-eigentlich-eine-gesetzesverschaerfung">Abgeordnetenbestechung: Mit wem will Seehofer eigentlich eine Gesetzesverschärfung durchsetzen?</a></li>
+  <li><a href="https://web.archive.org/web/20130826125019/http://beta.abgeordnetenwatch.de/blog/2013-06-26/ueberraschung-bundestag-soll-doch-noch-ueber-abgeordnetenbestechung-abstimmen">Überraschung: Bundestag soll doch noch über Abgeordnetenbestechung abstimmen</a></li>
 </ul>
 
 ### Energiewende
@@ -489,10 +487,10 @@ In einigen anderen Bereichen wurden jedoch kritische Gesetze/Projekte/Aussagen u
   <li>Verkauf von Meldedaten, manchmal auch &bdquo;Bestandsdatenauskunft&ldquo; genannt (<a href="http://beta.abgeordnetenwatch.de/2013/02/27/erfolgreicher-protest-verbraucherfeindliches-meldegesetz-beerdigt">Quelle</a>)</li>
   <li>Mehr <a href="https://de.wikipedia.org/wiki/Video%C3%BCberwachung">Videoüberwachung</a></li>
   <li><a href="http://www.spiegel.de/netzwelt/web/sascha-lobo-ueber-friedrichs-realitaetsferne-sicht-auf-die-nsa-affaere-a-920041.html">Friedrich nimmt NSA in Schutz</a></li>
-  <li>Vorratsdatenspeicherung (siehe <a href="http://www.abgeordnetenwatch.de/vorratsdatenspeicherung-636-140----abst_ja.html">Abstimmung</a>, <a href="http://www.abgeordnetenwatch.de/eu_richtlinie_zur_vorratsdatenspeicherung-136-131.html">EU-Richtlinie</a>)</li>
+  <li>Vorratsdatenspeicherung (siehe <a href="https://web.archive.org/web/20130916090623/http://www.abgeordnetenwatch.de/vorratsdatenspeicherung-636-140----abst_ja.html">Abstimmung</a>, <a href="https://web.archive.org/web/20130922063355/http://www.abgeordnetenwatch.de/eu_richtlinie_zur_vorratsdatenspeicherung-136-131.html">EU-Richtlinie</a>)</li>
 </ul>
 
-Aber auch die SPD scheint in dem NSA-Skandal nicht ganz unbeteiligt zu sein (<a href="http://www.tagesschau.de/inland/bndnsa100.html">Quelle</a>). Auch die Vorratsdatenspeicherung haben sie mit beschlossen.
+Aber auch die SPD scheint in dem NSA-Skandal nicht ganz unbeteiligt zu sein (<a href="https://web.archive.org/web/20130810030820/http://www.tagesschau.de/inland/bndnsa100.html">Quelle</a>). Auch die Vorratsdatenspeicherung haben sie mit beschlossen.
 
 Die Grünen und Piraten sind gegen Videoüberwachung, wollen das Fernmeldegeheimnis zu einem Kommunikations- und Mediennutzungsgeheimnis ausweiten, gegen die Bestandsdatenauskunft vorgehen und Vorratsdatenspeicherung verhindern.
 
@@ -533,9 +531,3 @@ Wenn man nur die grobe Ausrichtung der Parteien betrachtet, kann man eventuell s
 </ul>
 
 Wenn es euch irgendwie kümmert, was in Deutschland passiert, solltet ihr wählen gehen.
-
-## Links
-
-<ul>
-  <li><a href="//www.youtube.com/watch?v=X9Xhlz4uEmc">Aussagelose Wahlslogans</a></li>
-</ul>

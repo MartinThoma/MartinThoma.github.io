@@ -143,7 +143,7 @@ Die Aufgabenblätter stehen <a href="http://www.math.kit.edu/ianm3/lehre/numainf
   <li><a href="http://www.math.kit.edu/ianm3/lehre/numainfing2013s/de">Vorlesungswebsite</a></li>
   <li><a href="../anki/Numerik.apkg">Mein Anki-Deck</a> (nur 12 Karten)</li>
   <li><a href="../polynomial-interpolation/">Polynom- und Spline-Interpolation</a>: Ein interaktives Beispiel</li>
-  <li><a href="http://schickling.github.io/algorithms/#/">schickling.github.io</a>: Viele Implementierungen</li>
+  <li><a href="https://github.com/schickling/algorithms">github.com/schickling/algorithms</a>: Viele Implementierungen</li>
   <li>Pseudocode
     <ul>
       <li><a href="https://github.com/MartinThoma/LaTeX-examples/tree/master/source-code/Pseudocode/Cholesky-Zerlegung">Cholesky-Zerlegung</a>, siehe <a href="../wie-berechnet-man-die-cholesky-zerlegung/">Artikel</a></li>

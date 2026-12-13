@@ -41,4 +41,4 @@ Die Frauenquote am KIT wird oft genannt, allerdings hatte ich bisher nur grobe Z
 
 ## Siehe auch
 
-[Mythos Männerstadt: Wie männlich ist Karlsruhe?](http://www.ka-news.de/region/karlsruhe/thema-des-monats./Mythos-Maennerstadt-Wie-maennlich-ist-Karlsruhe;art6066,793025)
+[Mythos Männerstadt: Wie männlich ist Karlsruhe?](https://web.archive.org/web/20120121085553/http://www.ka-news.de/region/karlsruhe/thema-des-monats./Mythos-Maennerstadt-Wie-maennlich-ist-Karlsruhe;art6066,793025)

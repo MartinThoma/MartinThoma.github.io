@@ -311,9 +311,9 @@ the following will just stay in the car.
 * The Vintgar Gorge (Slovene: Soteska Vintgar) is 6&thinsp;km from Lake
   Bled.
 * Savica Waterfall looks nice.
-* [Tolminer Klammen](https://www.outdooractive.com/de/naturdenkmal/slowenien/tolminer-klammen/4147326/) are at
+* Tolminer Klammen are at
   the very south of the Triglav National Park.
-* [Bus](https://www.alpetour.si/en/public-transport/bus-schedule-browser/)
+* [Bus](https://web.archive.org/web/20170712155009/https://www.alpetour.si/en/public-transport/bus-schedule-browser/)
 
 ## See also
 

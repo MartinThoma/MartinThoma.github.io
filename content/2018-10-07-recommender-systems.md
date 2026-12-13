@@ -354,4 +354,4 @@ Not read so far:
  [^4]: C. C. Aggarwal: Recommender systems, 2016. Springer International Publishing. Pages 1-28.
  [^5]: Xiangnan He, Hanwang Zhang, Min-Yen Kan, Tat-Seng Chua: [Fast Matrix Factorization for Online Recommendation with Implicit Feedback](https://arxiv.org/pdf/1708.05024.pdf), 2017.
  [^6]: Yifan Hu, Yehuda Koren, Chris Volinsky: [Collaborative Filtering for Implicit Feedback Datasets](http://yifanhu.net/PUB/cf.pdf), 2008. ([summary](https://www.shortscience.org/paper?bibtexKey=koren:icdm08&a=martinthoma))
- [^7]: Robert M. Bell, Yehuda Koren and Chris Volinsky: [The BellKor solution to the Netflix Prize](https://www.netflixprize.com/assets/ProgressPrize2007_KorBell.pdf), 2007.
+ [^7]: Robert M. Bell, Yehuda Koren and Chris Volinsky: [The BellKor solution to the Netflix Prize](https://web.archive.org/web/20190126062317/https://www.netflixprize.com/assets/ProgressPrize2007_KorBell.pdf), 2007.

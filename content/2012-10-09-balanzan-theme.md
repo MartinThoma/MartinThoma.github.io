@@ -9,7 +9,7 @@ category: Cyberculture
 tags: Ubuntu, Linux
 featured_image: 2012/10/balazan-thumb.png
 ---
-I don't understand why all desktop environment seem to lack a good theme chooser/editor and good themes. I have one favorite theme - called "<a href="http://www.bisigi-project.org/?p=28&lang=en">Balanzan Theme</a>" which should be available in every distribution. The Balanzan Theme is part of the <a href="http://www.bisigi-project.org/?lang=en">bisigi-project</a>. According to <a href="https://launchpad.net/~bisigi/+archive/ppa/+files/balanzan-theme_1.8.1.natty.ppa1.tar.gz">the package</a>, it is licensed under GPL. So I think I can upload some of its content here.
+I don't understand why all desktop environment seem to lack a good theme chooser/editor and good themes. I have one favorite theme - called "<a href="https://web.archive.org/web/20120814212259/http://www.bisigi-project.org/?p=28&lang=en">Balanzan Theme</a>" which should be available in every distribution. The Balanzan Theme is part of the <a href="https://web.archive.org/web/20120515200309/http://www.bisigi-project.org/?lang=en">bisigi-project</a>. According to <a href="https://launchpad.net/~bisigi/+archive/ppa/+files/balanzan-theme_1.8.1.natty.ppa1.tar.gz">the package</a>, it is licensed under GPL. So I think I can upload some of its content here.
 
 <h2>Installation</h2>
 ```bash
@@ -68,7 +68,7 @@ Here are some of the icons:
 </figure>
 
 <h2>Background</h2>
-The background is based on "<a href="http://ubuntu.damianvila.com/">Lion Claar</a>" background by Dami&aacute;n Vila:
+The background is based on "<a href="https://web.archive.org/web/20120708054401/http://ubuntu.damianvila.com/">Lion Claar</a>" background by Dami&aacute;n Vila:
 
 <figure class="figure-right">
     <a href="../images/2012/10/balanzan_4_3-150x150.png"><img src="../images/2012/10/balanzan_4_3-150x150.png" alt="Balanzan 4:3 wallpaper" width="150" height="150" loading="lazy"></a>

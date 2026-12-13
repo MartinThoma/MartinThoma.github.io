@@ -34,7 +34,7 @@ Most people choose "Deutsche Bahn" (short: DB) because it is the biggest company
 After a law (&sect; 13 Abs. 2 of the <a href="http://de.wikipedia.org/wiki/Personenbef%C3%B6rderungsgesetz_(Deutschland)">Personenbeförderungsgesetz</a>) was annulled, bus companies provided alternatives to traveling by train. Some companies are:
 
 <ul>
-  <li><a href="http://meinfernbus.de/">MeinFernbus.de</a></li>
+  <li><a href="https://web.archive.org/web/20130707033239/http://meinfernbus.de/">MeinFernbus.de</a></li>
   <li><a href="http://www.univers-reisen.de/">univers-reisen.de</a></li>
   <li><a href="http://www.city2city.de/">City2City.de</a></li>
 </ul>
@@ -116,10 +116,3 @@ Wir prüfen gerne eine entsprechende Zusammenarbeit. Zu gegebener Zeit setzt sic
 Vielen Dank für Ihr Verständnis, herzliche Grüße aus der Hauptstadt
 
 Friederike Freytag</blockquote>
-
-
-
-<h2>See also</h2>
-<ul>
-  <li><a href="//www.youtube.com/watch?v=j6dCCq0XL6w">Reisetagebuch</a> (A German comedian)</li>
-</ul>

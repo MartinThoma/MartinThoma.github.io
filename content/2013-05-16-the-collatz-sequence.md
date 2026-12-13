@@ -407,7 +407,7 @@ moose@pc07$ inkscape Rplots.pdf -w 512 --export-png=maxInSequence.png
 <h2>Read more</h2>
 <ul>
   <li><a href="https://github.com/MartinThoma/algorithms/tree/master/collatz">All sources</a> of this article are on GitHub</li>
-  <li><a href="http://www.graphviz.org/Documentation/dotguide.pdf">Dot guide</a>, <a href="http://www.graphviz.org/doc/info/shapes.html">Node shapes</a></li>
+  <li><a href="https://web.archive.org/web/20131104010919/http://www.graphviz.org/Documentation/dotguide.pdf">Dot guide</a>, <a href="http://www.graphviz.org/doc/info/shapes.html">Node shapes</a></li>
   <li><a href="http://wiki.ubuntuusers.de/R">R on UbuntuUsers</a> (German)</li>
   <li><a href="http://projecteuler.net/problem=14">Project Euler 14</a></li>
 </ul>

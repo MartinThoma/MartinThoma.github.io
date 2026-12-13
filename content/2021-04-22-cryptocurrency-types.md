@@ -59,7 +59,7 @@ Examples of security tokens can be found by looking for security token
 offerings (STOs): [icoholder.com](https://icoholder.com/en/stos/past),
 [coincodex.com](https://coincodex.com/sto-list/ethereum/).
 [SolarStake](https://coinmarketcap.com/de/currencies/solarcoin/) and
-[L’Osteria](https://stoanalytics.com/sto/fr-losteria/) are two recent examples
+[L’Osteria](https://web.archive.org/web/20210122211103/https://stoanalytics.com/sto/fr-losteria/) are two recent examples
 I found there.
 
 Bitcoin is not a security token, because the money is not invested in a common enterprise.
@@ -106,7 +106,7 @@ Security tokens are traded with the expectation to get direct profit from
 them. In contrast, utility tokens are traded with the expectation to get some
 utility. For example, a FIL ([Filecoin](https://docs.filecoin.io/)) token /
 [SC](https://coinmarketcap.com/de/currencies/siacoin/)
-([SIA](https://sia.tech/technology)) can be used to store a file. The
+(SIA) can be used to store a file. The
 [CVC](https://coinmarketcap.com/de/currencies/civic/)
 ([Civic](https://www.civic.com/)) token can be used to verify a user's
 identity. Or let’s rather say that is the idea. I haven’t seen clear

@@ -32,8 +32,7 @@ The <a href="http://de.wikipedia.org/wiki/Ariane_V88">Ariane V88</a> exploded 40
 
 ## Other
 
-* [Whitespace: The Silent Killer](http://www.codinghorror.com/blog/2009/11/whitespace-the-silent-killer.html)
-* [History's Most (In)Famous Software Failures](http://bugsniffer.blogspot.de/2007/11/infamous-software-failures.html)
+* [Whitespace: The Silent Killer](https://web.archive.org/web/20140206021849/http://www.codinghorror.com/blog/2009/11/whitespace-the-silent-killer.html)
 * [Mariner 1](https://en.wikipedia.org/wiki/Mariner_1)
 * [Roundoff Error and the Patriot Missile](http://www.ual.es/~plopez/docencia/itis/patriot.htm)
 

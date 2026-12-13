@@ -48,7 +48,7 @@ It gives output like this:
 
 <figure>
     <a href="../images/2020/09/logging-basics-in-python-2.jpg"><img src="../images/2020/09/logging-basics-in-python-2.jpg" alt="Image by Oliver Widder from geek-and-poke.com" width="2000" height="1623" loading="lazy"></a>
-    <figcaption>Image by Oliver Widder from <a href="http://geek-and-poke.com/geekandpoke/2015/10/18/why-logging-is-so-important">geek-and-poke.com</a></figcaption>
+    <figcaption>Image by Oliver Widder from <a href="https://web.archive.org/web/20190908102943/http://geek-and-poke.com/geekandpoke/2015/10/18/why-logging-is-so-important">geek-and-poke.com</a></figcaption>
 </figure>
 
 ## The 4 Logging Classes

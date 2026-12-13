@@ -25,7 +25,7 @@ you.
 ### Data Formats
 
 * [`pypdf`](https://pypdf.readthedocs.io/en/stable/)
-* [HDF5](https://support.hdfgroup.org/HDF5/): [read & write](https://stackoverflow.com/a/41586571/562769)
+* [HDF5](https://web.archive.org/web/20180527155703/https://support.hdfgroup.org/HDF5/): [read & write](https://stackoverflow.com/a/41586571/562769)
 * [`msgpack`](https://msgpack.org): [read & write](https://stackoverflow.com/questions/43442194/how-do-i-read-and-write-with-msgpack)
 * [PyYAML](http://pyyaml.org/wiki/PyYAML)
 
@@ -79,7 +79,7 @@ you.
 * [`exchangelib`](https://github.com/ecederstrand/exchangelib): Interactions with Microsoft Exchange Server
 * [`itertools`](https://docs.python.org/3/library/itertools.html): Iterating stuff
 * [`natsort`](https://pypi.org/project/natsort/#description): natural sorting
-* [Pillow](https://pillow.readthedocs.io/en/5.1.x/): Image manipulation
+* [Pillow](https://web.archive.org/web/20180513084921/http://pillow.readthedocs.io/en/5.1.x/): Image manipulation
 * [`pint`](https://pypi.org/project/Pint/#description): Units
 * [`progressbar2`](https://pypi.org/project/progressbar2/#description)
 * [`shutil`](https://docs.python.org/3/library/shutil.html): high-level operations on files and collections of files

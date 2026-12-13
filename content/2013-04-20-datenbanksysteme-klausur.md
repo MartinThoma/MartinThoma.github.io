@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, University, KIT, Database, SQL
 featured_image: 2012/02/klausur-test-thumbnail.jpg
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Datenbanksysteme&ldquo; des Moduls &bdquo;Kommunikation und Datenhaltung&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="http://dbis.ipd.uni-karlsruhe.de/336.php">Herrn Prof. Dr. Böhm</a> im Sommersemester 2013 gehört.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Datenbanksysteme&ldquo; des Moduls &bdquo;Kommunikation und Datenhaltung&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://web.archive.org/web/20130305032108/http://dbis.ipd.uni-karlsruhe.de/336.php">Herrn Prof. Dr. Böhm</a> im Sommersemester 2013 gehört.</div>
 
 An diesem Artikel wird natürlich noch gearbeitet.
 
@@ -22,7 +22,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;"><span class="hint" title="Sie lagern Komplexität aus: Keine redundante Speicherung von Daten, verhindern Inkonsistenzen">Warum Datenbanken toll sind</span>; <span class="hint" title="Atomarität und Isolation">Transaktionseigenschaften</span>; Datenschutz; Datensicherheit; Relationsmodell; Integritätsbedingungen; Schlüssel; Fremdschlüssel; SQL; View; <span class="hint" title="Zeile auswählen">Selektion</span>; <span class="hint" title="Spalte auswählen">Projektion</span>; <span class="hint" title="Beliebige Kombination der Operationen Verbund, Vereinigung, Differenz, Durchschnitt, Umbenennung, Projektion, Selektion">Query-Algebra</span>; <span class="hint" title="Zwei Selektionen können deutlich unterschiedlich große Ergebnismengen haben. Werden sie hintereinander ausgeführt, empfiehlt es sich, die stärker einschränkende Selektion zuerst auszuführen.">Anfrage-Optimierer</span>; <span class="hint" title="Der Anwender sagt nur, welches Ergebnis er will, nicht wie es ermittelt werden soll.">Anfragen sind deklarativ</span>; 3-Ebenen-Architektur; Trennung zwischen Schema und Instanz, <a href="https://de.wikipedia.org/wiki/Online_Analytical_Processing#12_Regeln_nach_Codd">9 Codd'sche Regeln</a></td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1272879/Kap1-Einleitung.pdf">Kapitel 1</a></td>
+<td style="border-bottom:1px solid black;">Kapitel 1</td>
 </tr>
 
 <tr>
@@ -30,7 +30,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Datentyp, Instanz, Polymorphes Typsystem, Typkonstruktoren, ...</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1274077/Kap2-Datenmodellierung.pdf">Kapitel 2</a> - <a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1274086/Kap3-DDL.pdf">Kapitel 3</a>, Folie 32</td>
+<td style="border-bottom:1px solid black;">Kapitel 2 - Kapitel 3, Folie 32</td>
 </tr>
 
 <tr>
@@ -38,7 +38,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">SQL (alter, drop, index, unique); Index; ER-Diagramm; UML; Trägermenge $\mu$, Aktueller Zustand einer Variablen $\sigma$</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1274086/Kap3-DDL.pdf">Kapitel 3</a>, Folie 32 - <a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1274693/Kap4-ERModell.pdf">Kapitel 4</a>, Folie 33</td>
+<td style="border-bottom:1px solid black;">Kapitel 3, Folie 32 - Kapitel 4, Folie 33</td>
 </tr>
 
 <tr>
@@ -46,7 +46,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Systemunabhängige Modellierung - Strukturelle Seite; <span class="hint" title="keine Instanzen, aber Ableitungen">abstrakte Klassen</span>, <span class="hint" title="Enthalten Methoden zur Erzeugung von Klassen">Metaklassen</span>, Parametrisierte Klassen; <span class="hint" title="Auto: Räder, Lenkrad, Motor, Karosserie, ...">Aggregation</span> und <span class="hint" title="Fußballmannschaft besteht aus Spielern">Assoziation</span></td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1275725/Kap5-DMfuerRealis.pdf">Kapitel 5</a>, Folie 1 - <a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1275734/Kap6-Abb-ER2RDM.pdf">Kapitel 6</a>, Folie 24</td>
+<td style="border-bottom:1px solid black;">Kapitel 5, Folie 1 - Kapitel 6, Folie 24</td>
 </tr>
 
 <tr>
@@ -54,7 +54,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;"><abbr title="functional dependency">FD</abbr>, Reflexivität, Projektivität, Akkumulation, RAP-Regeln, Einfügeanomalie, Löschanomalie; Abhängigkeitstreue / Verbundtreue; 1. - 4. Normalform</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1282295/Kap7-relEntwurf-Teil1.pdf">Kapitel 7</a></td>
+<td style="border-bottom:1px solid black;">Kapitel 7</td>
 </tr>
 
 <tr>
@@ -62,7 +62,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Nebenläufigkeitsprobleme: Lost update, dirty read, non-repeatable read; Serielle Ausführung beseitigt Probleme, aber IO/Kommunikation macht's ineffizient; History, Prefix Commit-Closed, Committed Projection; Transaktionen</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1289715/Kap11-ConcurrencyControl.pdf">Kapitel 11</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20210819040725/https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1289715/Kap11-ConcurrencyControl.pdf">Kapitel 11</a></td>
 </tr>
 
 <tr>
@@ -70,7 +70,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Serialisierbarkeitsgraph; Synthese-Verfahren; BCNF; Histories: <abbr title="Recoverability">RC</abbr>, <abbr title="Avoids Cascading Aborts: Lesen nur von committeten Transaktionen">ACA</abbr>, <abbr title="Strict: Daten einer nicht committeten Transaktion werden weder gelesen noch überschrieben (ST ⊂ ACA ⊂ RC)">ST</abbr>; <span class="hint" title="Wenn ich eine Eigenschaft habe, dann gilt sie auch vor dem letzten commit">prefix commit-closed</span></td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1289715/Kap11-ConcurrencyControl.pdf">Kapitel 11</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20210819040725/https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1289715/Kap11-ConcurrencyControl.pdf">Kapitel 11</a></td>
 </tr>
 
 <tr>
@@ -78,7 +78,7 @@ An diesem Artikel wird natürlich noch gearbeitet.
 <td rowspan="2" style="border-bottom:1px solid black;">Kapitel 8: Relationale Algebra, Bereichskalkül; Syntaktisch sicher $\Rightarrow$ Semantisch sicher; Kapitel 12: Anwendungsprogrammierung</td>
 </tr>
 <tr>
-<td style="border-bottom:1px solid black;"><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1291006/Kap8-relAlg.pdf">Kapitel 8</a>, <a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1294925/Kap12-Schnittstellen.pdf">12</a></td>
+<td style="border-bottom:1px solid black;">Kapitel 8, 12</td>
 </tr>
 </table>
 
@@ -131,8 +131,7 @@ Es gibt also die Transaktionen $T_1, T_2$ und $T_3$ mit
 
 ## Material
 <ul>
-  <li><a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/1272509?client_size=1366x655">Folien</a></li>
-  <li><a href="http://dbis.ipd.uni-karlsruhe.de/1969.php">Vorlesungswebsite</a></li>
+  <li><a href="https://web.archive.org/web/20130310033543/http://dbis.ipd.uni-karlsruhe.de/1969.php">Vorlesungswebsite</a></li>
   <li><a href="../anki/Datenbanksysteme.apkg">Mein Anki-Deck</a> (digitale Karteikarten)</li>
   <li><a href="http://mitschriebwiki.nomeata.de/Datenhaltung.pdf.4.pdf">Mitschrieb-Wiki</a></li>
 </ul>
@@ -161,7 +160,6 @@ In der Klausur vom SS 2013 wurde das in 4 Aufgaben &agrave; 15 Punkte aufgeteilt
 Es gibt nur ein "Übungsblatt" mit Bonuspunkten für die Klausur. Auf dieses beziehe ich mich.
 
 <ul>
-<li>Wo sind die Übungsblätter: <a href="https://dalaran.ipd.kit.edu">Portal</a> - <a href="https://bscw.ira.uni-karlsruhe.de/pub/bscw.cgi/d1289127/SQL-%C3%9Cbungsblatt%20%28relevant%20f%C3%BCr%20Klausurbonus%29.pdf">Aufgaben</a></li>
 <li>Abgabeform: Online</li>
 <li>Abgabe: 07.07.2013</li>
 <li>Rücknahme: ?</li>

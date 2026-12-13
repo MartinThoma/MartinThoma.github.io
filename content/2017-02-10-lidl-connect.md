@@ -24,7 +24,7 @@ providers of pre-paid cards are:
     * [Lidl Connect](https://www.lidl.de/de/lidl-connect/s7373597)
 * Online
     * [blau.de](https://www.blau.de/) (former "simyo")
-    * [simquardat.de](https://www.simquadrat.de/)
+    * [simquardat.de](https://web.archive.org/web/20130806050445/https://www.simquadrat.de/)
 
 
 ## Why I like Lidl Connect
@@ -72,7 +72,7 @@ for the first four characters of your password. So they store the password as
 plain text.
 
 After getting your Lidl Connect card, you have to tell Blau that you want to
-keep the number (Rufnummernmitnahme). Fill out <a href="https://mein.blau.de/cms/blaude/documents/blau_Verzichtserklaerung.pdf?ext=1">this form</a> and send it to the address
+keep the number (Rufnummernmitnahme). Fill out Blau's Verzichtserklärung and send it to the address
 on the form. Your "SIM-Kartennummer" is printed on the sim card itself.
 
 I sent it on 23.12.2016 to them. I'm still (02.01.2017) waiting for a response.

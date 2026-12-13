@@ -16,7 +16,7 @@ featured_image: 2012/02/klausur-test-thumbnail.jpg
 <table>
 <tr>
 <td style="border-bottom:1px solid black;">15.04.2013</td>
-<td style="border-bottom:1px solid black;"><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/KogSysSkript.pdf#page=5">Kapitel 1</a></td>
+<td style="border-bottom:1px solid black;">Kapitel 1</td>
 <td style="border-bottom:1px solid black;">Einführung</td>
 </tr>
 
@@ -28,31 +28,31 @@ featured_image: 2012/02/klausur-test-thumbnail.jpg
 
 <tr>
 <td style="border-bottom:1px solid black;">29.04.2013</td>
-<td style="border-bottom:1px solid black;"><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/05_06-Classification_2013.pdf">Klassifikation I</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20130711162857/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/05_06-Classification_2013.pdf">Klassifikation I</a></td>
 <td style="border-bottom:1px solid black;">Schablonenanpassung: <span class="hint" title="Skalierung, Perspektiven, Drehung, Verzerrung, Helligkeit">Probleme</span>, Statistische Auswertung immer wichtig, da Signale ambig sind, Assoziative Netze, Bayes Decision Theory, Gaussian Classifier - "Kovarianzmatrix tut das Richtige [und eliminiert voneinander abhängige Dimensionen]", Mahalanobis-Distanz; Entscheidungsgrenzen des Gauß-Klassifikators sind quadratisch (z.B. Kreis, Ellipse, Linie), Overfitting = "Vorurteil" passiert, wenn man zu wenig Daten bzw. zu viele Dimensionen dafür hat - "Fluch der Dimensionalität"; Hauptachsentransformation reduziert Dimensionalität</td>
 </tr>
 
 <tr>
 <td style="border-bottom:1px solid black;">06.05.2013</td>
-<td style="border-bottom:1px solid black;"><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/07_08-MachineLearning_2013.pdf">Machine Learning</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20130711162903/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/07_08-MachineLearning_2013.pdf">Machine Learning</a></td>
 <td style="border-bottom:1px solid black;">Klassifikation: Risikobetrachtung bei Klassifikatoren, Gaussian Mixtures, Parzen Windows (nicht-parametrisch, überwacht), Fisher Linear Discriminant (scatter matrix), Linear separabel, <a href="https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm">K-nearest neighbors</a> (nicht-parametrisch, nicht-linear, überwacht)</td>
 </tr>
 
 <tr>
 <td style="border-bottom:1px solid black;">13.05.2013</td>
-<td style="border-bottom:1px solid black;"><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/07_08-MachineLearning_2013.pdf#page=25">Neural Nets</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20130711162903/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/07_08-MachineLearning_2013.pdf#page=25">Neural Nets</a></td>
 <td style="border-bottom:1px solid black;">Perceptron Criterion Function; <abbr title="Multilayer Perceptron">MLP</abbr></td>
 </tr>
 
 <tr>
 <td style="border-bottom:1px solid black;">27.05.2013</td>
-<td style="border-bottom:1px solid black;"><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/09_Bildverarbeitung1-2013.pdf">Bildverarbeitung I</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20130711162907/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/09_Bildverarbeitung1-2013.pdf">Bildverarbeitung I</a></td>
 <td style="border-bottom:1px solid black;">Lochkameramodell, HSI-Farbmodell, RGB2HSI, RGB2Graustufen, <a href="http://de.wikipedia.org/wiki/Punktoperator_(Bildverarbeitung)#Histogrammspreizung_und_-stauchung">Histogrammspreizung</a></td>
 </tr>
 
 <tr>
 <td style="border-bottom:1px solid black;">29.05.2013</td>
-<td style="border-bottom:1px solid black;"><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/10_Bildverarbeitung2-2013.pdf">Bildverarbeitung II</a></td>
+<td style="border-bottom:1px solid black;"><a href="https://web.archive.org/web/20130711162911/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/10_Bildverarbeitung2-2013.pdf">Bildverarbeitung II</a></td>
 <td style="border-bottom:1px solid black;">Pixel-Transformation, Bildverarbeitung, Merkmalsextraktion, Form, Struktur, Klassifikation</td>
 </tr>
 
@@ -238,11 +238,10 @@ Offiziell nicht klausurrelevant.
 
 <h2>Material</h2>
 <ul>
-  <li><a href="http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/">Vorlesungswebsite</a></li>
+  <li><a href="https://web.archive.org/web/20130419090748/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/">Vorlesungswebsite</a></li>
   <li><a href="../anki/KogSys.apkg">Mein Anki-Deck</a></li>
   <li><a href="http://www.next-internet.com/hauptstudium/">Klausuren</a></li>
-  <li><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/vorlesungsfolien.php">Folien</a></li>
-  <li><a href="https://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/KogSysSkript.pdf">Skript</a></li>
+  <li><a href="https://web.archive.org/web/20130704082941/http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/save/vorlesungsfolien.php">Folien</a></li>
   <li><a href="https://github.com/elm/KogSys-Zusammenfassung">Zusammenfassung</a></li>
   <li>Videos
     <ul>
@@ -300,7 +299,6 @@ Das Passwort für kogsys darf ich auch im Jahr 2013 nicht verraten.
 
 <h2>Übungsbetrieb</h2>
 <ul>
-<li>Wo sind die Übungsblätter: <a href="http://his.anthropomatik.kit.edu/Teaching/VorlesungKognitiveSysteme/websubmit/student/blattuebersicht.php">Link</a></li>
 <li>Abgabeform: nur handschriftlich</li>
 <li>Abgabe: teilweise online, teilweise offline; wenn offline, müssen die Übungsblätter direkt vor der Übung abgegeben werden oder irgendwann davor im Büro des Übungsleiters in der Kinderklinik. Direkt im Büro scheint ihm aber nicht so lieb zu sein.</li>
 <li>Rücknahme: gar nicht; empfohlen wird, eine Kopie des Originals zu behalten</li>

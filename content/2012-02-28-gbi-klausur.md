@@ -33,7 +33,7 @@ Für die Klausur in den Grundbegriffen der Informatik (GBI) sollte man Folgendes
   <li>Wie lautet das Master-Theorem? &rarr; <a href="http://de.wikipedia.org/wiki/Master-Theorem#Allgemeine_Form">Antwort</a></li>
 </ul>
 
-Wenn die Antwort auf eine dieser Fragen noch unklar ist, sollte man sich das <a href="http://gbi.ira.uka.de/vorlesungen/skript.pdf">Skript</a> nochmals anschauen.
+Wenn die Antwort auf eine dieser Fragen noch unklar ist, sollte man sich das <a href="https://web.archive.org/web/20120105163354/http://gbi.ira.uka.de/vorlesungen/skript.pdf">Skript</a> nochmals anschauen.
 
 Was man auf jeden Fall üben sollte, sind die Aufgaben zu Turingmaschinen. Das kommt sicher dran und man ist sicher zu langsam, wenn man nicht ein paar Aufgaben dazu macht.
 
@@ -97,17 +97,17 @@ Das ist ein Widerspruch zur Annahme, also ist $\mathcal{O}(n!) \nsubseteq \mathc
 </ul>
 
 <h2>Termin</h2>
-Alle wichtigen Informationen stehen auf der <a href="http://gbi.ira.uka.de/pruefungen/klausuren.html">Klausurseite</a>.
+Alle wichtigen Informationen stehen auf der <a href="https://web.archive.org/web/20120222121031/http://gbi.ira.uka.de/pruefungen/klausuren.html">Klausurseite</a>.
 
 * <strong>Datum</strong>: 05.03.2012 um 11:00 Uhr. Anwesend sollte man ab ca. 10:30 - 10:40 Uhr sein.
-* <strong>Ort</strong>: <a href="http://gbi.ira.uka.de/pruefungen/hoersaal_einteilung_gbi_2012.pdf">Liste der Zuweisung</a> - Das sind ganze 729 Matrikelnummern! (Ich schreib im Benz).
+* <strong>Ort</strong>: Die Hörsäle wurden per Liste nach Matrikelnummer zugewiesen - das waren ganze 729 Matrikelnummern! (Ich schrieb im Benz).
 * <strong>Dauer</strong>: 120 min.
 * <strong>Punkte</strong>: 40 - 50, mit der Hälfte hat man auf jeden Fall bestanden.
 * <strong>Nicht vergessen</strong>: Studentenausweis
 * <strong>Nachklausur</strong>: am 18.09.2012. Hinweise sind <a href="http://www.informatik.kit.edu/klausuren.php?kid=388.35">hier</a>.
 
 <h2>Ergebnisse</h2>
-Die <a href="http://gbi.ira.uka.de/pruefungen/aushang.pdf">Ergebnisse</a> sind nun hier verfügbar.
+Die <a href="https://web.archive.org/web/20120324103250/http://gbi.ira.uka.de/pruefungen/aushang.pdf">Ergebnisse</a> sind nun hier verfügbar.
 
 Das ist eine Notenverteilung, die mir ein Kommilitone zugeschickt hat:
 <figure>

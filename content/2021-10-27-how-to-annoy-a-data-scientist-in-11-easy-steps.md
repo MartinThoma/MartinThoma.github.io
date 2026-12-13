@@ -96,4 +96,4 @@ Data analysis can be super fun, but it’s often required to get rid of a ton of
 
 Another action that can help a lot for data analysis is to keep track of core events. Did you have a longer outage? When was that big client on-boarded? When was the marketing campaign run?
 
-Besides that, you might want to get very familiar with Jupyter notebooks, Pandas, and [bamboolib](https://bamboolib.8080labs.com/). Those simplify the cleanup process quite a bit.
+Besides that, you might want to get very familiar with Jupyter notebooks, Pandas, and [bamboolib](https://web.archive.org/web/20211019224024/https://bamboolib.8080labs.com/). Those simplify the cleanup process quite a bit.

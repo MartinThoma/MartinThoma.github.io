@@ -90,7 +90,7 @@ Homöopathie wirkt nicht.
             </tbody>
         </table>
         Würde die Homöopathie wirken, dann könnte man schlicht Wasser trinken.
-        Andersrum gesagt, wenn Homöopathie wirken würde, hätten wir <a href="https://pbs.twimg.com/media/C-aUH2WXsAA3xTh.jpg:large">ein Problem</a>.
+        Andersrum gesagt, wenn Homöopathie wirken würde, hätten wir <a href="https://web.archive.org/web/20190517185853/https://pbs.twimg.com/media/C-aUH2WXsAA3xTh.jpg:large">ein Problem</a>.
     </dd>
     <dt>Studie</dt>
     <dd>
@@ -143,8 +143,7 @@ kontrollieren. Es geht immer um eine "Wirksamkeit über den Placebo-Effekt hinau
 
 ### Ärzte empfehlen es
 
-**Menschlicher Fehler**: Ärzte sind auch nur Menschen und nicht immer gründlich
-(<a href="https://youtu.be/kMGoeL0Dulc?t=80">Video</a>)
+**Menschlicher Fehler**: Ärzte sind auch nur Menschen und nicht immer gründlich.
 
 **Geld**: Ein normaler Arzt bekommt ca. 30 EUR pro Patient und Quartal. Ein
 homöopathisch tätiger Arzt bekommt ca. 160 EUR mehr pro Patient und Quartal.[^2]
@@ -182,7 +181,7 @@ Akademiker nehmen homöopathische Mittel besonders gerne:
 > Bürger mit einem höheren Bildungsabschluss verwenden Homöopathie mit 56
 > Prozent häufiger als alle anderen.
 
-Quelle: <a href="https://www.dzvhae.de/forsa-medizinwende/">Forsa-Befragung: Jeder Zweite glaubt an eine Medizinwende in Deutschland – hin zur Integrativen Medizin</a>, 2019.
+Quelle: <a href="https://web.archive.org/web/20190717081552/https://www.dzvhae.de/forsa-medizinwende/">Forsa-Befragung: Jeder Zweite glaubt an eine Medizinwende in Deutschland – hin zur Integrativen Medizin</a>, 2019.
 
 Akademiker verdienen besser. Krankenkassen wollen Akademiker haben. Also bieten
 sie es als Extra-Leistung.
@@ -237,7 +236,7 @@ genauer gesagt, nur im selben Rahmen bezahlen, in dem Placebos bezahlt werden.
 Bodensee-Vergleich:
 
 * 20 Wassertropfen sind ca. 1 Milliliter, also hat ein Tropfen ca. 0,00005 Liter (<a href="https://de.wikipedia.org/wiki/Tropfen">Wikipedia</a>)
-* Der Bodensee hat ca. 50 Milliarden Kubikmeter Wasser (<a href="https://www.wasserspender-miete.de/tipp/16/04/haetten-sie-es-gewusst-wasser-in-zahlen-und-fakten">wasserspender-miete.de</a>)
+* Der Bodensee hat ca. 50 Milliarden Kubikmeter Wasser (<a href="https://web.archive.org/web/20190824173503/https://www.wasserspender-miete.de/tipp/16/04/haetten-sie-es-gewusst-wasser-in-zahlen-und-fakten">wasserspender-miete.de</a>)
 * 1 Tropfen im Bodensee ist also $0.00005 : (50 \cdot 10^9 \cdot 10^3)$ oder
   $0.00001 : (10 \cdot 10^9 \cdot 10^3)$ oder $1 : 10^{18}$.
 
@@ -276,4 +275,4 @@ Sonnen-Vergleich:
 [^3]: ZDF Magazin Royale: [Homöopathie wirkt\*](https://youtu.be/pU3sAYRl4-k?t=890) via YouTube, 13.06.2019 (Aussage von Wolfgang Wodarg, Arzt und 1994–2009 SPD-Bundestagsabgeordneter).
 [^4]: [Arzneimittelzulassung](https://www.bfarm.de/DE/Aktuelles/Themendossiers/Homoeopathische-Arzneimittel/_node.html) via BfArM.
 [^5]: Beth Mole: [Homeopathic co. expands recall as FDA warns of “life-threatening” infections](https://arstechnica.com/science/2018/08/homeopathic-co-expands-recall-as-fda-warns-of-life-threatening-infections/) via Ars Technica, 29.08.2018.
-[^6]: Olivia Solon: [Homeopathic remedies recalled for containing real medicine](https://www.wired.co.uk/article/homeopathy-contains-medicine) via Wired UK, 2014.
+[^6]: Olivia Solon: [Homeopathic remedies recalled for containing real medicine](https://web.archive.org/web/20190717214431/https://www.wired.co.uk/article/homeopathy-contains-medicine) via Wired UK, 2014.

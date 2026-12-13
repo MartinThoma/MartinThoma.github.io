@@ -228,7 +228,7 @@ I asked the author to remove the package from PyPI (see [issue #13](https://gith
 
 ### pyEMMA
 
-I've found the [documentation](http://www.pythonhosted.org/pyEMMA/) and the
+I've found the [documentation](http://www.emma-project.org/) and the
 [project on PyPI](https://pypi.python.org/pypi/pyEMMA). The source is
 on [github.com/markovmodel/PyEMMA](https://github.com/markovmodel/PyEMMA).
 

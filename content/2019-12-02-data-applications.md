@@ -58,8 +58,7 @@ want a [Data Warehouse](https://en.wikipedia.org/wiki/Data_warehouse) (DWH). A
 central place where the data lives. It is likely not completely recent, but
 should not be too old either. One Data Warehousing solution as a service
 is [<span class="label label-primary">Snowflake</span>](https://en.wikipedia.org/wiki/Snowflake_Inc.).
-[<span class="label label-primary">Amazon Redshift</span>](https://en.wikipedia.org/wiki/Amazon_Redshift) is another one
-([promo video](https://www.youtube.com/watch?v=_qKm6o1zK3U)).
+[<span class="label label-primary">Amazon Redshift</span>](https://en.wikipedia.org/wiki/Amazon_Redshift) is another one.
 You can execute SQL queries in those warehouses. So you can already make use of
 that data to answer simple questions.
 
@@ -72,7 +71,7 @@ as one needs to download the data from the warehouse. Then
 [<span class="label label-primary">Tableau</span>](https://en.wikipedia.org/wiki/Tableau_Software)
 ([promo&nbsp;video](https://www.youtube.com/watch?v=VUVqj7YsWmU)) and
 [<span class="label label-primary">QlikView</span>](https://en.wikipedia.org/wiki/Qlik)
-([promo&nbsp;video](https://www.youtube.com/watch?v=sqILcEwlHSI)) come into
+come into
 play. The buzzwords here are <span class="label label-danger">data driven</span> and <span class="label label-danger">self-service BI</span>. People using
 this software are often called <span class="label label-info">Business
 Analysts</span> and work in a <i>BI department</i>. They usually create
@@ -187,6 +186,6 @@ Stuff I would like to share / look into for enhancing this article:
 * [Why Not Airflow?](https://medium.com/the-prefect-blog/why-not-airflow-4cfa423299c4)
 * [How to deploy a Docker app to Amazon ECS using AWS Fargate](https://medium.com/containers-on-aws/deploy-the-voting-app-to-aws-ecs-with-fargate-cb75f226408f), 2018.
 * [Deploying on AWS Fargate using Cloudformation](https://medium.com/@anupam.ncsu/deploying-on-aws-fargate-using-cloudformation-3bf33cefbf18), 2018.
-* Jen Underwood: [Why You Need a Data Catalog and How to Select One](https://www.jenunderwood.com/2017/08/30/need-data-catalog-select-one/)
+* Jen Underwood: [Why You Need a Data Catalog and How to Select One](https://web.archive.org/web/20191212220715/https://www.jenunderwood.com/2017/08/30/need-data-catalog-select-one/)
 * Nick Schrock: [Introducing Dagster](https://medium.com/dagster-io/introducing-dagster-dbd28442b2b7), 2019.
 * GitHub Issue: [Dagster vs. Rest](https://github.com/dagster-io/dagster/issues/1593), 2019.

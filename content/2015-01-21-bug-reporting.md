@@ -85,7 +85,7 @@ the bug. It links to [www.mate-desktop.org](http://www.mate-desktop.org/).
 ### Report bug
 When I search for 'bug' on [www.mate-desktop.org](http://www.mate-desktop.org/)
 I get to
-[Reporting Bugs](http://www.mate-desktop.org/tr/blog/2012-01-18-reporting-bugs/).
+[Reporting Bugs](https://web.archive.org/web/20160101185142/http://mate-desktop.org/tr/blog/2012-01-18-reporting-bugs/).
 That seems to be a blog article which explains they are moving to GitHub with a
 link to [github.com/mate-desktop](https://github.com/mate-desktop). There are
 many repositories, so I have to search. Hrmpf. Then I get:

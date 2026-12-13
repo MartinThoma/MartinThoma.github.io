@@ -9,7 +9,7 @@ category: German posts
 tags: Klausur, Reinforcement Learning, Clustering, University, Machine Learning, AI, KIT, Dynamic Programming
 featured_image: logos/klausur.png
 ---
-<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Machine Learning 1&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="http://www.fzi.de/wir-ueber-uns/organisation/mitarbeiter/address/39/?no_cache=1">Herrn Prof. Dr. Zöllner</a> im Wintersemester 2014/2015 gehört.<br/>Es gibt auch einen Artikel über <a href="../machine-learning-2-course/">Machine Learning 2</a>.</div>
+<div class="info">Dieser Artikel beschäftigt sich mit der Vorlesung &bdquo;Machine Learning 1&ldquo; am KIT. Er dient als Prüfungsvorbereitung. Ich habe die Vorlesungen bei <a href="https://web.archive.org/web/20151114233444/http://www.fzi.de/wir-ueber-uns/organisation/mitarbeiter/address/39/?no_cache=1">Herrn Prof. Dr. Zöllner</a> im Wintersemester 2014/2015 gehört.<br/>Es gibt auch einen Artikel über <a href="../machine-learning-2-course/">Machine Learning 2</a>.</div>
 
 ## Folien
 
@@ -376,12 +376,11 @@ Siehe auch:
 * [Probabilistische Planung](../probabilistische-planung/)
 * [Neuronale Netze](../neuronale-netze-vorlesung/#v09-reinforcement-learning)
 * [Machine Learning 2](../machine-learning-2-course/#reinforcement-learning)
-* [Cat vs. Mouse code](https://github.com/MartinThoma/cat-vs-mouse)
 * Berkeley
-    * CS188 Intro to AI: [Project 3: Reinforcement Learning](http://ai.berkeley.edu/reinforcement.html)
+    * CS188 Intro to AI: [Project 3: Reinforcement Learning](https://web.archive.org/web/20150507214802/http://ai.berkeley.edu/reinforcement.html)
     * Dan Klein, Pieter Abbeel: [Lecture 10: Reinforcement Learning](https://www.youtube.com/watch?v=w33Lplx49_A) on YouTube. University of California, Berkeley. This explains TD-learning.
 * [What is the Q function and what is the V function in reinforcement learning?](http://datascience.stackexchange.com/q/9832/8820)
-* [Demystifying Deep Reinforcement Learning](http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
+* [Demystifying Deep Reinforcement Learning](https://web.archive.org/web/20151227023823/http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
 
 <dl>
   <dt><a href="https://de.wikipedia.org/wiki/Markow-Entscheidungsproblem"><dfn>Markovsches Entscheidungsproblem</dfn></a> (<dfn>Markov Decision Process</dfn>, <dfn id="mdp">MDP</dfn>)</dt>
@@ -445,13 +444,6 @@ Algorithmen:
 
         $$\hat{V}^*(s_t) \leftarrow r_t + \gamma E(\hat{V}^*(s_{t+1}))$$ -->
 
-        It is explained in
-
-        <ul>
-            <li>Sebastian Thrun: <a href="https://www.youtube.com/watch?v=oefOCk3koZo">Unit 9 17 Value Iteration 1</a> on YouTube.</li>
-            <li>Sebastian Thrun: <a href="https://www.youtube.com/watch?v=8-pzJXUiXrM">Unit 9 17 Value Iteration 2</a> on YouTube.</li>
-            <li>Sebastian Thrun: <a href="https://www.youtube.com/watch?v=glHKJ359Cnc">Unit 9 17 Value Iteration 3</a> on YouTube.</li>
-        </ul>
     </dd>
     <dt><dfn>Simple Temporal Difference Learning</dfn></dt>
     <dd>Simple Temporal Difference Learning is just like
@@ -484,7 +476,7 @@ oder <i>prediction</i> genannt.
 #### Siehe auch
 
 * [Optimalitätsprinzip von Bellman](https://de.wikipedia.org/wiki/Optimalit%C3%A4tsprinzip_von_Bellman)
-* Guest Post (Part I): [Demystifying Deep Reinforcement Learning](http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
+* Guest Post (Part I): [Demystifying Deep Reinforcement Learning](https://web.archive.org/web/20151227023823/http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
 
 
 ### Lerntheorie
@@ -728,7 +720,7 @@ Slide name: `MLI_05_Neuronale_Netze_slides1.pdf`
         <br/>
         Laut einem Prüfungsprotokoll lernt DDA nach Vapnik korrekt.<br/>
         <br/>
-        Siehe auch: <a href="http://www.ra.cs.uni-tuebingen.de/SNNS/UserManual/node193.html">The Dynamic Decay Adjustment Algorithm</a></dd>
+        Siehe auch: <a href="https://web.archive.org/web/20151114004333/http://www.ra.cs.uni-tuebingen.de/SNNS/UserManual/node193.html">The Dynamic Decay Adjustment Algorithm</a></dd>
 </dl>
 
 #### Siehe auch
@@ -1087,7 +1079,6 @@ Siehe auch:
 * Coursera: [Probabilistic Graphical Models](https://www.coursera.org/course/pgm)
 * Pedro Domingos: [Unifying Logical and Statistical AI](https://www.youtube.com/watch?v=bW5DzNZgGxY), September 2009.
 * Software: [Alchemy](https://alchemy.cs.washington.edu/)
-* YouTube: [11 4 M4 Markov Logic Formalism 11 39](https://www.youtube.com/watch?v=BLAoNJvQZQ4)
 
 
 ### Evolutionäre Algorithmen
@@ -1589,9 +1580,9 @@ Folgende Vorlesungen sind ähnlich:
 
 Folgende Vorlesungen habe ich nicht gehört, könnten aber interessant sein:
 
-* Böhm: [Big Data Analytics](https://dbis.ipd.kit.edu/english/2422.php)
-* Böhm: [Analysetechniken großer Datenbestände 2](http://dbis.ipd.kit.edu/2391.php)
-* Böhm: [Praktikum: Analysetechniken großer Datenbestände](http://dbis.ipd.kit.edu/2393.php)
+* Böhm: [Big Data Analytics](https://web.archive.org/web/20190916025145/https://dbis.ipd.kit.edu/english/2422.php)
+* Böhm: [Analysetechniken großer Datenbestände 2](https://web.archive.org/web/20160420131003/http://dbis.ipd.kit.edu/2391.php)
+* Böhm: [Praktikum: Analysetechniken großer Datenbestände](https://web.archive.org/web/20190916023630/http://dbis.ipd.kit.edu/2393.php)
 
 
 Noch kann ich folgende Veranstaltungen nicht einschätzen und würde mich über

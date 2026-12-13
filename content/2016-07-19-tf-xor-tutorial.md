@@ -124,7 +124,7 @@ export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
 export CUDA_HOME=/usr/local/cuda
 ```
 
-I currently (19.07.2016) use Tensorflow rc0.7 ([installation instructions](https://www.tensorflow.org/versions/r0.7/get_started/os_setup.html)) with CUDA 7.5 ([installation instructions](http://askubuntu.com/a/799185/10425)). I had a couple
+I currently (19.07.2016) use Tensorflow rc0.7 ([installation instructions](https://web.archive.org/web/20161126083504/https://www.tensorflow.org/versions/r0.7/get_started/os_setup.html)) with CUDA 7.5 ([installation instructions](http://askubuntu.com/a/799185/10425)). I had a couple
 of problems with other versions (e.g. [#3342](https://github.com/tensorflow/tensorflow/issues/3342), [#2810](https://github.com/tensorflow/tensorflow/issues/2810), [#2034](https://github.com/tensorflow/tensorflow/issues/2034)), but that might only have been bad luck. Who knows.
 
 

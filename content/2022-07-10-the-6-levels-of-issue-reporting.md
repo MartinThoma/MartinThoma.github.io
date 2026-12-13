@@ -29,7 +29,7 @@ Reproducibility is a key ingredient for fixing a bug. As a developer, I first tr
 
 <figure>
     <a href="../images/2022/07/the-6-levels-of-issue-reporting-3.jpg"><img src="../images/2022/07/the-6-levels-of-issue-reporting-3.jpg" alt="Tree swing cartoon: what the customer wanted (a three-board swing), what the customer needed (a tire swing), what was in the budget, what the engineers developed, and how sales described it (an armchair swing)" width="800" height="298"></a>
-    <figcaption>Image derived from <a href="http://www.projectcartoon.com/cartoon/1111">projectcartoon</a></figcaption>
+    <figcaption>Image derived from <a href="https://web.archive.org/web/20191214055440/http://www.projectcartoon.com/cartoon/1111">projectcartoon</a></figcaption>
 </figure>
 
 It’s not always clear what the expected behavior is. Try to describe it with other words. Explain a little bit of the context.

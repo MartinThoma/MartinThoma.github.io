@@ -70,4 +70,4 @@ According to [^1], it costs about 10&thinsp;000&nbsp;EUR to 25&thinsp;000&nbsp;E
 
 ## Footnotes
 
-[^1]: Tim Aschermann: [Abrisskosten für Häuser: Damit müssen Sie rechnen](https://praxistipps.focus.de/abrisskosten-fuer-ein-haus-damit-muessen-sie-rechnen_102232) in Focus, 2019.
+[^1]: Tim Aschermann: [Abrisskosten für Häuser: Damit müssen Sie rechnen](https://web.archive.org/web/20200809174552/https://praxistipps.focus.de/abrisskosten-fuer-ein-haus-damit-muessen-sie-rechnen_102232) in Focus, 2019.

@@ -75,7 +75,7 @@ Now, how does this prevent you from making mistakes?
 The image search with “architecture fail” gives you some ideas
 ([1](https://www.pinterest.de/pin/550213279445067754/),
 [2](https://www.pinterest.de/pin/AU1UDUS-wlPeLaIwDqQdtpWHVSMzk3Tw3_aYUHhiJfHMC4uxjB-MZs4/),
-[3](https://www.demilked.com/funny-architectural-nightmares/)):
+[3](https://web.archive.org/web/20201201184103/https://www.demilked.com/funny-architectural-nightmares/)):
 
 <iframe src="https://medium.com/media/0dc33aabfe51cbcd601aa6d10c988c29" frameborder=0></iframe>
 

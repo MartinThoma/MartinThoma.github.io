@@ -34,7 +34,7 @@ Gesucht ist die Länge des neongrün hervorgehobenen Kreisbogens x.
 Bei optimalen, also unrealistischen, Bedingungen könnte man die Spitze des Burdsch Chalifa noch in 102,8 km entfernung sehen. Dies entspricht übrigens auch dem Punkt auf der Erdoberfläche, der vom Burdsch Chalifa am weitesten entfernt und zu sehen ist.
 Auch wenn nur die Luftlinie gemessen wird, sind es 102,8 km, da der Erdradius bedeutend größer als der Burdsch Chalifa ist.
 
-Laut <a href="http://www.bild.de/lifestyle/bams/burj-chalifa/burj-chalifa-bei-dieser-story-wurde-uns-schwindelig-828-meter-11056462.bild.html">Bildzeitung</a> kann man die Spitze des Burdsch Chalifa noch in 95 km sehen.
+Laut Bildzeitung kann man die Spitze des Burdsch Chalifa noch in 95 km sehen.
 
 <h2>Erweiterung der Aufgabenstellung</h2>
 Das Dorf Mileiha liegt direkt östlich vom Burdsch Chalifa (25&deg; 11' 50'' N, 55&deg; 16' 27'' O).

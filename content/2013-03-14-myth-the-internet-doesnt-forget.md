@@ -86,7 +86,7 @@ Let's see the stats:
     </tr>
     <tr>
       <td>Cheney's Got A Gun</td>
-      <td><a href="https://www.youtube.com/watch?v=7fcYKVj23FU">Available</a>!</td>
+      <td>Available in 2013, gone by now.</td>
     </tr>
     <tr>
       <td>My Favorite Things</td>

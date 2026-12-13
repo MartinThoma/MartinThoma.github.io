@@ -68,13 +68,13 @@ playlist.
             <td>Machine Learning: There are a couple of other interesting examples</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=Q2g9d29UIzk">Solving Pokemon Blue With a Single, Huge Regular Expression</a></td>
+            <td>Solving Pokemon Blue With a Single, Huge Regular Expression</td>
             <td>13:39</td>
             <td>30.06.2018</td>
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=iaJYj0l4LTY">The React Productivity Revolution</a></td>
+            <td>The React Productivity Revolution</td>
             <td>25:41</td>
             <td>10.07.2018</td>
             <td></td>
@@ -203,7 +203,7 @@ playlist.
             <td>Data Engineering</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=mDlZxH4h-y8">QR Factorization and Alternating Least Squares</a></td>
+            <td>QR Factorization and Alternating Least Squares</td>
             <td>28:54</td>
             <td>12.12.2018</td>
             <td>Recommender Systems</td>
@@ -373,7 +373,7 @@ playlist.
             <td></td>
         </tr>
         <tr>
-            <td>Einfach genial: <a href="https://www.youtube.com/watch?v=s_PJR4ITqfY">Carbon-Beton: Die Zukunft des Bauens</a></td>
+            <td>Einfach genial: Carbon-Beton: Die Zukunft des Bauens</td>
             <td>4:34</td>
             <td>15.11.2016</td>
             <td></td>
@@ -385,7 +385,7 @@ playlist.
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=96R9FnC_r2c">DIY - AMAZING IDEAS WITH CEMENT</a></td>
+            <td>DIY - AMAZING IDEAS WITH CEMENT</td>
             <td>10:03</td>
             <td>03.04.2019</td>
             <td></td>
@@ -407,7 +407,7 @@ playlist.
     </thead>
     <tbody>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=CAU96MF_Q6c">Die Häuser der Zukunft: Nachhaltiges Bauen mit Modulen</a></td>
+            <td>Die Häuser der Zukunft: Nachhaltiges Bauen mit Modulen</td>
             <td>14:28</td>
             <td>21.05.2016</td>
             <td></td>
@@ -479,7 +479,7 @@ playlist.
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=CwsDKy6xsAQ">Dig to build Most Awesome Underground House and Underground Swimming Pool</a></td>
+            <td>Dig to build Most Awesome Underground House and Underground Swimming Pool</td>
             <td>21:10</td>
             <td>16.03.2019</td>
             <td></td>
@@ -497,7 +497,7 @@ playlist.
             <td>Glaswolle, Styropor und OTT Haus Holzfaserdämmung</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=aqfFzBKCOqk">Aus der Tüftlergarage: Kraftwerk fürs Eigenheim</a></td>
+            <td>Aus der Tüftlergarage: Kraftwerk fürs Eigenheim</td>
             <td>3:58</td>
             <td>31.10.2017</td>
             <td><a href="https://de.wikipedia.org/wiki/Blockheizkraftwerk">Blockheizkraftwerk</a> (BHKW): Wärme + Stromgewinnung; Sektorenkopplung</td>
@@ -515,7 +515,7 @@ playlist.
             <td>Energy: Battery for house</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=VtKibTvBVYE">Aus Popcorn Möbel und mehr herstellen</a></td>
+            <td>Aus Popcorn Möbel und mehr herstellen</td>
             <td>10:47</td>
             <td>22.01.2019</td>
             <td>Insulation: Popcorn can be used instead of Styropor</td>
@@ -561,13 +561,13 @@ playlist.
             <td></td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=Nl4U1-R3FWk">Ausgetrickst bei Miete, Einkommen und Rente</a></td>
+            <td>Ausgetrickst bei Miete, Einkommen und Rente</td>
             <td>43:14</td>
             <td>12.11.2018</td>
             <td>Dokumentation</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=IsC0V5CmmNQ">Die unheimliche Macht der Berater</a></td>
+            <td>Die unheimliche Macht der Berater</td>
             <td>43:42</td>
             <td>26.02.2019</td>
             <td>Steuern</td>
@@ -593,7 +593,7 @@ playlist.
     </thead>
     <tbody>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=VtKibTvBVYE">Popcorn as Packaging instead of Styropor</a></td>
+            <td>Popcorn as Packaging instead of Styropor</td>
             <td>10:47</td>
         </tr>
     </tbody>
@@ -613,13 +613,13 @@ playlist.
     </thead>
     <tbody>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=gsT-ds0fJP0">Leckere Vielfalt im Weckglas: Lebensmittel haltbar machen</a></td>
+            <td>Leckere Vielfalt im Weckglas: Lebensmittel haltbar machen</td>
             <td>28:24</td>
             <td>18.09.2019</td>
             <td><a href="https://de.wikipedia.org/wiki/Konservierung">Konservieren</a>: <a href="https://de.wikipedia.org/wiki/Einwecken">Einkochen</a>, <a href="https://de.wikipedia.org/wiki/Kandieren">Kandieren</a>, Einlegen in Essig</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=_ALLmsrPVRs">"Erdmieten" selbstgemacht: Gemüse für den Winter</a></td>
+            <td>"Erdmieten" selbstgemacht: Gemüse für den Winter</td>
             <td>10:15</td>
             <td>03.12.2017</td>
             <td><a href="https://de.wikipedia.org/wiki/Vorratsgrube">Vorratsgrube</a>: Abfalleimer mit zwei Metall-Verschlüssen</td>
@@ -652,7 +652,7 @@ playlist.
             <td>29:20</td>
         </tr>
         <tr>
-            <td><a href="https://www.youtube.com/watch?v=Bey4XXJAqS8">4K Demo Movie from Sony</a></td>
+            <td>4K Demo Movie from Sony</td>
             <td>29:36</td>
         </tr>
     </tbody>

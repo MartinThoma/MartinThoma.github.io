@@ -17,7 +17,7 @@ pages from that. The generation process is independent of user
 requests.
 
 [Jekyll](http://jekyllrb.com/) is a static blog generator, just like
-[Pelican](https://blog.getpelican.com/), [Hyde](http://ringce.com/hyde),
+[Pelican](https://blog.getpelican.com/), [Hyde](https://web.archive.org/web/20131207182525/http://ringce.com/hyde),
 [nanoc](http://nanoc.ws/) and [Octopress](http://octopress.org/).
 
 I've spent about 40-80 hours to migrate from WordPress to Jekyll.
@@ -249,7 +249,7 @@ at the moment to 2MB. I'm pretty sure my readers don't want to wait
 until 2MB are downloaded. So this one does only work for smaller
 websites.
 
-[Christan Fei's solution](http://christian-fei.com/simple-jekyll-search-jquery-plugin/)
+[Christan Fei's solution](https://web.archive.org/web/20131130011030/http://christian-fei.com/simple-jekyll-search-jquery-plugin/)
 does only search in the title and category.
 
 ## Templates
@@ -295,19 +295,16 @@ ${5:}
   * [PageSpeed](http://developers.google.com/speed/pagespeed/insights/?url=martin-thoma.com) 72 on mobile and 85 on desktop
 * Accessibility:
   * [wave.webaim.org](http://wave.webaim.org/report#/http%3A%2F%2Fmartin-thoma.com%2F)
-  * [Functional Accessibility Evaluator](http://fae.cita.uiuc.edu/report/14396f38bc6546f6/)
 * More:
   * [Mobile readiness](http://ready.mobi/launch.jsp?locale=en_EN#fragment-1)
-  * [Load test](http://loadimpact.com/)
+  * [Load test](https://web.archive.org/web/20131209214642/http://loadimpact.com/)
   * [Alexa](http://www.alexa.com/siteinfo/martin-thoma.com)
   * [Google Structured Data Testing
     Tool](http://www.google.com/webmasters/tools/richsnippets): Test if google
     can extract the author from your blog posts
   * [Twitter card
     validator](https://dev.twitter.com/docs/cards/validation/validator) (more
-    about [Twitter cards](https://dev.twitter.com/cards))
-  * [Nibbler](http://nibbler.silktide.com/reports/martin-thoma.com): This one
-    tests quite a lot.
+    about [Twitter cards](https://web.archive.org/web/20131109162401/https://dev.twitter.com/cards))
 
 I've also used LinkChecker to check if all new links are valid. I've found
 quite a lot of old links and replaced them with new links.
@@ -315,5 +312,5 @@ quite a lot of old links and replaced them with new links.
 ## Resources
 
 * <a href="https://help.github.com/articles/setting-up-a-custom-domain-with-pages#setting-the-domain-in-your-repo">Setting up a custom domain with Pages</a>
-* <a href="https://alybadawy.com/developing/2013/08/02/search-a-jekyll-generated-website/">Search a Jekyll-generated website</a>
+* <a href="https://web.archive.org/web/20130817055629/http://alybadawy.com/developing/2013/08/02/search-a-jekyll-generated-website/">Search a Jekyll-generated website</a>
 * <a href="http://philipm.at/2011/jekyll_vs_hyde.html">Jekyll vs. Hyde - A Comparison Of Two Static Site Generators</a>

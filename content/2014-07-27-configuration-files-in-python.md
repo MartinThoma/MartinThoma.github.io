@@ -395,7 +395,7 @@ want to use.
 
 * [JSON Online Parser](http://json.parser.online.fr/)
 * [What is the difference between YAML and JSON? When to prefer one over the other?](http://stackoverflow.com/q/1726802/562769)
-* [Why do so many projects use XML for configuration files?](http://stackoverflow.com/q/791761/562769)
+* [Why do so many projects use XML for configuration files?](https://web.archive.org/web/20100525121218/http://stackoverflow.com/questions/791761/xml-for-configuration-files-why)
 * [YAML Lint](http://yamllint.com/)
 * [TOML](https://en.wikipedia.org/wiki/TOML): Very similar to INI files.
 

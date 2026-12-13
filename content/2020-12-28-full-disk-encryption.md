@@ -147,7 +147,7 @@ You can use `cryptsetup` and `cryptmount` to manage dm-crypt.
 You can use GRUB's cryptodisk feature to secure your boot path.
 
 Detailed instructions can be found here:
-[Full_Disk_Encryption_Howto_2019](https://help.ubuntu.com/community/Full_Disk_Encryption_Howto_2019)
+[Full_Disk_Encryption_Howto_2019](https://web.archive.org/web/20201129013057/https://help.ubuntu.com/community/Full_Disk_Encryption_Howto_2019)
 
 ### Mac: FileVault 2
 

@@ -51,7 +51,7 @@ There is software that can automatically convert files to PDF/A, but it is not p
 
 People with disabilities also want to read PDF files. To help assistive tools like screen readers, semantics need to be added. The PDF/UA (universal accessibility) standard is similar to the [Web Content Accessibility Guidelines](https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines). For example, images need to have alternative text which describes their content. PDF tags should group the content of the PDF file into semantic sections.
 
-If you want to know more, I recommend reading [A Technical Introduction to PDF/UA](https://www.pdflib.com/fileadmin/pdflib/pdf/whitepaper/Whitepaper-Technical-Introduction-to-PDFUA.pdf).
+If you want to know more, I recommend reading [A Technical Introduction to PDF/UA](https://web.archive.org/web/20210719141136/https://www.pdflib.com/fileadmin/pdflib/pdf/whitepaper/Whitepaper-Technical-Introduction-to-PDFUA.pdf).
 
 ## Printing: PDF/X
 

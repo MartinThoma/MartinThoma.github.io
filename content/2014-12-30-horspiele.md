@@ -20,12 +20,11 @@ ja mal wieder machen.
 Auf der Suche nach (kostenlosen) Hörspielen habe ich Folgendes gefunden:
 
 <ul>
-  <li><a href="http://neuvertonung.de/">Neuvertonung.de</a>: Eine kleine Gruppe hat „Die drei ???“ neu vertont. Eine Liste der Folgen gibt's <a href="http://fragezeichen.neuvertonung.de/folgen.php?Details=on">hier</a>.</li>
+  <li><a href="https://web.archive.org/web/20150105034013/http://www.neuvertonung.de/">Neuvertonung.de</a>: Eine kleine Gruppe hat „Die drei ???“ neu vertont. Eine Liste der Folgen gibt's <a href="http://fragezeichen.neuvertonung.de/folgen.php?Details=on">hier</a>.</li>
   <li>YouTube
     <ul>
         <li><a href="https://www.youtube.com/watch?v=3JrW71xO58g&index=13&list=WL">Der Hexenmeister - Atmosphärisches Hörbuch / Hörspiel</a></li>
         <li><a href="https://www.youtube.com/watch?v=5EJ3y13qOV8&index=17&list=WL">Die Barash-Tyr Chroniken</a></li>
-        <li><a href="https://www.youtube.com/watch?v=B0gdM_gYBNo&list=WL&index=25">Meuterei auf der Bounty</a></li>
     </ul>
   </li>
 </ul>

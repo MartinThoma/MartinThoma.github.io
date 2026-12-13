@@ -193,4 +193,4 @@ $$U_1 \cap U_2 = \left [ \left \{ \begin{pmatrix} -65 \\ 181 \\ 0 \\ 283 \end{pm
 Das ist derselbe Raum wie beim Zassenhaus-Algorithmus, nur mit einer anderen Basis: Der zweite Vektor kommt dort direkt vor, und $\begin{pmatrix} -65 \\ 181 \\ 0 \\ 283 \end{pmatrix} = -\frac{13}{19} \begin{pmatrix} 95 \\ 0 \\ 181 \\ 18 \end{pmatrix} + \frac{181}{19} \begin{pmatrix} 0 \\ 19 \\ 13 \\ 31 \end{pmatrix}$.
 
 <h2>Siehe auch</h2>
-<a href="http://werkzeuge.wieschoo.com/zassenalgo.php">Interaktiver Zassenhaus-Algorithmus</a>
+<a href="https://web.archive.org/web/20110830161402/http://werkzeuge.wieschoo.com/zassenalgo.php">Interaktiver Zassenhaus-Algorithmus</a>

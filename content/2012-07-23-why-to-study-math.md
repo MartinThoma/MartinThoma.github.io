@@ -14,11 +14,10 @@ featured_image: 2012/07/math-symbol-thumb.png
 
 ## Math is beautiful
 
-See also:
-<ul>
-  <li><a href="//www.youtube.com/watch?v=I1UzGC15sBI&feature=youtu.be&t=3m18s">Different sizes of infinity</a></li>
-  <li><a href="http://youtu.be/ud-GOdM255c">Beauty in Maths: math animation no.7</a> - 5D Visualization of three equations</li>
-</ul>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sOLCccXYU1A?si=PQTrFMo1cVg-kIyw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rHLEWRxRGiM?si=Ax1qw9B1tvja_suy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 <h2>Math is important</h2>
 If you are interested in natural science, you will definitely need math. Here are a few examples where math is directly needed:

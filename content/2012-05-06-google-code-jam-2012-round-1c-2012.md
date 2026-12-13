@@ -9,22 +9,22 @@ category: Code
 tags: Programming, Python, Google, Google Code Jam, Competition
 featured_image: 2012/04/code-jam-logo.png
 ---
-4230 tried the first problem, but only 3189 people are listed in the <a href="http://code.google.com/codejam/contest/1781488/scoreboard?c=1781488">scoreboard</a>.
+4230 tried the first problem, but only 3189 people are listed in the <a href="https://web.archive.org/web/20120509015502/http://code.google.com/codejam/contest/1781488/scoreboard?c=1781488">scoreboard</a>.
 
 <ul>
-  <li>Problem 1 (<a href="http://code.google.com/codejam/contest/1781488/dashboard#s=p0">Diamond Inheritance</a>):
+  <li>Problem 1 (<a href="https://web.archive.org/web/20120509015502/http://code.google.com/codejam/contest/1781488/dashboard#s=p0">Diamond Inheritance</a>):
   <ul>
      <li>Small Set: 3077/4230 users (73%)</li>
      <li>Large Set: 2387/3044 users (78%)</li>
   </ul>
   </li>
-  <li>Problem 2 (<a href="http://code.google.com/codejam/contest/1781488/dashboard#s=p1">Out of Gas</a>):
+  <li>Problem 2 (<a href="https://web.archive.org/web/20120509015502/http://code.google.com/codejam/contest/1781488/dashboard#s=p1">Out of Gas</a>):
   <ul>
      <li>Small Set: 471/766 users (61%)</li>
      <li>Large Set: 73/253 users (29%)</li>
   </ul>
   </li>
-  <li>Problem 3 (<a href="http://code.google.com/codejam/contest/1781488/dashboard#s=p2">Box Factory</a>):
+  <li>Problem 3 (<a href="https://web.archive.org/web/20120509015502/http://code.google.com/codejam/contest/1781488/dashboard#s=p2">Box Factory</a>):
   <ul>
      <li>Small Set: 1071/1810 users (59%)</li>
      <li>Large Set: 308/788 users (39%)</li>

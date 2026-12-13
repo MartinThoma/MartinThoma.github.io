@@ -191,7 +191,7 @@ Ich habe folgendes belegt:
   </tr>
 </table>
 
-SEHR viele weitere Kurse sind im <a href="http://www.informatik.kit.edu/1956.php">Modulhandbuch</a> zu finden.
+SEHR viele weitere Kurse sind im <a href="https://web.archive.org/web/20130922152706/http://www.informatik.kit.edu/1956.php">Modulhandbuch</a> zu finden.
 
 Hier ist übrigens mal ein Abhängigkeitsgraph zum KIT-Bachelor-Informatik:
 
@@ -264,7 +264,7 @@ Der Campus ist zusammenhängend. Das, was als &bdquo;Campus Nord&ldquo; bezeichn
    <li><strong>Frage</strong>: Was ist charakteristisch für die Informatik am KIT?
        <strong>Antwort</strong>: Das KIT hat eine große Informatik-Fakultät. Wenn man hier Informatik zu studieren beginnt, kann man sich in alle (oder zumindest viele) Richtungen weiterentwickeln. Außerdem ist das Informatik-Studium am KIT sehr Mathematik-lastig.</li>
    <li><strong>Frage</strong>: Ich würde gerne XYZ lernen, aber das steht nicht im Modulhandbuch. Kann ich das trotzdem am KIT lernen?
-       <strong>Antwort</strong>: Es gibt einen E-Mail-Verteiler für Studenten. Dort kann man einfach mal fragen, ob andere auch Interesse daran haben. Außerdem gibt es <a href="http://www.kit.edu/studieren/studentische_einrichtungen.php">Hochschulgruppen</a>. Bei über 3000 Studenten wird sich schon jemand finden, der auch XYZ machen will / es kann.</li>
+       <strong>Antwort</strong>: Es gibt einen E-Mail-Verteiler für Studenten. Dort kann man einfach mal fragen, ob andere auch Interesse daran haben. Außerdem gibt es <a href="https://web.archive.org/web/20130906202701/http://www.kit.edu/studieren/studentische_einrichtungen.php">Hochschulgruppen</a>. Bei über 3000 Studenten wird sich schon jemand finden, der auch XYZ machen will / es kann.</li>
 </ul>
 
 <h2>Karlsruhe</h2>
@@ -272,11 +272,10 @@ Am KIT werden immer wieder interessante Vorträge gehalten, z.B.
 
 <ul>
   <li>Google Tech Talk: JavaScript and V8 - A functional-ish language and implementation in the mainstream</li>
-  <li><a href="http://www.talkit.eu/talkit/index.php/thema-269.html">TalKIT</a></li>
-  <li><a href="https://www.uni-karlsruhe.de/cos/EventList.php?cal_id=47&language=de&sort=time_asc&from_day=1&from_month=1&from_year=1990">Weitere</a></li>
+  <li><a href="https://web.archive.org/web/20131211103150/http://www.talkit.eu/talkit/index.php/thema-269.html">TalKIT</a></li>
 </ul>
 
-Es gibt den <a href="http://www.scienceslam-karlsruhe.de/index/science_Slam_karlsruhe/science_Slam_karlsruhe.html">Science Slam Karlsruhe</a>, <a href="http://www.physik.kit.edu/Aktuelles/Physik_am_Samstag/">Physik am Samstag</a> und <a href="http://kalender.karlsruhe.de/kalender/db/termine">sehr viele weitere Veranstaltungen</a>.
+Es gibt den <a href="https://web.archive.org/web/20130730062519/http://www.scienceslam-karlsruhe.de/index/science_Slam_karlsruhe/science_Slam_karlsruhe.html">Science Slam Karlsruhe</a>, <a href="https://web.archive.org/web/20130604013843/http://www.physik.kit.edu/Aktuelles/Physik_am_Samstag/">Physik am Samstag</a> und <a href="http://kalender.karlsruhe.de/kalender/db/termine">sehr viele weitere Veranstaltungen</a>.
 
 Falls man mehr über Karlsruhe wissen will: Auch dazu gibt es einen <a href="https://de.wikipedia.org/wiki/Karlsruhe">Wikipedia-Artikel</a>.
 

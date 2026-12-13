@@ -24,7 +24,7 @@ If you are the owner of one of these websites and don't want me to publish your 
 
 <figure>
     <a href="../images/2011/12/wall-street-demonstrators-bankers.jpg"><img src="../images/2011/12/wall-street-demonstrators-bankers-300x227.jpg" alt="Wall Street - Demonstrators vs. Bankers" width="300" height="227" loading="lazy"></a>
-    <figcaption>Wall Street - Demonstrators vs. Bankers (from&nbsp;<a href="http://www.startribune.com/opinion/131177628.html">Startribune.com</a>)</figcaption>
+    <figcaption>Wall Street - Demonstrators vs. Bankers (from&nbsp;<a href="https://web.archive.org/web/20111217195135/http://www.startribune.com/opinion/131177628.html">Startribune.com</a>)</figcaption>
 </figure>
 
 <figure>
@@ -52,12 +52,12 @@ The <a href="http://en.wikipedia.org/wiki/Tea_Party_movement">Tea Party movement
 
 Phil Hands has also made a nice one, but I've only found a page which clearly states "pay per use". What a pity!
 
-I've just found the category tea party of <a href="http://theweek.com/section/cartoon/19/220783/the-tea-party">theweek.com</a>.
+I've just found the category tea party of <a href="https://web.archive.org/web/20111229141536/http://theweek.com/section/cartoon/19/220783/the-tea-party">theweek.com</a>.
 
 <h2>Education</h2>
 <figure>
     <a href="../images/2011/12/education-africa-china-usa.jpg"><img src="../images/2011/12/education-africa-china-usa-300x181.jpg" alt="Education in China, Africa and the U.S. (from inconsequentiallogic.com)" width="300" height="181" loading="lazy"></a>
-    <figcaption>Education in China, Africa and the U.S. (from <a href="http://www.inconsequentiallogic.com/2009/11/reality-can-bite.html">inconsequentiallogic.com</a>)</figcaption>
+    <figcaption>Education in China, Africa and the U.S. (from <a href="https://web.archive.org/web/20110920174502/http://www.inconsequentiallogic.com/2009/11/reality-can-bite.html">inconsequentiallogic.com</a>)</figcaption>
 </figure>
 
 <figure>
@@ -68,7 +68,7 @@ I've just found the category tea party of <a href="http://theweek.com/section/ca
 <h2>National debt</h2>
 <figure>
     <a href="../images/2011/12/national-debt-trillion-caricature-jeff-parker.jpg"><img src="../images/2011/12/national-debt-trillion-caricature-jeff-parker-300x235.jpg" alt="National debt (from flatoday.net)" width="300" height="235" loading="lazy"></a>
-    <figcaption>National debt (from <a href="http://jeffparker.flatoday.net/2009/11/1120-cartoon-debt-flood.shtml">flatoday.net</a>)</figcaption>
+    <figcaption>National debt (from <code>flatoday.net</code>)</figcaption>
 </figure>
 
 I was very astonished that I did not find much about torture (e.g. <a href="http://en.wikipedia.org/wiki/Waterboarding">waterboarding</a>), human and civil rights (e.g. <a href="http://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp">Guantanamo Bay</a>, <a href="http://en.wikipedia.org/wiki/Capital_punishment_in_the_United_States">death penalty</a>) and the widespread ownership of arms (see <a href="http://en.wikipedia.org/wiki/Second_Amendment_to_the_United_States_Constitution">2nd Amendment</a>, <a href="http://en.wikipedia.org/wiki/List_of_countries_by_intentional_homicide_rate">List of countries by intentional homicide rate</a>).

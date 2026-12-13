@@ -233,7 +233,7 @@ There are also graphical tools which are sometimes also called query builders,
 but for this article I don’t mean them.
 
 JavaScript has [Knex](http://knexjs.org/), PHP has
-[Doctrine](https://www.doctrine-project.org/projects/doctrine-dbal/en/2.10/reference/query-builder.html#sql-query-builder),
+[Doctrine](https://web.archive.org/web/20200920175944/https://www.doctrine-project.org/projects/doctrine-dbal/en/2.10/reference/query-builder.html#sql-query-builder),
 Java has [QueryDSL](http://www.querydsl.com/) and [JOOQ](http://www.jooq.org/).
 
 [PyPika](https://github.com/kayak/pypika) is an example of a query builder in

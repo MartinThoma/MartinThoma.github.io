@@ -161,7 +161,7 @@ I need a sleeping bag with a comfort temperature below 0°C.
         <td>7.7 Liter</td>
     </tr>
     <tr>
-        <td>Fjällräven <a href="https://www.exxpozed.de/fjallraven-w-singi-three-seasons#!?variant=189264">Fjällräven W Singi Three Seasons</a></td>
+        <td>Fjällräven <a href="https://web.archive.org/web/20200925043845/https://www.exxpozed.de/fjallraven-w-singi-three-seasons#!?variant=189264">Fjällräven W Singi Three Seasons</a></td>
         <td>273 EUR</td>
         <td>1220g</td>
         <td>-2 &deg;C</td>
@@ -236,4 +236,4 @@ I need a sleeping bag with a comfort temperature below 0°C.
 ## See also
 
 * Bergfreunde: [Kaufberatung Schlafsäcke](https://www.bergfreunde.de/basislager/kaufberatung-schlafsaecke/)
-* Fjällräven: [How to choose a sleeping bag](https://foxtrail.fjallraven.com/2018/04/20/how-to-choose-a-sleeping-bag/)
+* Fjällräven: [How to choose a sleeping bag](https://web.archive.org/web/20181217002445/http://foxtrail.fjallraven.com/2018/04/20/how-to-choose-a-sleeping-bag/)

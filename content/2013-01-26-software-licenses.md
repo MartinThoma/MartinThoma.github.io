@@ -19,6 +19,6 @@ Even shorter: <a href="http://www.tldrlegal.com/">TL;DR - Open Source Licenses E
     <figcaption>Screenshot ofTL;DR Legal</figcaption>
 </figure>
 
-Licenses are important for OpenSource, because if you don't provide a license, nobody may use your source (<a href="http://stackoverflow.com/a/13669816/562769">source</a>). So even if everybody can see your code, it is not OpenSource if you don't choose an OpenSource license.
+Licenses are important for OpenSource, because if you don't provide a license, nobody may use your source (<a href="https://web.archive.org/web/20161223134113/http://stackoverflow.com/questions/4007674/whats-the-default-license-of-code-published-at-github#13669816">source</a>). So even if everybody can see your code, it is not OpenSource if you don't choose an OpenSource license.
 
-I think Jeff Atwood has written an article about the fact, that many GitHub projects are not OpenSource due to a missing license. Sadly, I don't find the article. But here is another one by him: <a href="http://www.codinghorror.com/blog/2007/04/pick-a-license-any-license.html">Pick a License, Any License</a>
+I think Jeff Atwood has written an article about the fact, that many GitHub projects are not OpenSource due to a missing license. Sadly, I don't find the article. But here is another one by him: <a href="https://web.archive.org/web/20130128052859/http://www.codinghorror.com/blog/2007/04/pick-a-license-any-license.html">Pick a License, Any License</a>

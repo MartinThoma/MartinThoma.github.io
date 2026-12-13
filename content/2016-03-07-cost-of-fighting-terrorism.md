@@ -29,7 +29,7 @@ From the same article:
 > US-Dollar each) and five were killed by US-made Hellfire missiles (70,000
 > US-Dollar a piece) fired from Reaper UAVs.
 
-Another [article](https://theweek.com/articles/609228/america-dropped-23000-bombs-last-year-heres-where-exploded):
+Another [article](https://web.archive.org/web/20160308032429/http://theweek.com/articles/609228/america-dropped-23000-bombs-last-year-heres-where-exploded):
 
 > American aircraft fired at least 23,144 bombs and missiles in 2015 alone,
 > according to data compiled by Micah Zenko, an expert on U.S. military
@@ -43,7 +43,7 @@ The refugee crisis will cost Germany approximately
 50&thinsp;000&thinsp;000&thinsp;000 Euro. ([source](http://www.zeit.de/wirtschaft/2016-02/fluechtlinge-haushalt-kosten-studie-iw)).
 
 In 2013, American taxpayers spent 454 million US-Dollars on detention operations
-at Guantanamo Bay, which now holds 91 detainees ([source](https://www.aclu.org/infographic/wasted-opportunities-cost-detention-operations-guantanamo-bay)).
+at Guantanamo Bay, which now holds 91 detainees ([source](https://web.archive.org/web/20160310212407/https://www.aclu.org/infographic/wasted-opportunities-cost-detention-operations-guantanamo-bay)).
 
 
 <figure class="ai-generated">
@@ -109,7 +109,7 @@ This is much harder. It needs a deep understanding of what drives people. It
 needs empathy, diplomacy, support. Contact. Showing people that you care about
 them. That achieving basic goals to help them lead a better life is worth the
 money (for example: below 35-76 billion US dollars for the millennium goals
-([source](https://www.worldbank.org/html/extdr/mdgassessment.pdf)) compared to
+([source](https://web.archive.org/web/20151110165456/http://www.worldbank.org/html/extdr/mdgassessment.pdf)) compared to
 468 billion US dollars for 2001-2011 in Iraq).
 
 Achieving those goals might include sending the army. But not as the main thing

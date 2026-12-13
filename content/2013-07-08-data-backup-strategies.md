@@ -50,7 +50,7 @@ A version control would be great, but that's a feature I don't expect. Also a po
 </tr>
 <tr>
   <td><a href="http://www.carbonite.com/">Carbonite</a></td>
-  <td style="text-align:right;"><a href="http://www.carbonite.com/online-backup/pricing-plans">46.78</a></td>
+  <td style="text-align:right;"><a href="https://web.archive.org/web/20130708145106/http://www.carbonite.com/online-backup/pricing-plans">46.78</a></td>
   <td>&nbsp;</td>
   <td><span style="color:green;">✔</span></td>
   <td><span style="color:red;">✗</span> <img src="../images/2013/07/windows-icon.png" alt="Windows icon" width="16" height="16" loading="lazy"> <img src="../images/2013/07/mac-icon.png" alt="Mac - Icon" width="16" height="16" loading="lazy"></td>
@@ -58,7 +58,7 @@ A version control would be great, but that's a feature I don't expect. Also a po
 </tr>
 <tr>
   <td><a href="http://www.crashplan.com/">CrashPlan</a></td>
-  <td style="text-align:right;"><a href="http://www.crashplan.com/consumer/compare.html">46.78</a></td>
+  <td style="text-align:right;"><a href="https://web.archive.org/web/20130708145435/http://www.crashplan.com/consumer/compare.html">46.78</a></td>
   <td>&nbsp;</td>
   <td><span style="color:green;">✔</span></td>
   <td>🐧 <img src="../images/2013/07/windows-icon.png" alt="Windows icon" width="16" height="16" loading="lazy"> <img src="../images/2013/07/mac-icon.png" alt="Mac - Icon" width="16" height="16" loading="lazy"></td>
@@ -74,7 +74,7 @@ A version control would be great, but that's a feature I don't expect. Also a po
 </tr>
 <tr>
   <td><a href="https://www.jungledisk.com/">Jungle Disk</a></td>
-  <td style="text-align:right;"><a href="https://www.jungledisk.com/personal/desktop/pricing/">238.62</a></td>
+  <td style="text-align:right;"><a href="https://web.archive.org/web/20130204082316/https://www.jungledisk.com/personal/desktop/pricing/">238.62</a></td>
   <td>&nbsp;</td>
   <td><span style="color:red;">✗</span></td>
   <td>🐧 <img src="../images/2013/07/windows-icon.png" alt="Windows icon" width="16" height="16" loading="lazy"> ?</td>
@@ -113,8 +113,8 @@ A version control would be great, but that's a feature I don't expect. Also a po
   <td><a href="http://en.wikipedia.org/wiki/SugarSync">Wiki</a></td>
 </tr>
 <tr>
-  <td><a href="https://one.ubuntu.com/">Ubuntu One</a></td>
-  <td style="text-align:right;"><a href="https://one.ubuntu.com/services/">187.09</a></td>
+  <td><a href="https://web.archive.org/web/20130723060922/https://one.ubuntu.com/">Ubuntu One</a></td>
+  <td style="text-align:right;"><a href="https://web.archive.org/web/20130813014608/https://one.ubuntu.com/services/">187.09</a></td>
   <td>&nbsp;</td>
   <td><span style="color:green;">✔</span></td>
   <td>🐧 <span style="color:red;">✗</span> <span style="color:red;">✗</span></td>

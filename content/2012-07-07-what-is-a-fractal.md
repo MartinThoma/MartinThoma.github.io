@@ -13,7 +13,10 @@ featured_image: 2012/07/mandelbrot-set-thumb.jpg
 Source: <a href="http://en.wikipedia.org/wiki/Fractal">Fractal</a>, Wikipedia
 
 <h2>Examples</h2>
-The <a href="http://en.wikipedia.org/wiki/Rensselaer_Polytechnic_Institute">Rensselaer Polytechnic Institute</a> made an <a href="http://www.ccd.rpi.edu/eglash/temp/CS%20RPI/Chapter%201.2.html">applet</a> which allows you to create fractals by yourself.
+The <a href="http://en.wikipedia.org/wiki/Rensselaer_Polytechnic_Institute">Rensselaer Polytechnic Institute</a> made an applet which allows you to create fractals by yourself. Sadly, this is no longer available.
+If somebody creates a progressive web app (PWA)
+for that, please let me know!
+
 So I've tried this one as a starter:
 <div class="gallery">
     <figure>

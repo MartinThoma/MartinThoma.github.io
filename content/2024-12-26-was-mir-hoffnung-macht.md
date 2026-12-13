@@ -92,7 +92,7 @@ Arbeit einzusparen, allerdings schon seit langem:
   Genauso gibt es schon autonome Shuttle-Busse in Kronach, Hof und Rehau.[^11] Aktuell werden diese Shuttles mit einem
   "Operator" (so etwas Ähnliches wie ein Fahrer) betrieben. In Zukunft soll es
   eine Tele-Leitstelle geben, welche die Shuttles überwacht und sich um ungeplante
-  Ereignisse kümmert. In Hamburg gibt es [HEAT](https://www.hochbahn.de/de/projekte/das-projekt-heat) und [ab 2025 ID.Buzz von Moia](https://www.golem.de/news/autonomes-fahren-moia-testet-autonomen-id-buzz-2025-in-hamburg-2411-190631.html),
+  Ereignisse kümmert. In Hamburg gibt es [HEAT](https://web.archive.org/web/20241228220308/https://www.hochbahn.de/de/projekte/das-projekt-heat) und [ab 2025 ID.Buzz von Moia](https://www.golem.de/news/autonomes-fahren-moia-testet-autonomen-id-buzz-2025-in-hamburg-2411-190631.html),
   in Karlsruhe [Anna, Ella und Vera](https://www.researchgate.net/figure/The-EVA-shuttles-Ella-Vera-and-Anna-have-been-deployed-in-Karlsruhe_fig1_376778923).
   2030 will Hamburg [bis zu 10.000 autonome Fahrzeuge](https://www.golem.de/news/verkehr-hamburg-plant-autonome-fahrzeuge-im-oepnv-2212-170632.html) haben.
 
@@ -130,6 +130,6 @@ wie gut ich versorgt werde.
 [^6]: Geladen – Batteriepodcast zur Energiewende: [E-Auto-Batterien bald VIEL billiger? Akku-Rennen etwa vorbei?](https://www.youtube.com/watch?v=G9LXcvL1w8E) via YouTube, 29.09.2024 (mit Prof. Rupp).
 [^7]: Christian Stöcker: [Ein Batterie-Tsunami rollt heran](https://www.spiegel.de/wissenschaft/mensch/energiewende-riesige-speicher-fuers-stromnetz-ein-batterietsunami-rollt-heran-a-59e79edc-91a7-421b-a1b8-8c3b5e39645b) via Der Spiegel, 17.11.2024.
 [^8]: ARTEde: [Das zweite Leben der Windräder](https://www.youtube.com/watch?v=BaHtXfccDfk) via YouTube, 24.12.2024.
-[^9]: Plusminus: [Warum es Dienstleistungen noch immer nicht online gibt](https://www.youtube.com/watch?v=Sna99E9jKsw) via YouTube.
+[^9]: Plusminus: Warum es Dienstleistungen noch immer nicht online gibt via YouTube.
 [^10]: Christina Hertel: [MVG stellt Weichen für autonom fahrende U-Bahnen in München](https://www.abendzeitung-muenchen.de/muenchen/mvg-stellt-weichen-fuer-autonom-fahrende-u-bahnen-in-muenchen-art-946721) via Abendzeitung München, 15.12.2023.
 [^11]: Bayerischer Rundfunk: [E-Mobilität: Autonom fahrende Shuttle-Busse](https://www.youtube.com/watch?v=iAkMQODZ5MY) via YouTube, 15.12.2021.

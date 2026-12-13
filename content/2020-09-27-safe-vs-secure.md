@@ -32,7 +32,7 @@ Aspects of safety in software development and operations include:
 
 Software can also be safety-critical, for example when you think about airbags.
 A defect there can put lives at risk
-([example](https://www.businessinsider.com/r-gm-recalls-43-million-vehicles-worldwide-for-software-defect-2016-9?r=DE&IR=T)).
+([example](https://web.archive.org/web/20201108095701/http://www.businessinsider.com/r-gm-recalls-43-million-vehicles-worldwide-for-software-defect-2016-9)).
 Other examples of **safety-critical software** include traffic lights,
 life-support systems, software managing the electrical power grid, industrial
 software which is used in machines that produce medicine, pacemakers, and many
@@ -69,18 +69,18 @@ Measures to increase security include:
   [safety](https://pypi.org/project/safety/),
   [Veracode](https://www.veracode.com/products/software-composition-analysis),
   [WhiteSource](https://www.whitesourcesoftware.com/how-to-choose-a-software-composition-analysis-solution/),
-  [Black Duck](https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html),
+  [Black Duck](https://web.archive.org/web/20200930033823/https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html),
   and
   [many more](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools).
 * Static Application Security Testing (SAST), e.g. by
   [bandit](https://pypi.org/project/bandit/),
-  [Coverity](https://www.synopsys.com/software-integrity/security-testing/static-analysis-sast.html),
+  [Coverity](https://web.archive.org/web/20200930080724/https://www.synopsys.com/software-integrity/security-testing/static-analysis-sast.html),
   and [many
   more](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools).
 * Dynamic Application Security Testing (DAST), e.g. supported by
   [OWASP ZAP](https://www.zaproxy.org/),
   [Arachni Scanner](https://www.arachni-scanner.com/),
-  [Synopsys](https://www.synopsys.com/software-integrity/application-security-testing-services/dynamic-analysis-dast.html),
+  [Synopsys](https://web.archive.org/web/20201025135618/https://www.synopsys.com/software-integrity/application-security-testing-services/dynamic-analysis-dast.html),
   and
   [many more](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools).
 
@@ -127,5 +127,5 @@ Measures to increase security include:
 ## See also
 
 * [IEC 61508](https://en.wikipedia.org/wiki/IEC_61508): “Functional Safety of […] Programmable Electronic Safety-related Systems”.
-* [IEEE Std 1228](https://ieeexplore.ieee.org/document/467427): “Standard for Software Safety Plans”.
+* [IEEE Std 1228](https://web.archive.org/web/20191209142501/https://ieeexplore.ieee.org/document/467427): “Standard for Software Safety Plans”.
 * OmniSecu: [Types of Network Attacks against Confidentiality, Integrity and Availability](https://www.omnisecu.com/ccna-security/types-of-network-attacks.php)

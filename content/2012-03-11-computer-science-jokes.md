@@ -9,7 +9,7 @@ category: Cyberculture
 tags: Funny, Joke, Computer Science
 featured_image: 2012/03/face-grin-fun-joke-thumb.png
 ---
-<div class="info">You have to read <a href="http://stackoverflow.com/q/234075/562769">What is your best programmer joke?</a>, <a href="http://stackoverflow.com/q/218123/562769">What was the strangest coding standard rule that you were forced to follow?</a> and <a href="http://stackoverflow.com/q/184618/562769">What is the best comment in source code you have ever encountered?</a></div>
+<div class="info">You have to read <a href="https://web.archive.org/web/20081216022554/http://stackoverflow.com/questions/234075">What is your best programmer joke?</a>, <a href="http://stackoverflow.com/q/218123/562769">What was the strangest coding standard rule that you were forced to follow?</a> and <a href="http://stackoverflow.com/q/184618/562769">What is the best comment in source code you have ever encountered?</a></div>
 
 <figure>
     <a href="../images/2012/03/hello-world-cartoon.jpg"><img src="../images/2012/03/hello-world-cartoon.jpg" alt="Hello World Cartoon" width="512" height="487"></a>
@@ -81,7 +81,7 @@ CLIENT: I would, but I don&rsquo;t want to lose my icons.
 
 <figure>
     <a href="../images/2012/03/computer-science-major-282x300.png"><img src="../images/2012/03/computer-science-major-282x300.png" alt="Computer Science Major - possibly from abstrusegoose" width="282" height="300" loading="lazy"></a>
-    <figcaption>Computer Science Major - possibly from <a href=http://abstrusegoose.com/a/206.htm>abstrusegoose</a></figcaption>
+    <figcaption>Computer Science Major - possibly from <a href="https://web.archive.org/web/20120228015327/http://abstrusegoose.com/a/206.htm">abstrusegoose</a></figcaption>
 </figure>
 
 There are 10 types of people: those who understand binary, and those who do not understand it.

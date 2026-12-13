@@ -25,7 +25,7 @@ German homes have an [average heated area of 135m²](https://www.musterhaus.net/
 
 Modern heat pumps have a SCOP value of at least 3. That means for every kWh of electric energy the pump uses, it generates 3 kWh of heat. Hence you only need 6750kWh/3 = **2250 kWh per year for an average new house.**
 
-If you have **a really modern house** (KfW 40 standard) you will have a heat pump with a [SCOP of 5.6](https://lambda-wp.at/wp-content/uploads/2021/07/Technisches-Datenblatt_EU-L.pdf) and only need 25 kWh/(m² ⋅a) due to better insulation. That makes **602 kWh per year**.
+If you have **a really modern house** (KfW 40 standard) you will have a heat pump with a [SCOP of 5.6](https://web.archive.org/web/20250117115915/https://lambda-wp.at/wp-content/uploads/2021/07/Technisches-Datenblatt_EU-L.pdf) and only need 25 kWh/(m² ⋅a) due to better insulation. That makes **602 kWh per year**.
 
 Of course, if you live in a warmer climate or in a smaller house, the values will be lower. Or in colder climates and bigger houses, the values will be bigger.
 
@@ -55,7 +55,7 @@ That makes a lot of simplifying assumptions, so take it as an order of magnitude
 
 **Freezer + Refrigerator units**:
 
-* [Old](https://praxistipps.focus.de/stromverbrauch-ihrer-haushaltsgeraete-im-ueberblick-ein-vergleich_150421) refrigerator: 674 kWh / year
+* [Old](https://web.archive.org/web/20220913123933/https://praxistipps.focus.de/stromverbrauch-ihrer-haushaltsgeraete-im-ueberblick-ein-vergleich_150421) refrigerator: 674 kWh / year
 * Typical new refrigerators (CHIQ CBM159LEBD): 152 kWh/year
 
 **Dishwasher**: Assuming a cycle a day gives 365 cycles/year

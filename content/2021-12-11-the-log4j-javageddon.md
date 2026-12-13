@@ -35,7 +35,7 @@ The problem is not only that you might use log4j (versions 2.0 to 2.14.1) direct
 
 You can use this vulnerability checker:
 
-[**Huntress - Log4Shell Tester** *Our team is continuing to investigate CVE-2021-44228, a critical vulnerability that's affecting a Java logging package…*](https://log4shell.huntress.com/)
+[**Huntress - Log4Shell Tester** *Our team is continuing to investigate CVE-2021-44228, a critical vulnerability that's affecting a Java logging package…*](https://web.archive.org/web/20211212030721/https://log4shell.huntress.com/)
 
 ## Mitigations: What can I do?
 
@@ -71,4 +71,4 @@ The important part is that it’s not enough to just apply the patch. When the a
 
 ## More information
 
-[**Log4Shell: RCE 0-day exploit found in log4j2, a popular Java logging package | LunaSec** *· 7 min read Updated @ December 10th, 10am PST A few hours ago, a 0-day exploit in the popular Java logging library…*](https://www.lunasec.io/docs/blog/log4j-zero-day/)
+[**Log4Shell: RCE 0-day exploit found in log4j2, a popular Java logging package | LunaSec** *· 7 min read Updated @ December 10th, 10am PST A few hours ago, a 0-day exploit in the popular Java logging library…*](https://web.archive.org/web/20211212022255/https://www.lunasec.io/docs/blog/log4j-zero-day/)

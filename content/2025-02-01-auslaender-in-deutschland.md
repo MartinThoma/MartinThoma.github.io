@@ -141,7 +141,7 @@ Konsumanteil haben.
 
 1. **Steuern für geringe Einkommen senken**: Eine Abschaffung des Solis hilft nur
    Menschen, die ihn auch zahlen. Das ist ab einem [Jahresbruttoeinkommen von
-   96.820€](https://www.stuttgarter-zeitung.de/inhalt.wer-muss-soli-bezahlen-mhsd.a13c5bfe-323d-4817-9429-420d00e0f85a.html)
+   96.820€](https://web.archive.org/web/20250217065954/https://www.stuttgarter-zeitung.de/inhalt.wer-muss-soli-bezahlen-mhsd.a13c5bfe-323d-4817-9429-420d00e0f85a.html)
    der Fall. Den Soli abzuschaffen verteilt also Geld von Menschen mit geringen
    Einkommen zu Menschen mit hohen Einkommen. Ähnlich sieht es bei aktuell
    vorgeschlagenen Lohnsteuersenkungen aus. Bei Steuern, die zu einem hohen
@@ -283,7 +283,7 @@ z.B. Fluten, Kriegen oder Pandemien machen.
 daran, dass sie sich mit Arbeitserlaubnissen auseinandersetzen müssen. Anerkannte Flüchtlinge dürfen bereits uneingeschränkt arbeiten. Würden
 wir auch Asylbewerbern und Geduldeten nach kurzer Zeit pauschal eine **Arbeitserlaubnis** geben,
 wäre auf einen Schlag ein großer Teil der Arbeit weg. Es könnte [auch](https://www.migazin.de/2024/07/24/asylbewerber-koennen-nicht-einfach-in-die-arbeitsmigration-wechseln/)
-[andere Probleme](https://www.focus.de/finanzen/news/nach-einem-jahr-arbeit-ahmad-wird-arbeitserlaubnis-entzogen-ex-chef-das-ist-menschenverachtend_id_259751497.html) verhindern. Im [November 2023](https://www.zdf.de/nachrichten/politik/bundesregierung-asyl-fluechtlinge-gesetz-100.html) hat man beschlossen, dass
+[andere Probleme](https://www.focus.de/finanzen/news/nach-einem-jahr-arbeit-ahmad-wird-arbeitserlaubnis-entzogen-ex-chef-das-ist-menschenverachtend_id_259751497.html) verhindern. Im [November 2023](https://web.archive.org/web/20250512030155/https://www.zdf.de/nachrichten/politik/bundesregierung-asyl-fluechtlinge-gesetz-100.html) hat man beschlossen, dass
 Geflüchtete nur noch ein 6-monatiges Arbeitsverbot haben; zuvor waren es
 9&nbsp;Monate.
 
@@ -379,7 +379,7 @@ hat oder nicht. Vor dem Gesetz sollten alle gleich sein.
 Sobald rechtlich sicher entschieden wurde, dass jemand abgeschoben werden soll,
 gibt es ein paar praktische Probleme, weshalb [62 Prozent geplanter
 Abschiebungen
-scheitern](https://www.zdf.de/nachrichten/politik/deutschland/abschiebungen-gescheitert-asylbewerber-ampel-100.html):
+scheitern](https://web.archive.org/web/20250114191841/https://www.zdf.de/nachrichten/politik/deutschland/abschiebungen-gescheitert-asylbewerber-ampel-100.html):
 
 1. **Person nicht auffindbar**: Die Person muss ja gar nicht auf der Flucht
    sein. Im Fall des Solinger Messeranschlags hat man wohl einmal versucht,
@@ -409,8 +409,8 @@ vernünftigen Problemanalyse kann man zuverlässig funktionierende Lösungen fin
 
 Im aktuellen CDU-Wahlprogramm steht: "Großangelegter Sozialleistungsmissbrauch,
 im Inland und von im Ausland lebenden Menschen, muss beendet werden".
-2022 wurde der Schaden auf 273 Millionen Euro geschätzt ([Quelle](https://www.zdf.de/nachrichten/wirtschaft/sozialbetrug-clans-ausmass-100.html)). Für Cum-Cum/Cum-Ex beträgt das Volumen hingegen [mindestens 35 Milliarden in
-Deutschland](https://www.zdf.de/nachrichten/politik/deutschland/cum-ex-skandal-backgroundcheck-100.html) - also 128x so viel.
+2022 wurde der Schaden auf 273 Millionen Euro geschätzt ([Quelle](https://web.archive.org/web/20250215141011/https://www.zdf.de/nachrichten/wirtschaft/sozialbetrug-clans-ausmass-100.html)). Für Cum-Cum/Cum-Ex beträgt das Volumen hingegen [mindestens 35 Milliarden in
+Deutschland](https://web.archive.org/web/20250129191832/https://www.zdf.de/nachrichten/politik/deutschland/cum-ex-skandal-backgroundcheck-100.html) - also 128x so viel.
 Die ehemalige Staatsanwältin [Anne Brorhilker klärt auf dem 38C3
 auf](https://www.youtube.com/watch?v=fPR9BSnhpRw&t=2257s) und bringt konkrete
 Vorschläge. Nichts davon findet sich im CDU-Wahlprogramm. Natürlich sollte beides
@@ -550,7 +550,7 @@ Die Ampel hat keine Showanträge eingebracht, um die Union nicht vorzuführen
 seit dieser Aussage auf einige Gesetzesvorhaben gemeinsam geeinigt:
 
 * [Finanzierung des Deutschlandtickets](https://www.tagesschau.de/inland/gesellschaft/deutschlandticket-finanzierung-104.html)
-* [Schutz des Bundesverfassungsgerichts](https://www.zdf.de/nachrichten/heute-19-uhr/bundesverfassungsgericht-schutz-bundestag-100.html)
+* [Schutz des Bundesverfassungsgerichts](https://web.archive.org/web/20250217135736/https://www.zdf.de/nachrichten/heute-19-uhr/bundesverfassungsgericht-schutz-bundestag-100.html)
 * [Kalte Progression bekämpfen und mehr Kindergeld](https://www.tagesschau.de/inland/innenpolitik/kalte-progression-kindergeld-100.html)
 
 Dass die Union den Antrag zur Migrationspolitik unabgestimmt eingebracht hat,
@@ -623,7 +623,7 @@ Bild von Deutschland in der Welt:
 
 Das ist bereits im Osten ein Problem
 ([1](https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/familie-westen-osten-alltag-rassismus-wegzug-fachkraefte-100.html),
-[2](https://www.zdf.de/nachrichten/politik/deutschland/landtagswahlen-herbst-afd-diskriminierung-100.html),
+[2](https://web.archive.org/web/20241211012244/https://www.zdf.de/nachrichten/politik/deutschland/landtagswahlen-herbst-afd-diskriminierung-100.html),
 [3](https://www.rnd.de/wirtschaft/warum-rassismus-fuer-ostdeutschlands-wirtschaft-zum-problem-wird-ULFEZGPHDBAVDIQVIIUFOHIPYA.html),
 [4](https://www.mdr.de/nachrichten/podcast/mdr-investigativ/podcast-ost-rassismus-investigativ100.html),
 [5](https://www.tiktok.com/@vylogs7/video/7465427595769826582)). Und jetzt

@@ -319,7 +319,7 @@ However, there are many ways to combine the two:
 
 * [subprocess](https://docs.python.org/3/library/subprocess.html) 🙄
 * ctypes: [beginner tutorial](https://stackoverflow.com/a/5082294/562769)
-* [cffi](https://cffi.readthedocs.io/en/release-0.6/)
+* [cffi](https://web.archive.org/web/20190719203753/https://cffi.readthedocs.io/en/release-0.6/)
 * cython
 * c extensions: [examples](https://github.com/jiffyclub/cext23)
 * [pybind11](https://pybind11.readthedocs.io/en/stable/)
@@ -331,7 +331,7 @@ helped me to wrap my head around this topic a bit.
 
 ## See also
 
-* [Matti Picus](https://bids.berkeley.edu/resources/videos/cffi-ctypes-cython-good-bad-and-ugly): [CFFI, Ctypes, Cython: the Good, the Bad and the Ugly](https://www.youtube.com/watch?v=EABNkHRtMLo) at EuroSciPy, 2018. (first presented at <a href="https://pyvideo.org/pycon-israel-2017/cffi-ctypes-cython-the-good-the-bad-and-the-ugly.html">PyCon Israel 2017</a>)
+* [Matti Picus](https://web.archive.org/web/20190825023146/https://bids.berkeley.edu/resources/videos/cffi-ctypes-cython-good-bad-and-ugly): [CFFI, Ctypes, Cython: the Good, the Bad and the Ugly](https://www.youtube.com/watch?v=EABNkHRtMLo) at EuroSciPy, 2018. (first presented at <a href="https://pyvideo.org/pycon-israel-2017/cffi-ctypes-cython-the-good-the-bad-and-the-ugly.html">PyCon Israel 2017</a>)
     * 2:10 Begins
     * 4:05 Matti Picus introduces himself
     * 5:02 He will use Mandelbrot as an example

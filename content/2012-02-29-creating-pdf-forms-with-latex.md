@@ -84,6 +84,6 @@ edit: Hmm ... it works in Chromes PDF reader, but not in Document Viewer. Maybe 
 <h2>Sources</h2>
 <ul>
     <li>TeX Users Group: <a href="http://www.tug.org/applications/hyperref/manual.html#x1-190006">PDF and HTML forms</a></li>
-    <li><a href="http://www.qucosa.de/fileadmin/data/qucosa/documents/4512/data/vortrag2.pdf">Teil 2: LATEX und PDF</a> - TU Chemnitz (German)</li>
-    <li><a href="http://www2.informatik.hu-berlin.de/~piefel/LaTeX-PS/Archive-2004/V12-PDF.pdf">Dokumentation der HU Berlin</a> (German)</li>
+    <li><a href="https://web.archive.org/web/20130226020257/http://www.qucosa.de/fileadmin/data/qucosa/documents/4512/data/vortrag2.pdf">Teil 2: LATEX und PDF</a> - TU Chemnitz (German)</li>
+    <li><a href="https://web.archive.org/web/20081230083516/http://www2.informatik.hu-berlin.de/%7Epiefel/LaTeX-PS/Archive-2004/V12-PDF.pdf">Dokumentation der HU Berlin</a> (German)</li>
 </ul>

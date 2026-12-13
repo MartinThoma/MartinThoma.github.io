@@ -12,19 +12,19 @@ featured_image: logos/python.png
 3691 people are listed in the scoreboard, but 3851 tried the first problem. So I guess the number of contestants might even be higher.
 
 <ul>
-  <li>Problem 1 (<a href="http://code.google.com/codejam/contest/1645485/dashboard#s=p0">Password Problem</a>):
+  <li>Problem 1 (<a href="https://web.archive.org/web/20120430090726/http://code.google.com/codejam/contest/1645485/dashboard#s=p0">Password Problem</a>):
   <ul>
      <li>Small Set: 3511/3851 users (91%)</li>
      <li>Large Set: 2329/3376 users (69%)</li>
   </ul>
   </li>
-  <li>Problem 2 (<a href="http://code.google.com/codejam/contest/1645485/dashboard#s=p1">Kingdom Rush</a>):
+  <li>Problem 2 (<a href="https://web.archive.org/web/20120430090726/http://code.google.com/codejam/contest/1645485/dashboard#s=p1">Kingdom Rush</a>):
   <ul>
      <li>Small Set: 1912/3466 users (55%)</li>
      <li>Large Set: 1617/1848 users (88%)</li>
   </ul>
   </li>
-  <li>Problem 3 (<a href="http://code.google.com/codejam/contest/1645485/dashboard#s=p2">Cruise Control</a>):
+  <li>Problem 3 (<a href="https://web.archive.org/web/20120430090726/http://code.google.com/codejam/contest/1645485/dashboard#s=p2">Cruise Control</a>):
   <ul>
      <li>Small Set: 65/312 users (21%)</li>
      <li>Large Set: 22/42 users (52%)</li>

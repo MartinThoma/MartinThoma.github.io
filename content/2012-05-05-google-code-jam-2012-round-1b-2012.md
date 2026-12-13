@@ -12,19 +12,19 @@ featured_image: 2012/04/code-jam-logo.png
 5614 tried the first problem, but only 3281 people are listed in the scoreboard. So quite a lot tried to solve a problem, but couldn't even solve one. I think these problems were much harder than the ones from <a href="../google-code-jam-2012-round-1a-2012/" title="Google Code Jam 2012 &ndash; Round 1A 2012">Round 1A 2012</a>.
 
 <ul>
-  <li>Problem 1 (<a href="http://code.google.com/codejam/contest/1836486/dashboard#s=p0">Safety in Numbers</a>):
+  <li>Problem 1 (<a href="https://web.archive.org/web/20120508132341/http://code.google.com/codejam/contest/1836486/dashboard#s=p0">Safety in Numbers</a>):
   <ul>
      <li>Small Set: 2695/5614 users (48%)</li>
      <li>Large Set: 2016/2686 users (75%)</li>
   </ul>
   </li>
-  <li>Problem 2 (<a href="http://code.google.com/codejam/contest/1836486/dashboard#s=p1">Tide Goes In, Tide Goes Out</a>):
+  <li>Problem 2 (<a href="https://web.archive.org/web/20120508132341/http://code.google.com/codejam/contest/1836486/dashboard#s=p1">Tide Goes In, Tide Goes Out</a>):
   <ul>
      <li>Small Set: 684/894 users (77%)</li>
      <li>Large Set: 620/671 users (92%)</li>
   </ul>
   </li>
-  <li>Problem 3 (<a href="http://code.google.com/codejam/contest/1836486/dashboard#s=p2">Equal Sums</a>):
+  <li>Problem 3 (<a href="https://web.archive.org/web/20120508132341/http://code.google.com/codejam/contest/1836486/dashboard#s=p2">Equal Sums</a>):
   <ul>
      <li>Small Set: 2261/2534 users (89%)</li>
      <li>Large Set: 149/854 users (17%)</li>

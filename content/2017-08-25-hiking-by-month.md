@@ -94,7 +94,7 @@ South America
     * [Salkantay Trail](https://en.wikivoyage.org/wiki/Salkantay_trail) (4-6 days)
     * [Ausangate Trek](https://www.machupicchutrek.net/hike-to-machu-picchu/ausangate-trek/) (4-7 days)
 * [Huaraz](https://en.wikipedia.org/wiki/Huaraz), Peru: [Huayhuash Circuit](https://www.thehikinglife.com/2014/10/cordillera-huayhuash-circuit-peru-2014/) (8-10 days)
-* [La Paz](https://en.wikipedia.org/wiki/La_Paz), Bolivia: [Yunga Cruz Trek](http://www.vivatravelguides.com/south-america/bolivia/la-paz/around-la-paz/yunga-cruz-trek/) (3-5 days)
+* [La Paz](https://en.wikipedia.org/wiki/La_Paz), Bolivia: [Yunga Cruz Trek](https://web.archive.org/web/20210922214407/http://www.vivatravelguides.com/south-america/bolivia/la-paz/around-la-paz/yunga-cruz-trek/) (3-5 days)
 
 ## June
 
@@ -109,7 +109,7 @@ South America
     * [Salkantay Trail](https://en.wikivoyage.org/wiki/Salkantay_trail) (4-6 days)
     * [Ausangate Trek](https://www.machupicchutrek.net/hike-to-machu-picchu/ausangate-trek/) (4-7 days)
 * [Huaraz](https://en.wikipedia.org/wiki/Huaraz), Peru: [Huayhuash Circuit](https://www.thehikinglife.com/2014/10/cordillera-huayhuash-circuit-peru-2014/) (8-10 days)
-* [La Paz](https://en.wikipedia.org/wiki/La_Paz), Bolivia: [Yunga Cruz Trek](http://www.vivatravelguides.com/south-america/bolivia/la-paz/around-la-paz/yunga-cruz-trek/) (3-5 days)
+* [La Paz](https://en.wikipedia.org/wiki/La_Paz), Bolivia: [Yunga Cruz Trek](https://web.archive.org/web/20210922214407/http://www.vivatravelguides.com/south-america/bolivia/la-paz/around-la-paz/yunga-cruz-trek/) (3-5 days)
 
 ## July
 
@@ -128,7 +128,7 @@ South America
     * [Salkantay Trail](https://en.wikivoyage.org/wiki/Salkantay_trail) (4-6 days)
     * [Ausangate Trek](https://www.machupicchutrek.net/hike-to-machu-picchu/ausangate-trek/) (4-7 days)
 * [Huaraz](https://en.wikipedia.org/wiki/Huaraz), Peru: [Huayhuash Circuit](https://www.thehikinglife.com/2014/10/cordillera-huayhuash-circuit-peru-2014/) (8-10 days)
-* [La Paz](https://en.wikipedia.org/wiki/La_Paz), Bolivia: [Yunga Cruz Trek](http://www.vivatravelguides.com/south-america/bolivia/la-paz/around-la-paz/yunga-cruz-trek/) (3-5 days)
+* [La Paz](https://en.wikipedia.org/wiki/La_Paz), Bolivia: [Yunga Cruz Trek](https://web.archive.org/web/20210922214407/http://www.vivatravelguides.com/south-america/bolivia/la-paz/around-la-paz/yunga-cruz-trek/) (3-5 days)
 
 ## August
 
@@ -168,7 +168,7 @@ South America
 
 Oceania
 
-* New Zealand: [Te Araroa](https://www.teararoa.org.nz/faq/) (50-80 days)
+* New Zealand: [Te Araroa](https://web.archive.org/web/20170708200646/https://www.teararoa.org.nz/faq/) (50-80 days)
 
 ## October
 
@@ -186,7 +186,7 @@ South America:
 
 Oceania
 
-* New Zealand: [Te Araroa](https://www.teararoa.org.nz/faq/) (50-80 days)
+* New Zealand: [Te Araroa](https://web.archive.org/web/20170708200646/https://www.teararoa.org.nz/faq/) (50-80 days)
 
 ## November
 
@@ -198,7 +198,7 @@ South America
 
 Oceania
 
-* New Zealand: [Te Araroa](https://www.teararoa.org.nz/faq/) (50-80 days)
+* New Zealand: [Te Araroa](https://web.archive.org/web/20170708200646/https://www.teararoa.org.nz/faq/) (50-80 days)
 
 ## December
 
@@ -213,7 +213,7 @@ South America
 Oceania
 
 * [Auckland](https://en.wikipedia.org/wiki/Auckland), New Zealand: [Tongariro Crossing](https://bearfoottheory.com/tongariro-crossing-hiking-guide/) (1 day)
-* New Zealand: [Te Araroa](https://www.teararoa.org.nz/faq/) (50-80 days)
+* New Zealand: [Te Araroa](https://web.archive.org/web/20170708200646/https://www.teararoa.org.nz/faq/) (50-80 days)
 
 ## See also
 

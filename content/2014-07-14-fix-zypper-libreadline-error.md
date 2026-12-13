@@ -26,4 +26,4 @@ It worked for me on openSUSE 12.1 "Asparagus".
 
 ## Credits
 
-Thanks to [JRSETI's Blog](http://jrseti.blogspot.com/2011/09/zypper-does-not-work-on-opensuse-fixed.html).
+Thanks to [JRSETI's Blog](https://web.archive.org/web/20140207044144/http://jrseti.blogspot.com/2011/09/zypper-does-not-work-on-opensuse-fixed.html).

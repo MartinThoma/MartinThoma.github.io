@@ -70,7 +70,7 @@ The prices change a lot. Especially currently in Germany. Check for your own. It
 * NMC811: 2000–2500 cycles
 * NMX: 2500 cycles
 * LFP: 3000 cycles
-* LTO: **10,000- 20,000 cycles** ([source](https://files.gwl.eu/inc/_doc/attach/StoItem/7015/GWL_LTO1865_Rechargeable.pdf), [source](https://shop.gwl.eu/LTO-Tech/))🤯
+* LTO: **10,000- 20,000 cycles** ([source](https://files.gwl.eu/inc/_doc/attach/StoItem/7015/GWL_LTO1865_Rechargeable.pdf), [source](https://web.archive.org/web/20221231100759/https://shop.gwl.eu/LTO-Tech/))🤯
 * Nano LTO: **extremely high, potentially infinite** 🤯
 
 ## Gravimetric Energy Density
@@ -106,7 +106,7 @@ Looking into data sheets of batteries you can see that there are two temperature
 
 * Li-NMC333 / LFP: 5°C to +45°C; thermal runaway at 210°C
 * Na+: -20°C to +60°C ([source](https://faradion.co.uk/technology-benefits/strong-performance/)), thermal runaway is unknown ([source](https://faradion.co.uk/technology-benefits/superior-safety/))
-* LTO: -15°C to +45°C ([source](https://files.gwl.eu/inc/_doc/attach/StoItem/7015/GWL_LTO1865_Rechargeable.pdf)), thermal runaway at 170°C ([source](https://www.mdpi.com/1996-1073/8/1/490/htm)). Another [source](https://shop.gwl.eu/LTO-Tech/) claims -30°C operating temperature.
+* LTO: -15°C to +45°C ([source](https://files.gwl.eu/inc/_doc/attach/StoItem/7015/GWL_LTO1865_Rechargeable.pdf)), thermal runaway at 170°C ([source](https://www.mdpi.com/1996-1073/8/1/490/htm)). Another [source](https://web.archive.org/web/20221231100759/https://shop.gwl.eu/LTO-Tech/) claims -30°C operating temperature.
 * Nano LTO: Still good at -40°C!
 
 ## Robustness
@@ -120,7 +120,7 @@ What happens if the battery gets punctured? That is relevant e.g. in car acciden
 
 * **Li-NMC333**: The charge/discharge efficiency is around 80–90%. The self-discharge is around 0.35% to 2.5% per month.
 * **Na+**: round-trip efficiency up to 92%, **negligible self-discharge**
-* **LTO**: I saw claims for 98% recharge efficiency ([source](https://shop.gwl.eu/LTO-Tech/)).
+* **LTO**: I saw claims for 98% recharge efficiency ([source](https://web.archive.org/web/20221231100759/https://shop.gwl.eu/LTO-Tech/)).
 
 ## Resources
 

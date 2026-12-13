@@ -56,7 +56,7 @@ git commit --no-verify
 
 <figure>
     <a href="../images/2020/09/geek-and-poke-code-review.jpg"><img src="../images/2020/09/geek-and-poke-code-review.jpg" alt="Image by geek-and-poke under CC-BY-3.0" width="512" height="175" loading="lazy"></a>
-    <figcaption>Image by <a href="http://geek-and-poke.com/geekandpoke/2010/11/1/how-to-make-a-good-code-review.html">geek-and-poke</a> under CC-BY-3.0</figcaption>
+    <figcaption>Image by <a href="https://web.archive.org/web/20200906165014/http://geek-and-poke.com/geekandpoke/2010/11/1/how-to-make-a-good-code-review.html">geek-and-poke</a> under CC-BY-3.0</figcaption>
 </figure>
 
 

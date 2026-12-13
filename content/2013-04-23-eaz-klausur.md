@@ -117,7 +117,7 @@ featured_image: 2012/02/klausur-test-thumbnail.jpg
     </ul>
   </li>
   <li><a href="https://github.com/MartinThoma/LaTeX-examples/tree/master/documents/eaz">Gedanken zu den Klausurhinweisen</a></li>
-  <li>Eine schöne <a href="http://schickling.github.io/algorithms/">Skriptsammlung</a></li>
+  <li>Eine schöne <a href="https://github.com/schickling/algorithms">Skriptsammlung</a></li>
 </ul>
 
 <h2>Aufbau der Klausur</h2>

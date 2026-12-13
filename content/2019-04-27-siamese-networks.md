@@ -42,7 +42,7 @@ of $m_2$.
 * Signature Verification: Given two signatures, do they belong to the same person?
 * Face Verification: Given two faces, are they the same person?
 * Koch, G., Zemel, R., & Salakhutdinov, R. (2015, July). [Siamese neural networks for one-shot image recognition](https://www.cs.cmu.edu/~rsalakhu/papers/oneshot1.pdf). In ICML deep learning workshop (Vol. 2).
-* Leal-Taixé, L., Canton-Ferrer, C., & Schindler, K. (2016). [Learning by tracking: Siamese CNN for robust target association](https://www.ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/learning-tracking-siamese.pdf). In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops (pp. 33-40).
+* Leal-Taixé, L., Canton-Ferrer, C., & Schindler, K. (2016). [Learning by tracking: Siamese CNN for robust target association](https://web.archive.org/web/20190810235920/https://ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/learning-tracking-siamese.pdf). In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops (pp. 33-40).
 
 ## Application: Landmark Distances
 

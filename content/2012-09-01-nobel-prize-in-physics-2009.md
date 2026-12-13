@@ -13,7 +13,7 @@ Did you know how the election for a <a href="http://en.wikipedia.org/wiki/Nobel_
 
 <iframe width="512" height="288" src="//www.youtube.com/embed/8Nt1or4tHD4" frameborder="0" allowfullscreen></iframe>
 
-I've found this clip via <a href="http://forschungspreisen.de/post/30594203694/nobelpreis-2009-ccd-und-glasfaseroptik-wie">forschungspreisen.de</a>, a german blog about science.
+I've found this clip via <a href="https://web.archive.org/web/20130730110251/http://forschungspreisen.de/post/30594203694/nobelpreis-2009-ccd-und-glasfaseroptik-wie">forschungspreisen.de</a>, a german blog about science.
 
 <h2>See also</h2>
 <ul>

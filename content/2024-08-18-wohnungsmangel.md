@@ -185,11 +185,11 @@ fünftgrößte Stadt Deutschlands:
 [^1]: [Statistik untergebrachter wohnungsloser Personen](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Wohnungslosigkeit/_inhalt.html) via Destatis, 15.07.2024.
 [^2]: [Schätzung zur Anzahl der Wohnungslosen in Deutschland von 1995 bis 2022](https://de.statista.com/statistik/daten/studie/36350/umfrage/anzahl-der-wohnungslosen-in-deutschland-seit-1995/) via Statista, 20.02.2024.
 [^3]: [Wohnungslosenbericht 2022](https://www.bmwsb.bund.de/SharedDocs/downloads/Webs/BMWSB/DE/veroeffentlichungen/pm-kurzmeldung/wohnungslosenbericht-2022.html) via Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen, 2022.
-[^4]: Sophie Menner: [Leerstand in Bayern trotz Wohnungsnot: Wie passt das zusammen?](https://www.br.de/nachrichten/bayern/leerstand-in-bayern-und-wohnungsnot-wie-passt-das-zusammen,UIa6oLh) via BR24, 28.09.2024.
+[^4]: Sophie Menner: [Leerstand in Bayern trotz Wohnungsnot: Wie passt das zusammen?](https://web.archive.org/web/20240928151711/https://www.br.de/nachrichten/bayern/leerstand-in-bayern-und-wohnungsnot-wie-passt-das-zusammen,UIa6oLh) via BR24, 28.09.2024.
 [^5]: [Seit 1950 wurden in der Bundesrepublik Deutschland durchschnittlich 405 000 neue Wohnungen pro Jahr fertiggestellt](https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/06/PD23_N041_31.html) via Destatis, 29.06.2023.
 [^6]: [0,3 % weniger fertiggestellte Wohnungen im Jahr 2023](https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/05/PD24_203_31121.html) via Destatis, 23.05.2024.
 [^7]: [Wahlprogramm 2021, CDU/CSU](https://www.cdu.de/artikel/ein-guter-plan-fuer-deutschland) via CDU, 2021.
 [^8]: [Grünes Wahlprogramm zur Bundestagswahl 2021](https://www.gruene.de/artikel/wahlprogramm-zur-bundestagswahl-2021) via Bündnis 90/Die Grünen, 2021.
-[^9]: [Anzahl der Studierenden an Hochschulen in Deutschland in den Wintersemestern von 2002/2003 bis 2023/2024](https://de.statista.com/statistik/daten/studie/221/umfrage/anzahl-der-studenten-an-deutschen-hochschulen/) via Statista, abgerufen am 27.09.2026.
+[^9]: [Anzahl der Studierenden an Hochschulen in Deutschland in den Wintersemestern von 2002/2003 bis 2023/2024](https://web.archive.org/web/20240825185257/https://de.statista.com/statistik/daten/studie/221/umfrage/anzahl-der-studenten-an-deutschen-hochschulen/) via Statista, abgerufen am 27.09.2026.
 [^10]: Christoph Manus: [Viel mehr Wohngeld ausgezahlt in Frankfurt](https://www.fr.de/frankfurt/viel-mehr-wohngeld-ausgezahlt-in-frankfurt-92879414.html) via Frankfurter Rundschau, 08.03.2024.
 [^11]: [Bauen und Wohnen](https://frankfurt.de/service-und-rathaus/daten-informationen-wissen/themen/bauen-und-wohnen) via Stadt Frankfurt am Main, abgerufen am 27.09.2026 (Datenstand 2021).

@@ -106,7 +106,7 @@ ein HDMI-VGA-Adapter könnte nötig sein, wenn ihr nur einen VGA-Anschluss habt.
 ## Freizeit
 
 * [Seilgarten](http://www.greifswaldseil.de/)
-* [Boulderhalle](http://greifsbloc.jimdo.com/): Zwar ist die Halle recht klein,
+* [Boulderhalle](https://web.archive.org/web/20160412210157/http://greifsbloc.jimdo.com/): Zwar ist die Halle recht klein,
   aber sie hat ein interessantes Flair. Gerade für Anfänger gibt es mehr als
   genug Routen, aber man sollte nichts Vergleichbares wie in Karlsruhe / München
   erwarten. Die Halle ist ziemlich versteckt.

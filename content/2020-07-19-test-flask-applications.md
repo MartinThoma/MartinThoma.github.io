@@ -255,7 +255,7 @@ def test_main_route_status_code(client) -> None:
 
 For this reason, make sure that you call each route at least once.
 
-To my knowledge, there is not a lot more you can do without getting creative. Let’s hope [Stack Overflow knows more](https://stackoverflow.com/q/62970759/562769).
+To my knowledge, there is not a lot more you can do without getting creative.
 
 ### Testing the Template Context
 

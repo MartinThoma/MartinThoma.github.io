@@ -188,7 +188,7 @@ Als Daumenregel: Anzahl Quadratmeter des Raumes ⋅ 80 W/m² = Benötigte Heizle
 Besser: Heizlastberechnung
 
 ## Förderung
-Liste der förderfähigen Wärmepumpenanlagen: [bafa.de/…/beg\_waermepumpen\_anlagenliste.html](https://www.bafa.de/SharedDocs/Downloads/DE/Energie/beg_waermepumpen_anlagenliste.html)
+Liste der förderfähigen Wärmepumpenanlagen: [bafa.de/…/beg\_waermepumpen\_anlagenliste.html](https://web.archive.org/web/20240525033111/https://www.bafa.de/SharedDocs/Downloads/DE/Energie/beg_waermepumpen_anlagenliste.html)
 
 
 Förderung über Umfeldmaßnahme (bis zu 40%, max. 60k€ pro Kalenderjahr!)
@@ -210,7 +210,7 @@ Zuerst Antrag stellen!!!!!
 
 Etherea CS-Z35ZKEW + CU-Z35ZKE:
 
-* [1238€](https://www.climamarket.eu/de/split-panasonic-cs-z35xkew-cu-z35xke)
+* [1238€](https://web.archive.org/web/20240422063832/https://www.climamarket.eu/de/split-panasonic-cs-z35xkew-cu-z35xke)
 * SEER / SCOP: 9.50 / 5.20
 * Heizleistung: 4.0 kW
 * Empfohlene Fläche: 25 - 35 m²
@@ -221,11 +221,11 @@ Etherea CS-Z35ZKEW + CU-Z35ZKE:
 ### LG
 
 * [LG ThinQ Android App](https://play.google.com/store/apps/details?id=com.lgeha.nuts&hl=en_US)
-* [LG AC Smart Diagnosis](https://play.google.com/store/apps/details?id=com.lge.android.rac.buzzer&hl=de&gl=US)
+* [LG AC Smart Diagnosis](https://web.archive.org/web/20240906064340/https://play.google.com/store/apps/details?id=com.lge.android.rac.buzzer)
 
 LG Inverter, Deluxe Dualcool, Wandgeräte, DC12RH NSJ + DC12RH UL2:
 
-* [2950 €](https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/lg-inverter-deluxe-dualcool-wandgeraete-dc12rh-nsj-dc12rh-ul2-fuer-ca-25m-35m-inkl-montage.html) mit Montage
+* 2950 € mit Montage
 * SCOP: 4.6
 * SEER: 7.6
 * Nennheizleistung 4.0 kW
@@ -243,7 +243,7 @@ LG Inverter, Deluxe Dualcool, Wandgeräte, DC12RH NSJ + DC12RH UL2:
 
 Wind-Free Elite AR09CXCAAWKN + AR09TXCAAWKX:
 
-* [2162€](https://www.klimaworld.com/samsung-monosplit-klimaanlage-wind-free-elite-2-5-kw.html)
+* [2162€](https://web.archive.org/web/20240420074049/https://www.klimaworld.com/samsung-monosplit-klimaanlage-wind-free-elite-2-5-kw.html)
 * SCOP: 5.1 (-15 °C bis 24 °C)
 * SEER: 8.8 (-10 °C bis 46 °C)
 * Mit Bewegungssensor, [Produktseite](https://www.samsung.com/at/business/climate/windfree/)
@@ -260,7 +260,7 @@ Wind-Free Elite AR09CXCAAWKN + AR09TXCAAWKX:
 
 Edge RAS-B13G3KVSG-E + RAS-13J2AVSG-E1
 
-* [1146€](https://www.climamarket.eu/de/split-toshiba-edge-w-13)
+* [1146€](https://web.archive.org/web/20240422053609/https://www.climamarket.eu/de/split-toshiba-edge-w-13)
 * SEER / SCOP: 8.6 / 5.10
 * Heizleistung: 4.2 kW
 * Kältemittel: R-32
@@ -332,7 +332,7 @@ MUZ/MSZ-LN35VG2:
 
 **MUZ/MSZ-LN35VG**
 
-* [1713€](https://www.climamarket.eu/de/mitsubishi-electric-split-msz-ln35vgw) - [1851€](https://www.climamarket.eu/de/mitsubishi-electric-split-msz-ln35vgv) - [2800€](https://kuehlungsprofi.de/produkt/split-klimaanlage-mitsubishi-electric-msz-ln35vgv-muz-ln35vg/)
+* [1713€](https://www.climamarket.eu/de/mitsubishi-electric-split-msz-ln35vgw) - [1851€](https://www.climamarket.eu/de/mitsubishi-electric-split-msz-ln35vgv) - [2800€](https://web.archive.org/web/20240421174859/https://kuehlungsprofi.de/produkt/split-klimaanlage-mitsubishi-electric-msz-ln35vgv-muz-ln35vg/)
 * SEER / SCOP: 9.5 / 6.7 🤯
 * Heizleistung: 4.0kW
 * Kältemittel: R-32
@@ -372,7 +372,7 @@ SOYAL 12 GWH12AKC-K6DNA1A
 ### Giatsu
 
 
-* [376€](https://www.climamarket.eu/de/split-klimaanlage-giatsu-gia-s12ar2b-r32-i-gia-s12ar2b-r32-o)
+* 376€
 * SEER / SCOP: 6.1 / 4.0
 * Heizleistung: 3.80 kW
 * Kältemittel: R-32
@@ -397,14 +397,14 @@ SOYAL 12 GWH12AKC-K6DNA1A
     * Mitarbeiter: 88.698
     * Umsatz: 23 Mrd. Euro (2021)
 * Control:
-    * [Android App](https://play.google.com/store/apps/details?id=eu.daikin.remoapp&hl=de&gl=US)
+    * [Android App](https://web.archive.org/web/20220504153713/https://play.google.com/store/apps/details?id=eu.daikin.remoapp&hl=de&gl=US)
     * [Home Assistant](https://www.home-assistant.io/integrations/daikin/):
       Daikin has removed their local API in newer products. They offer a cloud
       API accessible only under NDA, which is incompatible with open source.
 * Modellbezeichnungen, z.B. FTXP35N5V1B / RXJ20A5V1B ([Nomenclature](https://www.daikinac.com/content/assets/Uploads/PM-DCRG.pdf)):
     * Reihe
         * [Perfera](https://www.daikin.de/de_de/privatkunden/produkte-und-beratung/produktkategorien/waermepumpen/luft-luft-waermepumpen/perfera-wandgeraet.html): Seit 2021 auf dem Markt
-        * [Perfera Cold Region](https://www.daikin.de/de_de/privatkunden/produkte-und-beratung/produktkategorien/waermepumpen/luft-luft-waermepumpen/perfera-wandgeraet-cold-region.html)
+        * [Perfera Cold Region](https://web.archive.org/web/20231003180558/https://www.daikin.de/de_de/privatkunden/produkte-und-beratung/produktkategorien/waermepumpen/luft-luft-waermepumpen/perfera-wandgeraet-cold-region.html)
         * [Stylish](https://www.daikin.de/de_de/privatkunden/produkte-und-beratung/produktkategorien/waermepumpen/luft-luft-waermepumpen/stylish.html): Seit 2017 auf dem Markt, Reddot Award; standardmäßig mit einem Online Controller ausgestattet; Thermo-und Bewegungssensor
         * [Ururu Sarara](https://www.daikin.de/de_de/privatkunden/produkte-und-beratung/produktkategorien/waermepumpen/luft-luft-waermepumpen/ururu-sarara.html): Markteinführung 2018; Entfeuchtung, selbstreinigender Filter
         * [Comfora](https://www.daikin.de/de_de/privatkunden/produkte-und-beratung/produktkategorien/klimaanlagen/comfora.html): Seit 2018 auf dem Markt
@@ -465,7 +465,7 @@ FTXP35N5V1B + RXP35M:
 
 FTXJ20A2V1BW + RXJ20A5V1B:
 
-* [3292€](https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/daikin-inverter-emura3-wandgeraet-ftxj20mw-rxj20m-fuer-ca-10m-20m-inkl-montage.html) inkl. Montage
+* 3292€ inkl. Montage
 * SCOP (-10°C): 5.15
 * Heizleistung: 2.02kW
 * SEER: 8.75
@@ -473,7 +473,7 @@ FTXJ20A2V1BW + RXJ20A5V1B:
 
 FTXJ25AW + RXJ25M:
 
-* [3750€](https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/daikin-inverter-emura3-wandgeraet-ftxj25mw-rxj25m-fuer-ca-15m-25m-inkl-montage.html) inkl. Montage
+* 3750€ inkl. Montage
 * SCOP (-10°C): 5.15 (A+++)
 * SEER: 8.74
 * Deklarierte Leistung bei -10 °C: 2.07 kW
@@ -500,7 +500,7 @@ FTXJ35AB + RXJ35A:
 
 FTXA20+RXA20A9:
 
-[1890€](https://www.klimaworld.com/daikin-stylish-klimaanlage-ftxa20-rxa20a-2-0-kw.html)
+[1890€](https://web.archive.org/web/20240420062209/https://www.klimaworld.com/daikin-stylish-klimaanlage-ftxa20-rxa20a-2-0-kw.html)
 
 * SCOP: 5.15 (A+++)
 * SEER: 8.75
@@ -508,28 +508,28 @@ FTXA20+RXA20A9:
 
 FTXA25+RXA25A9:
 
-* [2090€](https://www.klimaworld.com/daikin-stylish-klimaanlage-set-ftxa25-rxa25a-2-5-kw.html)
+* [2090€](https://web.archive.org/web/20240420064947/https://www.klimaworld.com/daikin-stylish-klimaanlage-set-ftxa25-rxa25a-2-5-kw.html)
 * SCOP (-10°C): 5.15 (A+++)
 * SEER: 8.74
 * Energieleistung Heizen G in kW: 3.0 kW
 
 FTXA25BS + RXA25A:
 
-* [3640€](https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/daikin-inverter-stylish-wandgeraet-ftxa25bs-rxa25a-fuer-ca-15m-25m-inkl-montage.html) inkl. Montage
+* 3640€ inkl. Montage
 * SCOP (-10°C): 5.15 (A+++)
 * SEER: 8.74
 * Deklarierte Leistung bei -10 °C: 2.3 kW
 
 FTXA25BB + RXA25A:
 
-* [3580€](https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/daikin-inverter-stylish-wandgeraet-ftxa25bb-rxa25a-fuer-ca-15m-25m-inkl-montage.html) inkl. Montage
+* [3580€](https://web.archive.org/web/20230130045810/https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/daikin-inverter-stylish-wandgeraet-ftxa25bb-rxa25a-fuer-ca-15m-25m-inkl-montage.html) inkl. Montage
 * SCOP (-10°C): 5.15 (A+++)
 * SEER: 8.74
 * Deklarierte Leistung bei -10 °C: 2.3 kW
 
 FTXA35+RXA35A9:
 
-* [2390€](https://www.klimaworld.com/daikin-stylish-klimaanlage-set-ftxa35-rxa35a-3-4-kw.html)
+* [2390€](https://web.archive.org/web/20240420074718/https://www.klimaworld.com/daikin-stylish-klimaanlage-set-ftxa35-rxa35a-3-4-kw.html)
 * SCOP (-10°C): 5.15 (A+++)
 * SEER: 8.73 (A+++)
 * Energieleistung Heizen G in kW: 4.0 kW
@@ -557,7 +557,7 @@ FTXM25R+RXM25R9
 
 FTXM35R+RXM35R9
 
-* [1196€](https://www.climamarket.eu/de/split-klimaanlage-daikin-ftxm35r-rxm35r) - [1636€](https://www.klimaworld.com/catalog/product/view/id/87937/s/daikin-professional-r-32-klimaanlage-set-ftxm35n-rxm35n9-3-4-kw/) bzw. [3065 €](https://www.klimageraete24.com/klimaanlagen--klimageraete--inverter--vrv--heizen--waermepumpen-/klimaanlage-mit-montage/daikin-inverter-perfera-wandgeraet-ftxm35r-rxm35r-fuer-ca-25m-35m-inkl-montage.html) mit Montage
+* [1196€](https://www.climamarket.eu/de/split-klimaanlage-daikin-ftxm35r-rxm35r) - [1636€](https://web.archive.org/web/20240420080203/https://www.klimaworld.com/catalog/product/view/id/87937/s/daikin-professional-r-32-klimaanlage-set-ftxm35n-rxm35n9-3-4-kw/) bzw. 3065 € mit Montage
 * SCOP (-10°C): 5.1 (A+++)
 * SEER: 8.65 (A+++)
 * Energieleistung Heizen G in kW: 4.0 kW
@@ -576,7 +576,7 @@ FTXTM30R+RXTM30R:
 
 FTXTM40R + RXTM40R:
 
-* [1969€](https://www.breeze24.com/klimaanlagen/klimaanlage-sets/monosplit-und-multisplit-set/monosplit/wandgeraet/daikin-set-wandgeraet-perfera-cold-region-4-0-kw-ftxtm40r-rxtm40r-hyper-heating-r32) - [2427€](https://www.klimaworld.com/daikin-r32-klimaanlage-perfera-cold-region-ftxtm40m-rxtm40n-4-0-kw.html)
+* 1969€ - [2427€](https://www.klimaworld.com/daikin-r32-klimaanlage-perfera-cold-region-ftxtm40m-rxtm40n-4-0-kw.html)
 * SCOP: 5.3 (A+++)
 * SEER: 7.7 (A++)
 * Energieleistung Heizen G: 4.0 kW
@@ -590,7 +590,7 @@ FTXTM40R+RXTM40R: [2427€](https://www.klimaworld.com/daikin-r32-klimaanlage-pe
 
 FTXZ25N+RXZ25N:
 
-* [3530€](https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-ftxz35n-rxz35n-5kw-mit-quick-connect-1.html) mit Quick-Connect
+* [3530€](https://web.archive.org/web/20240420071237/https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-ftxz35n-rxz35n-5kw-mit-quick-connect-1.html) mit Quick-Connect
 * **SCOP: 5.9**
 * **SEER: 9.54**
 * Energieleistung Heizen G: 3.6 kW
@@ -599,7 +599,7 @@ FTXZ25N+RXZ25N:
 
 FTXZ35N+RXZ35N:
 
-* [3838€](https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-ftxz35n-rxz35n-5kw-mit-quick-connect.html) mit Quick-Connect
+* [3838€](https://web.archive.org/web/20240420071945/https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-ftxz35n-rxz35n-5kw-mit-quick-connect.html) mit Quick-Connect
 * SCOP: 5.73
 * SEER: 9
 * Energieleistung Heizen G: 5.0 kW
@@ -608,7 +608,7 @@ FTXZ35N+RXZ35N:
 
 FTXZ50N+RXZ50N:
 
-* [3993€](https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-r-32-ftxz50n-rxz50n-5kw.html) ([4438€ mit Quick-Connect](https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-ftxz50n-rxz50n-5kw-mit-quick-connect.html))
+* [3993€](https://web.archive.org/web/20240420074139/https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-r-32-ftxz50n-rxz50n-5kw.html) ([4438€ mit Quick-Connect](https://web.archive.org/web/20240420063926/https://www.klimaworld.com/daikin-klimaanlage-ururu-sarara-ftxz50n-rxz50n-5kw-mit-quick-connect.html))
 * SCOP: 5.5
 * SEER: 8.6
 * Energieleistung Heizen G: 5.0 kW

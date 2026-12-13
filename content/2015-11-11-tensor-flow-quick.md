@@ -71,7 +71,7 @@ export CUDA_HOME=/usr/local/cuda
 The following code can be used to check if your Tensor Flow installation is
 working. You have to have the [`get_mnist_data_tf.py`](https://gist.github.com/MartinThoma/f37150d0c521f598b08a)
 in the same directory as the following script. I've - more or less - directly
-copied it from [the tutorial](http://tensorflow.org/tutorials/mnist/pros/index.md).
+copied it from the TensorFlow tutorial "Deep MNIST for Experts".
 Just execute the script below and see if it finishes without throwing errors.
 
 ```python
@@ -191,7 +191,7 @@ Not sure:
   misleading or the documentation / Google search is not that good. In the
   whitepaper they write something about LSTM models, but I couldn't find any docs
   about that. Only by manually going through the manual,
-  [I found it](http://tensorflow.org/tutorials/recurrent/index.md))
+  I found it)
 
 
 Not so nice:
@@ -219,7 +219,7 @@ Not so nice:
   [PEP8](https://www.python.org/dev/peps/pep-0008/#descriptive-naming-styles),
   a single trailing underscore is used by convention to avoid conflicts with
   Python keywords.
-* A mixture of different styles as pointed out on [Cedric's Blog](http://beust.com/weblog/2015/11/09/tensorflows-rough-exterior/)
+* A mixture of different styles as pointed out on [Cedric's Blog](https://web.archive.org/web/20151114235602/http://beust.com/weblog/2015/11/09/tensorflows-rough-exterior/)
 
 
 ## Videos

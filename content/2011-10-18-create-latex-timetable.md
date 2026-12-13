@@ -11,7 +11,7 @@ featured_image: 2012/01/latex-logo.png
 ---
 LaTeX is a quite cool document markup language and document preparation system. You can easily create mathematical formulas.
 
-Today I've created a LaTeX timetable. Well, to be honest I have only used the timetable package from Pascal Gwosdek found on <a href="http://www.planetk.de/index.php/Stundenplan">planetk.de</a>.
+Today I've created a LaTeX timetable. Well, to be honest I have only used the timetable package from Pascal Gwosdek found on <a href="https://web.archive.org/web/20110621082232/http://www.planetk.de/index.php/Stundenplan">planetk.de</a>.
 
 Here is the LaTeX-Code:
 

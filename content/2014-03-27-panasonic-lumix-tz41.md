@@ -279,6 +279,6 @@ This is the reason why <meta itemprop="author" property="v:reviewer" content="Ma
 
 Good German resources are:
 
-* [Chip.de](http://www.chip.de/artikel/Panasonic-Lumix_DMC-TZ41-Digitalkamera-Test_60063203.html): A review with some comparisons to other cameras.
+* [Chip.de](https://web.archive.org/web/20140122232700/http://www.chip.de/artikel/Panasonic-Lumix_DMC-TZ41-Digitalkamera-Test_60063203.html): A review with some comparisons to other cameras.
 * [Panasonic Lumix DMC-TZ41 - Mein Fazit](https://www.youtube.com/watch?v=4v2vLMihcOg):
   A very detailed video review.

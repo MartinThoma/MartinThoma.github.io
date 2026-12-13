@@ -385,7 +385,7 @@ tried that one.
 
 ## See also
 
-* [Python test cheatsheet](https://www.pythonsheets.com/notes/python-tests.html)
+* [Python test cheatsheet](https://web.archive.org/web/20180830043528/https://www.pythonsheets.com/notes/python-tests.html)
 * The Hitchhiker’s Guide to Python: [Testing Your Code](http://docs.python-guide.org/en/latest/writing/tests/)
 
 

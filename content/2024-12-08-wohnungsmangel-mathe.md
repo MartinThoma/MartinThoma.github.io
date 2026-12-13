@@ -42,7 +42,7 @@ Leider sind diese nicht gleichmäßig verteilt:
 Schaut man sich z.B. nur Nordrhein-Westfalen (NRW) an:
 
 * 18.190.422 [Einwohner in NRW](https://de.wikipedia.org/wiki/Nordrhein-Westfalen)
-* [9,1 Millionen Wohnungen](https://www.mieterbund-nrw.de/startseite/news-details/leerstand-wohnungen)
+* [9,1 Millionen Wohnungen](https://web.archive.org/web/20250102051526/https://www.mieterbund-nrw.de/startseite/news-details/leerstand-wohnungen)
     * Davon 310.000 am Stichtag leerstehend
     * Davon ca. 48% mehr als ein Jahr ungenutzt
         * 24% der Wohnungen wegen Baumaßnahmen oder Sanierungen ungenutzt

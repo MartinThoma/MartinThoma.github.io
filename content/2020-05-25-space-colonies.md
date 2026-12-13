@@ -393,7 +393,7 @@ chlorine.
 [^16]: Erika K. Carlson: [Making air from Moon dust: Scientists create a prototype oxygen plant](https://astronomy.com/news/2020/01/how-to-make-air-from-moondust), 2020.
 [^17]: Mike Wall: [Water Ice Confirmed on the Surface of the Moon for the 1st Time!](https://www.space.com/41554-water-ice-moon-surface-confirmed.html), 2018.
 [^18]: Anna-Lisa Paul, Stephen M. Elardo, Robert Ferl: [Plants grown in Apollo lunar regolith present stress-associated transcriptomes that inform prospects for lunar exploration](https://www.nature.com/articles/s42003-022-03334-8) via Communications Biology, 12.05.2022.
-[^19]: [Moon Village](https://www.esa.int/About_Us/Ministerial_Council_2016/Moon_Village) via ESA, accessed 11.10.2026.
+[^19]: [Moon Village](https://web.archive.org/web/20200527042033/http://www.esa.int/About_Us/Ministerial_Council_2016/Moon_Village) via ESA, accessed 11.10.2026.
 [^20]: Craig C. Patten: [How long would a trip to Mars take?](https://web.archive.org/web/20041025234722/http://image.gsfc.nasa.gov/poetry/venus/q2811.html) via NASA IMAGE (archived), 2004.
 [^21]: David R. Williams: [Mars Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html) and [Earth Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html) via NASA Space Science Data Coordinated Archive, accessed 11.10.2026.
 [^22]: [How bad are the dust storms on Mars?](http://coolcosmos.ipac.caltech.edu/ask/77-How-bad-are-the-dust-storms-on-Mars-)

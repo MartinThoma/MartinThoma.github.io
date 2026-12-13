@@ -67,9 +67,7 @@ def do_b(...):
     ...
 ```
 
-You can see this in the clean code movement:
-
-[**Stop Writing Code Comments** *“Clean code should read like well-written prose.” — Robert C. Martin*](https://blog.usejournal.com/stop-writing-code-comments-28fef5272752)
+You can see this in the clean code movement, with articles titled “Stop Writing Code Comments” that quote Robert C. Martin: “Clean code should read like well-written prose.”
 
 However, there are some cases where you do need code comments. For example when you write code because you need to deal with a bug in third-party software. Or when some part of the code is necessary, but you don’t quite understand why.
 

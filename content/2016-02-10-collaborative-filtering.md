@@ -55,6 +55,4 @@ back.
 ## Material
 
 * Salakhutdinov, Mnih and Hinton: [Restricted Boltzmann machines for collaborative filtering](http://www.cs.toronto.edu/~rsalakhu/papers/rbmcf.pdf). In Proceedings of the 24th international conference on Machine learning, 2007.
-* Hinton: [5. RBMs for Collaborative Filtering
-](https://www.youtube.com/watch?v=fzAuXMg_7n4) on YouTube. 9th of November 2013.
 * [Netflix Prize Data Set](http://academictorrents.com/details/9b13183dc4d60676b773c9e2cd6de5e5542cee9a)

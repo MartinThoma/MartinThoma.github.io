@@ -97,7 +97,7 @@ Python packages are distributed in two relevant flavors: **Source distributions*
 
 ### Built Distributions
 
-A **built distribution** can either be in the [egg format](https://setuptools.readthedocs.io/en/latest/formats.html) (deprecated) or in the [wheels format](https://www.python.org/dev/peps/pep-0427/). There is no reason to use/build eggs anymore; use and build just wheels. The wheels format is newer and learned from shortcomings of the egg format. Wheels is specified in [PEP 427](https://www.python.org/dev/peps/pep-0427/).
+A **built distribution** can either be in the [egg format](https://web.archive.org/web/20191007230020/https://setuptools.readthedocs.io/en/latest/formats.html) (deprecated) or in the [wheels format](https://www.python.org/dev/peps/pep-0427/). There is no reason to use/build eggs anymore; use and build just wheels. The wheels format is newer and learned from shortcomings of the egg format. Wheels is specified in [PEP 427](https://www.python.org/dev/peps/pep-0427/).
 
 ### Source Distributions
 
@@ -438,6 +438,6 @@ The following is mostly taken from Wikipedia and <a href="https://docs.python.or
 * [Comparison with Rust and Ruby](https://github.com/pypa/pipfile/issues/27#issuecomment-262264222), 22.11.2016.
 * [Why to keep requirements.txt + pip-compile and not go to pipenv + Pipfile](https://github.com/jazzband/pip-tools/issues/679#issuecomment-418251444)
 * [Managing Application Dependencies](https://packaging.python.org/tutorials/managing-dependencies/#managing-dependencies): poetry, hatch, pip-tools
-* [A Practical Guide to Using Setup.py](https://blog.godatadriven.com/setup-py)
+* [A Practical Guide to Using Setup.py](https://web.archive.org/web/20190921115613/https://blog.godatadriven.com/setup-py)
 * [Wheel vs Egg](https://packaging.python.org/en/latest/discussions/package-formats/)
 * [The Many Layers of Packaging](http://sedimental.org/the_packaging_gradient.html)

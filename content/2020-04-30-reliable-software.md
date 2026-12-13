@@ -89,7 +89,7 @@ the programming language if they are possible at all.
 * **Partial Change**: You adjusted one part, but you needed to make the same change somewhere else. For example, this could happen when you define on which port your application should run. You change it in the application code, but not in the Dockerfile / docker-compose.yml.
 * **Unicode**: [Bush hid the facts](https://en.wikipedia.org/wiki/Bush_hid_the_facts)
 * **Timezones**: Which timezone was used? What is the difference between a timezone and an offset? Can I use UTC everywhere? Those questions are answered in <a href="https://zenodo.org/record/1443533#.XqCJcvIzYdg">What every developer should know about time</a>. As a very brief guideline: Usually it is fine to use UTC in ISO-8601 format for server-side events. For client-side events, it is often desirable that you store the local time in ISO-8601 with the timezone as a string in two fields.
-* **Floating-point comparisons**: Don't use <code>if (a == b)</code>, but <code>if (abs(a-b) < epsilon)</code>. See <a href="https://www.itu.dk/~sestoft/bachelor/IEEE754_article.pdf">What Every Computer Scientist Should Know About Floating-Point Arithmetic</a>
+* **Floating-point comparisons**: Don't use <code>if (a == b)</code>, but <code>if (abs(a-b) < epsilon)</code>. See <a href="https://web.archive.org/web/20200627082114/https://www.itu.dk/~sestoft/bachelor/IEEE754_article.pdf">What Every Computer Scientist Should Know About Floating-Point Arithmetic</a>
 * **Type mismatches**:
     * Null: You expect an object of class Foo, but got a NULL pointer.
     * Sub-ranges: You expect a positive integer, but got zero.
@@ -485,7 +485,7 @@ If it is an API:
     * [Fault tolerance](https://en.wikipedia.org/wiki/Fault_tolerance)
 * Stack Exchange:
     * [Understanding what Fault, Error and Failure mean](https://stackoverflow.com/q/6323049/562769)
-* Algirdas Avizienis, Jean-Claude Laprie, Brian Randell, and Carl Landwehr: [Basic Concepts and Taxonomy of Dependable and Secure Computing](https://www.nasa.gov/pdf/636745main_day_3-algirdas_avizienis.pdf) in IEEE Transactions on Dependable and Secure Computing, 2004.
+* Algirdas Avizienis, Jean-Claude Laprie, Brian Randell, and Carl Landwehr: [Basic Concepts and Taxonomy of Dependable and Secure Computing](https://web.archive.org/web/20200325045054/https://www.nasa.gov/pdf/636745main_day_3-algirdas_avizienis.pdf) in IEEE Transactions on Dependable and Secure Computing, 2004.
 * Igor Perikov: [5 patterns to make your microservice fault-tolerant](https://itnext.io/5-patterns-to-make-your-microservice-fault-tolerant-f3a1c73547b3), 2020-01-08.
 
 ## Footnotes

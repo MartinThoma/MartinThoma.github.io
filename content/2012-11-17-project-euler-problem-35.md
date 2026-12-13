@@ -85,7 +85,7 @@ def getPrimesBelowN(n=1000000):
 
 This solution does not need to search for <code>noPrime</code>, it simply jumps there in the list.
 
-A generator version of the sieve of Eratosthenes can be found on <a href="http://code.activestate.com/recipes/117119-sieve-of-eratosthenes/">code.activestate.com</a>.
+A generator version of the sieve of Eratosthenes can be found on <a href="https://web.archive.org/web/20100523063003/http://code.activestate.com/recipes/117119-sieve-of-eratosthenes/">code.activestate.com</a>.
 
 <h3>isCircularPrime</h3>
 Rotating the digits of a number is the same as cutting the number into two pieces and switching the position of the pieces:

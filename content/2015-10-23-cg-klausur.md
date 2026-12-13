@@ -962,7 +962,6 @@ aber auch nicht :-/)
 
 * [Vorlesungswebsite](http://cg.ivd.kit.edu/lehre/ws2015/cg/index.php)
 * [Übungswebsite](http://cg.ivd.kit.edu/lehre/ws2015/cg/uebung.php)
-* [E-Mail-Verteiler](https://lists.ira.uni-karlsruhe.de/mailman/listinfo/cg.cg)
 * [Inoffizielle Musterlösungen](https://github.com/MartinThoma/KIT-Musterloesungen) für die Altklausuren
 
 Siehe auch
@@ -977,7 +976,7 @@ Siehe auch
 * [A Primer on Bézier Curves](http://pomax.github.io/bezierinfo/)
 * StackExchange:
     * [What is the worst case time complexity for intersection tests with BVHs?](http://cs.stackexchange.com/q/53986/2914)
-    * [Ray Tracing vs Rasterization](http://stackoverflow.com/q/15078820/562769)
+    * [Ray Tracing vs Rasterization](https://web.archive.org/web/20140809134002/http://stackoverflow.com/questions/15078820/ray-tracing-vs-rasterization)
 * Íñigo Quílez: [Raymarching Distance Fields](http://iquilezles.org/www/articles/raymarchingdf/raymarchingdf.htm)
 
 Software
@@ -985,7 +984,7 @@ Software
 * OpenGL
     * OpenGL [Tutorial 3 : Matrices](http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/)
     * [OpenGL Cheat Sheet](https://www.khronos.org/files/opengl45-quick-reference-card.pdf)
-    * [glBegin](https://wiki.delphigl.com/index.php/glBegin) / [2](https://www.opengl.org/sdk/docs/man2/xhtml/glBegin.xml)
+    * [glBegin](https://www.opengl.org/sdk/docs/man2/xhtml/glBegin.xml)
 * [Terragen](http://planetside.co.uk/products/terragen3): Erzeugung von Landschaften
 * [xfrog](http://xfrog.com/): Erzeugung von Pflanzen
 
@@ -1002,7 +1001,7 @@ Es gibt Übungsblätter und Übungen, aber keine Tutorien und keine Bonuspunkte.
 
 Um das Modul zu bestehen, wird der Übungsschein benötigt. Für den Übungsschein
 benötigt man 60% der Punkte der Übungsblätter. Die Übungsblätter werden über
-[submit.ivd.kit.edu](https://submit.ivd.kit.edu/main/index.php) eingereicht.
+`submit.ivd.kit.edu` eingereicht.
 Die Übungsblätter erscheinen alle 2&nbsp;Wochen. Es gibt also min.
 6&nbsp;Übungsblätter und min. 120&nbsp;Punkte. Die Deadline ist Montag, 11:00.
 

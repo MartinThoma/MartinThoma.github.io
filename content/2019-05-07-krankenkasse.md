@@ -177,7 +177,7 @@ The comparison is in German, because I'm too lazy to translate it.
     </tr>
     <tr>
         <td><a href="https://de.wikipedia.org/wiki/Kinderkrankengeld">Kinderkrankengeld</a></td>
-        <td style="background-color: #ffffcc;"><a href="https://www.bkk-herkules.de/leistungen/leistungen-von-a-z/krankengeld_bei_erkrankung_eines_kindes/">?</a></td>
+        <td style="background-color: #ffffcc;"><a href="https://web.archive.org/web/20170816023649/http://www.bkk-herkules.de/leistungen/leistungen-von-a-z/krankengeld_bei_erkrankung_eines_kindes/">?</a></td>
         <td style="background-color: #c9f8c9;" colspan="3"><a href="https://www.tk.de/techniker/service/leistungen-und-mitgliedschaft/schwangerschaft-und-familie/entlastung-fuer-familien/kinderkrankengeld-2001280">90% Netto, max 105.88 EUR/Tag</a>[^1]</td>
     </tr>
     <tr>
@@ -185,7 +185,7 @@ The comparison is in German, because I'm too lazy to translate it.
     </tr>
     <tr>
         <td style="background-color: #c9f8c9;"><a href="https://de.wikipedia.org/wiki/Krankengeld_(Deutschland)">Krankengeld</a></td>
-        <td style="background-color: #c9f8c9;"><a href="https://www.bkk-herkules.de/leistungen/leistungen-von-a-z/krankengeld/">min(70% Brutto, 90% Netto, 103.25 EUR/Tag)</a></td>
+        <td style="background-color: #c9f8c9;"><a href="https://web.archive.org/web/20190512135529/http://www.bkk-herkules.de/leistungen/leistungen-von-a-z/krankengeld/">min(70% Brutto, 90% Netto, 103.25 EUR/Tag)</a></td>
         <td style="background-color: #c9f8c9;"><a href="https://www.tk.de/techniker/service/leistungen-und-mitgliedschaft/leistungen/krankengeld/arbeitnehmer/hoehe-krankengeld-arbeitnehmer-2006214">min(70% Brutto, 90% Netto, 105.88 EUR/Tag)</a></td>
         <td style="background-color: #c9f8c9;">min(70% Brutto, 90% Netto, 105.88 EUR/Tag)</td>
         <td style="background-color: #c9f8c9;"><a href="https://www.aok.de/pk/bayern/inhalt/krankengeld-wie-viel-bekomme-ich-2/">min(70% Brutto, 90% Netto, 105.88 EUR/Tag)</a></td>

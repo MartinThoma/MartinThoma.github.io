@@ -85,7 +85,7 @@ digraph finite_state_machine {
 
 ## LaTeX
 
-If you want to draw finite-state machines with LaTeX, you might want to give [tikz](http://www.texample.net/tikz/examples/feature/automata-and-petri-nets/) a try.
+If you want to draw finite-state machines with LaTeX, you might want to give [tikz](https://web.archive.org/web/20111026074335/http://www.texample.net/tikz/examples/feature/automata-and-petri-nets/) a try.
 
 This is the most minimalistic version I could create. It is equivalent to the nondeterministic finite-state machine I've described above:
 
@@ -174,4 +174,4 @@ If you want to see some more fancy stuff, take a look at this example of a non-d
 
 - [DOT Node Shape reference](http://www.graphviz.org/doc/info/shapes.html)
 - [ubuntuusers.de](http://wiki.ubuntuusers.de/Graphviz) (German): Installation on Ubuntu
-- [Wikischool.de](http://www.wikischool.de/wiki/WikiSchool:Graphviz) (German): Many examples
+- [Wikischool.de](https://web.archive.org/web/20110906002703/http://www.wikischool.de/wiki/WikiSchool:Graphviz) (German): Many examples

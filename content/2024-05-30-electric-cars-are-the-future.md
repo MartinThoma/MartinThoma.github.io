@@ -25,7 +25,7 @@ Why 2060? Because legally no new ICE cars can be sold after 2035 in the EU and I
 
 ## Electric Cars are Cheaper 💸
 
-The **cost of operation** is lower because the engines are way more efficient. A BEV needs 97–198 Wh/km ([source](https://ev-database.org/car/1555/Tesla-Model-3#:~:text=Real%20Energy%20Consumption%20Estimation%20between%2097%20%2D%20198%20Wh%2Fkm)) whereas the 2024 VW Arteon needs 4 gallons / 100 miles (9.4 L/100 km, [source](https://www.fueleconomy.gov/feg/bymodel/2024_Volkswagen_Arteon.shtml)). I currently pay 0.26 €/kWh or 1.63 €/L gas in Germany. Meaning, the Tesla 3 is 0.025–0.05 €/km and the VW Arteon is 0.15 €/km. In other words, a BEV can drive 300–600 miles for the price of 100 miles of an ICE.
+The **cost of operation** is lower because the engines are way more efficient. A BEV needs 97–198 Wh/km ([source](https://web.archive.org/web/20240530024610/https://ev-database.org/car/1555/Tesla-Model-3#:~:text=Real%20Energy%20Consumption%20Estimation%20between%2097%20%2D%20198%20Wh%2Fkm)) whereas the 2024 VW Arteon needs 4 gallons / 100 miles (9.4 L/100 km, [source](https://www.fueleconomy.gov/feg/bymodel/2024_Volkswagen_Arteon.shtml)). I currently pay 0.26 €/kWh or 1.63 €/L gas in Germany. Meaning, the Tesla 3 is 0.025–0.05 €/km and the VW Arteon is 0.15 €/km. In other words, a BEV can drive 300–600 miles for the price of 100 miles of an ICE.
 
 Additionally, the taxes for owning a BEV are lower and insurance is about 25% cheaper, because there is less damage ([source](https://www.spiegel.de/auto/kfz-versicherung-elektroautos-lassen-sich-deutlich-billiger-versichern-als-verbrenner-a-011ead08-e76e-41d7-a5d4-c7df0d9e02d6)).
 
@@ -61,7 +61,7 @@ Nitrogen oxide is produced once the oil is burned in the cars ([source](https://
 
 Battery production of BEVs can be improved. Rare earth minerals are mined in countries that do not follow the same environmental and labor protection laws as Germany. However, the magnitude of this is way lower than the magnitude of ICE cars. Additionally, we have started to develop batteries that can reduce or even eliminate the need for problematic rare earth minerals ([source](https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/alternative-batterie-technologien-lithium-ionen-potenziale-herausforderungen.html)). ICE cars will always need a catalyst that also needs rare earth minerals ([source](https://eu.detroitnews.com/story/tech/2019/06/02/chinese-rare-earth-materials-used-widely/39533417/)).
 
-[Atmospheric particulate matter](https://en.wikipedia.org/wiki/Particulates) is another issue that BEVs don’t eliminate. The tires/brakes wear down and thus the particulate is emitted. However, the OECD study “[Non-exhaust Particulate Emissions from Road Transport](https://www.oecd.org/env/highlights-non-exhaust-particulate-emissions-from-road-transport.pdf)” (2020) finds:
+[Atmospheric particulate matter](https://en.wikipedia.org/wiki/Particulates) is another issue that BEVs don’t eliminate. The tires/brakes wear down and thus the particulate is emitted. However, the OECD study “[Non-exhaust Particulate Emissions from Road Transport](https://web.archive.org/web/20240117003121/https://www.oecd.org/env/highlights-non-exhaust-particulate-emissions-from-road-transport.pdf)” (2020) finds:
 
 > While electric vehicles are estimated to emit slightly less PM10 from non-exhaust sources than conventional vehicles, heavier-weight EVs are estimated to emit more PM2.5 than conventional vehicles.
 
@@ -142,8 +142,8 @@ If you’re curious about other countries' fossil phase-out plans:
 
 **Range anxiety** is the phenomenon, that people hesitate to buy electric cars because they worry that the range of a single charge isn’t good enough.
 
-* Tesla Model 3: [300–610 km](https://ev-database.org/car/1991/Tesla-Model-3)
-* Tesla Model Y: [250–510 km](https://ev-database.org/car/1743/Tesla-Model-Y)
+* Tesla Model 3: [300–610 km](https://web.archive.org/web/20240518223246/https://ev-database.org/car/1991/Tesla-Model-3)
+* Tesla Model Y: [250–510 km](https://web.archive.org/web/20240520061412/https://ev-database.org/car/1743/Tesla-Model-Y)
 * Tesla Model Y Long Range: [330–670 km](https://ev-database.org/car/2186/Tesla-Model-Y-Long-Range-RWD)
 * VW ID.3: [250–520 km](https://ev-database.org/car/1831/Volkswagen-ID3-Pro)
 
@@ -175,7 +175,7 @@ BEVs need electricity and the electric grid's capacity is limited. That means so
 However, that is nothing the end consumer should worry about:
 
 * Germany has one of the most stable grids in the world ([source](https://www.cleanenergywire.org/factsheets/germanys-electricity-grid-stable-amid-energy-transition))
-* Norway has a ton of BEVs ([source](https://www.theverge.com/2024/1/2/24022282/over-80-percent-of-new-cars-sold-in-norway-were-electric-in-2023)) and also a stable grid ([source](https://www.ceer.eu/documents/104400/-/-/e19caae8-95cf-f048-0664-0720228881bb))
+* Norway has a ton of BEVs ([source](https://www.theverge.com/2024/1/2/24022282/over-80-percent-of-new-cars-sold-in-norway-were-electric-in-2023)) and also a stable grid ([source](https://web.archive.org/web/20240419014036/https://www3.ceer.eu/documents/104400/-/-/e19caae8-95cf-f048-0664-0720228881bb))
 
 I’m not saying that nobody should worry about this. I’m saying I trust in the people whose job it is to take care of it.
 

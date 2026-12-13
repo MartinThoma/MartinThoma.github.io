@@ -10,18 +10,18 @@ tags: Google Code Jam, Python
 featured_image: 2012/04/code-jam-logo.png
 ---
 <ul>
-<li>Problem A (<a href="https://code.google.com/codejam/contest/2437488/dashboard#s=p0">Consonants</a>):
+<li>Problem A (<a href="https://web.archive.org/web/20130607164343/http://code.google.com/codejam/contest/2437488/dashboard#s=p0">Consonants</a>):
   <ul>
     <li>Small Set: 4305/4834 users (89%)</li>
     <li>Large Set: 1551/3778 users (41%)</li>
   </ul>
-<li>Problem B (<a href="https://code.google.com/codejam/contest/2437488/dashboard#s=p1">Pogo</a>):
+<li>Problem B (<a href="https://web.archive.org/web/20130607164343/http://code.google.com/codejam/contest/2437488/dashboard#s=p1">Pogo</a>):
   <ul>
     <li>Small Set: 2537/3129 users (81%)</li>
     <li>Large Set: 121/638 users (19%)</li>
   </ul>
 </li>
-<li>Problem C (<a href="https://code.google.com/codejam/contest/2437488/dashboard#s=p2">The Great Wall</a>):
+<li>Problem C (<a href="https://web.archive.org/web/20130607164343/http://code.google.com/codejam/contest/2437488/dashboard#s=p2">The Great Wall</a>):
   <ul>
     <li>Small Set: 934/1260 users (74%)</li>
     <li>Large Set: 74/330 users (22%)</li>

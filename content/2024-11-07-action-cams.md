@@ -73,7 +73,7 @@ waterproof and not made to be mounted on a helmet or handlebar.
 * **Display**: 2" touchscreen with 314 × 556 resolution, 700 cd/m² brightness
 * **Portability**: 179g, 139.7 x 42.2 x 33.5mm (W x H x D)
 * **Connectivity**: WiFi, Bluetooth (BLE 5.2), USB-C
-* **Apps**: [Apple](https://apps.apple.com/us/app/dji-mimo/id1431720653) / [Android](https://play.google.com/store/apps/details?id=dji.go.v5)
+* **Apps**: [Apple](https://apps.apple.com/us/app/dji-mimo/id1431720653) / [Android](https://web.archive.org/web/20210115152150/https://play.google.com/store/apps/details?id=dji.go.v5)
 * **GPS**: Not available
 * **Reviews**:
     * [Tom's Guide](https://www.tomsguide.com/reviews/dji-osmo-pocket-3), [Reddit discussion](https://www.reddit.com/r/osmopocket/comments/1detoil/dji_osmo_pocket_3_worth_the_hype_for_519/)

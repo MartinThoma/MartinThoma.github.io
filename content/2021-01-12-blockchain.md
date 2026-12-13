@@ -231,7 +231,7 @@ Those alone already show that you want traditional database systems for a lot of
   process in all countries.
 * **Capital Markets**: Blockchain-based digital securities provide cost
   advantages because they can be issued and exchanged without middlemen
-  ([source](https://cashlink.de/cost-disruption/)). The numbers in this source
+  ([source](https://web.archive.org/web/20210118003941/https://cashlink.de/cost-disruption/)). The numbers in this source
   are pretty crazy: [Cashlink](https://cashlink.de/) and Finoa estimate that
   cost savings from 35% to 65% for tokenization compared to traditional
   securitization are possible.
@@ -250,7 +250,7 @@ traditional database they control.
 ### Literature
 
 * Satoshi Nakamoto: “[Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)”, 2008.
-* Gavin Wood: “[Ethereum: A secure decentralised generalised transaction ledger](http://gavwood.com/Paper.pdf)”, 2014
+* Gavin Wood: “[Ethereum: A secure decentralised generalised transaction ledger](https://web.archive.org/web/20201214143052/https://gavwood.com/paper.pdf)”, 2014
 * [Patrick Schueffel](https://www.der-bank-blog.de/author/patrick-schueffel/): “[Alternative Distributed Ledger Technologies Blockchain vs. Tangle vs. Hashgraph — A High-Level Overview and Comparison](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3144241)”, 2017.
 
 ### Videos

@@ -231,4 +231,4 @@ Nr	 Gebildet aus 	 Würfel	 Gestrichen wegen
 ```
 
 <h2>Quellen</h2>
-Die Folien von Dr. Asfour (DT-VL12) sowie die Vorlesung (auf <a href="//www.youtube.com/watch?v=K1NAj4ecPDw#t=31m18s">YouTube</a> verfügbar. Der <a href="//www.youtube.com/watch?v=K1NAj4ecPDw#t=47m30s">interessante Teil</a> beginnt erst sehr spät.). Es wurde sogar <a href="//www.youtube.com/watch?v=4X1w0B4w65k#t=1h10m38s">später nochmals von Herrn Prof. Dr. Asfour erklärt</a>.
+Die Folien von Dr. Asfour (DT-VL12) sowie die Vorlesung. Das Verfahren wurde später sogar nochmals von Herrn Prof. Dr. Asfour erklärt.

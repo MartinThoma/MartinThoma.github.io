@@ -161,7 +161,7 @@ unter einem offiziellen KIT-Account z.B. auf GitHub verfügbar gemacht würde.
 
 ### Praxis-Gruppen
 
-Praxis-Gruppen wie [ML-KA](http://ml-ka.de/),
+Praxis-Gruppen wie [ML-KA](https://web.archive.org/web/20170810080619/http://ml-ka.de/),
 [KarlsruheJS](https://www.meetup.com/de-DE/karlsruhejs/) oder
 [C++UG](https://www.meetup.com/de-DE/C-User-Group-Karlsruhe/) bieten einiges
 für interessierte Studenten, was mit dem Studium zusammenhängt aber direkt im

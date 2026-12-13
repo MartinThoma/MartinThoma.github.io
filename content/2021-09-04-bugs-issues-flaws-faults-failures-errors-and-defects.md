@@ -27,7 +27,7 @@ Bug, issue, flaw, fault, failure, error, and defect are often used synonymously,
 
 For example, if you put Diesel in a gasoline car, the car will stop working. The fact that the motor isn’t working anymore is a failure. The fault was to put Diesel in the car. Users and testers typically report failures, developers need to find the faults.
 
-Sources: [360logica.com](https://www.360logica.com/blog/difference-between-defect-error-bug-failure-and-fault/), [ISTQB foundation level material](https://sqa.stackexchange.com/a/26838/4288), [Understanding what Fault, Error and Failure mean](https://stackoverflow.com/q/6323049/562769), [Difference between bug, defect and flaw](https://softwareengineering.stackexchange.com/q/215687/25699), [Security bugs and flaws](https://www.synopsys.com/blogs/software-security/security-flaws-vs-bugs/)
+Sources: [360logica.com](https://web.archive.org/web/20210120041718/https://www.360logica.com/blog/difference-between-defect-error-bug-failure-and-fault/), [ISTQB foundation level material](https://sqa.stackexchange.com/a/26838/4288), [Understanding what Fault, Error and Failure mean](https://stackoverflow.com/q/6323049/562769), [Difference between bug, defect and flaw](https://softwareengineering.stackexchange.com/q/215687/25699), [Security bugs and flaws](https://web.archive.org/web/20210803151648/https://www.synopsys.com/blogs/software-security/security-flaws-vs-bugs/)
 
 Let’s use all of those words in one scenario: Imagine a car driver who goes to a mechanic complaining that the car does not run. The user reports a failure. **The car failed to run**. The technician inspects the car and confirms it. He figures out that there is Diesel in the gasoline engine — he identified the cause: It’s the user’s **fault — the cause** of the failure is that they put Diesel in the gasoline engine! Now we try to find the reason why the fault was made. It was **human error** — the driver was not paying attention. But **it’s an issue** that you can put Diesel in a gasoline engine at all.
 
@@ -80,4 +80,4 @@ Stating the root cause of a failure is human error is lazy in my opinion. It oft
 * **Mistakes** — Unintentional decision making errors: If people break a rule or procedure, they might lack knowledge or understanding about the process.
 * **Violation** — Intentionally doing the wrong thing: If people break a rule or procedure on purpose, they might not be aware of the consequences or their normal workflow would be significantly slower if they followed the rules all the time.
 
-The UK Health and Safety Executive created an overview for [Understanding Human Failure](https://www.hse.gov.uk/construction/lwit/assets/downloads/human-failure.pdf).
+The UK Health and Safety Executive created an overview for [Understanding Human Failure](https://web.archive.org/web/20211102192508/https://www.hse.gov.uk/construction/lwit/assets/downloads/human-failure.pdf).

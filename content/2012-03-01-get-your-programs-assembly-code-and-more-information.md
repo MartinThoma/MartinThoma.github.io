@@ -355,7 +355,7 @@ main:
 [^dollar-asm]: [What does this dollar sign mean in `__asm`?](https://stackoverflow.com/a/5367004/562769). Zimbabao, Stack Overflow.
 [^dollar-percent]: [What do the dollar (\$) and percentage (%) signs represent in assembly intel x86?](https://stackoverflow.com/a/9196757/562769). Necrolis, Stack Overflow.
 [^pushl]: [PUSHL Instruction](http://www.cs.auckland.ac.nz/references/macvax/op-codes/Instructions/pushl.html). The University of Auckland, Department of Computer Science.
-[^ia32]: [IA-32 Assembly for Compiler Writers](http://www.cse.nd.edu/~dthain/courses/cse40243/fall2008/ia32-intro.html). Douglas Thain, Associate Professor, University of Notre Dame, Department of Computer Science and Engineering.
+[^ia32]: [IA-32 Assembly for Compiler Writers](https://web.archive.org/web/20120302015533/http://www.cse.nd.edu/~dthain/courses/cse40243/fall2008/ia32-intro.html). Douglas Thain, Associate Professor, University of Notre Dame, Department of Computer Science and Engineering.
 [^c-to-asm]: [From C To Assembly Language](http://linuxgazette.net/issue94/ramankutty.html). Hiran Ramankutty, Linux Gazette, Issue 94.
 [^leave]: [About leave in x86 assembly](https://stackoverflow.com/questions/5474355/about-leave-in-x86-assembly). zneak, Stack Overflow.
 [^align]: [GCC's assembly output of an empty program on x86, win32](https://stackoverflow.com/a/1317324/562769). nos, Stack Overflow.

@@ -369,7 +369,7 @@ The next few lines show how the following models differ from the `900X4C A0A`:
 | RAM                | 8 GB ? MHz                         |
 | Disk               | 256GB SSD                          |
 | Network            | RJ45 with adapter and 1.000 Mbit/s |
-| Wireless           | 802.11 ac (2x2) ([source](http://de.samsung.com/webdownloads/pressedownloads/Presseinformation_Samsung_ATIV_Book_9_Edition_2014_1.pdf)) |
+| Wireless           | 802.11 ac (2x2)                    |
 | WLAN-Chip          | Intel Wireless-AC 7260, 802.11 ac  |
 | Bluetooth          | 4.0                                |
 | Battery            | ?, 14h                             |
@@ -384,7 +384,7 @@ The next few lines show how the following models differ from the `900X4C A0A`:
 * HDMI out, mini VGA, an SD card reader
 * 720p webcam
 
-Release date should be 28.03.2014 ([source](http://www.arlt.com/Notebook/Ultrabooks/Samsung/Samsung-ATIV-Book-9-NP930X5J-K01DE-2014-Edition.html)).
+Release date should be 28.03.2014.
 
 #### Sources ####
 
@@ -418,14 +418,14 @@ Release date should be 28.03.2014 ([source](http://www.arlt.com/Notebook/Ultrabo
 | Keyboard           | ?                                  |
 | Noise              | Loud[^4]                           |
 
-See also: [tuxedocomputers.com](https://www.tuxedocomputers.com/Linux-Hardware/Linux-Notebooks/15-6-Zoll/TUXEDO-Book-BU1505-15-6-matt-Full-HD-IPS-bis-Intel-Core-i7-Energiespar-CPU-zwei-HDD-SSD-bis-16GB-RAM-bis-10h-Akku-bel-Tastatur-Slim-Book-LTE-opt.geek), [linux-onlineshop.de](http://www.linux-onlineshop.de/Linux-Hardware/Linux-Notebooks/15-6-Zoll/TUXEDO-Book-BU1505-15-6-matt-Full-HD-IPS-bis-Intel-Core-i7-Energiespar-CPU-zwei-HDD-SSD-bis-16GB-RAM-bis-10h-Akku-bel-Tastatur-Slim-Book-LTE-opt.geek)
+See also: [tuxedocomputers.com](https://www.tuxedocomputers.com/Linux-Hardware/Linux-Notebooks/15-6-Zoll/TUXEDO-Book-BU1505-15-6-matt-Full-HD-IPS-bis-Intel-Core-i7-Energiespar-CPU-zwei-HDD-SSD-bis-16GB-RAM-bis-10h-Akku-bel-Tastatur-Slim-Book-LTE-opt.geek), [linux-onlineshop.de](https://web.archive.org/web/20151016183404/http://www.linux-onlineshop.de/Linux-Hardware/Linux-Notebooks/15-6-Zoll/TUXEDO-Book-BU1505-15-6-matt-Full-HD-IPS-bis-Intel-Core-i7-Energiespar-CPU-zwei-HDD-SSD-bis-16GB-RAM-bis-10h-Akku-bel-Tastatur-Slim-Book-LTE-opt.geek)
 
 * TUXEDO Book BU1505 (with Skylake, up to 16GB RAM, ca. 1240 Euro)
 
 
 ## Librem 15
 
-|                    | [Librem 15](https://puri.sm/librem-15/) |
+|                    | [Librem 15](https://web.archive.org/web/20160508171026/https://puri.sm/librem-15/) |
 |--------------------|------------------------------------|
 | Model              |                                    |
 | Price              |  2185 Euro                         |
@@ -526,8 +526,8 @@ on what you could do better:
 ## References ##
 
 [^1]: [Linux and the Samsung Series 9 NP900X3C](http://blog.jospoortvliet.com/2012/09/linux-and-samsung-series-9-np900x3c.html): A review for the NP900X3C and openSUSE on 24th of September, 2012.
-[^2]: [Samsung Series 9 - Ubuntu Community Page](https://help.ubuntu.com/community/SamsungSeries9)
+[^2]: [Samsung Series 9 - Ubuntu Community Page](https://web.archive.org/web/20131113144653/https://help.ubuntu.com/community/SamsungSeries9)
 [^3]: [Linux auf Samsung Series 9 2012](http://www.sump.org/blog/213)
-[^4]: [Tuxedo Book DC1502 im Test](http://www.pcwelt.de/produkte/Tuxedo-Book_DC1502-Standard-Notebook-Test-8115776.html)
+[^4]: [Tuxedo Book DC1502 im Test](https://web.archive.org/web/20140121131035/http://www.pcwelt.de/produkte/Tuxedo-Book_DC1502-Standard-Notebook-Test-8115776.html)
 [^5]: [No wireless with Intel Centrino Advanced-N 7260](http://askubuntu.com/questions/322511/no-wireless-with-intel-centrino-advanced-n-7260)
-[^6]: [AsusZenbook - Ubuntu Community Page](https://help.ubuntu.com/community/AsusZenbook)
+[^6]: [AsusZenbook - Ubuntu Community Page](https://web.archive.org/web/20131115085954/https://help.ubuntu.com/community/AsusZenbook)

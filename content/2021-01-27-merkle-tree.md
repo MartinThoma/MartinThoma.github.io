@@ -149,12 +149,11 @@ hash.
 
 * **Git** uses a hash tree to store its data ([source](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects)). If you want to understand why, read [Towards Reproducibility: git](https://nextjournal.com/blog/git) by Martin Kavalar
 * **Database Systems**: Apache Cassandra uses Merkle Trees to detect inconsistencies in replicas ([source](https://docs.datastax.com/en/archived/cassandra/3.0/cassandra/operations/opsRepairNodesManualRepair.html), [video](https://www.youtube.com/watch?v=1Sz_K8UID6E))
-* **Bitcoin & IPFS, and [Storj](https://storj.io/storj2014.pdf)**: The core data structure to store data
+* **Bitcoin & IPFS, and [Storj](https://web.archive.org/web/20201215220804/https://storj.io/storj2014.pdf)**: The core data structure to store data
 * **Ethereum** also uses a Merkle Tree, but a different type than Bitcoin. Ethereum uses a Merkle Patricia Trie.
 
 ## See also
 
-* Tara Vancil: [How Merkle Trees Enable the Decentralized Web!](https://www.youtube.com/watch?v=YIc6MNfv5iQ), 2017 on YouTube.
 * Gaurav Sen: [Merkle Tree with real-world examples](https://www.youtube.com/watch?v=qHMLy5JjbjQ), 2019 on YouTube.
 
 <!-- series: blockchain -->

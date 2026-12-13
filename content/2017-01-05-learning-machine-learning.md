@@ -127,7 +127,7 @@ Link: [udacity.com/course/cs373](https://www.udacity.com/course/cs373)
 
 ## More links
 
-* [Learning Deep Learning](http://rt.dgyblog.com/ref/ref-learning-deep-learning.html): A
+* [Learning Deep Learning](https://web.archive.org/web/20161222210703/http://rt.dgyblog.com/ref/ref-learning-deep-learning.html): A
   list of deep learning books, papers and websites.
 * [Deep Learning, Feature Learning](https://www.ipam.ucla.edu/programs/summer-schools/graduate-summer-school-deep-learning-feature-learning/?tab=schedule)
 * [Deep Learning Master Class](https://www.cs.tau.ac.il/~wolf/deeplearningmeeting/home.html)

@@ -134,8 +134,8 @@ into direct access ones (arrays) and sequential access data structures:
 * Sets: the same idea without values (Python's `set`)
 * [Bloom Filter](https://en.wikipedia.org/wiki/Bloom_filter): a probabilistic
   set. It answers "definitely not in the set" or "probably in the set" and needs
-  only a few bits per element ([video](https://www.youtube.com/watch?v=x2sLjRK56YU),
-  [details](https://www.geeksforgeeks.org/bloom-filters-introduction-and-python-implementation/))
+  only a few bits per element
+  ([details](https://www.geeksforgeeks.org/bloom-filters-introduction-and-python-implementation/))
 * Graphs
     * Weighted
     * Acyclic
