@@ -6,9 +6,12 @@ lang: en
 author: Martin Thoma
 date: 2012-05-06 20:38:01.000000000 +02:00
 category: My bits and bytes
-tags: LaTeX, MetaUML, PlantUML, UML
+tags: LaTeX, MetaUML, UML
 featured_image: 2012/05/UML-thumb.png
 ---
+<h2>UML Editor</h2>
+The quickest way is my <a href="../uml-editor-app/">UML Editor</a>: it runs in the browser, so you don't have to install anything. You write the class diagram as Mermaid text or edit it visually, then download it as SVG or PNG. It works offline and your diagram never leaves your browser.
+
 <h2>Dia</h2>
 Creating UML diagrams with Dia works like a charm! It provides some default tools. You should simply try it. Dia is a free tool.
 
